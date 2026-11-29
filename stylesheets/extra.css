@@ -111,3 +111,11 @@ mjx-math {
   overflow: visible !important;
   max-width: none !important;
 }
+
+/* Phone widths: Material shrinks display-math containers to min-content,
+   which collapsed every $$...$$ block to a 1px SVG. Let each display formula
+   keep its natural width and scroll inside its own box. */
+@media screen and (max-width: 44.9375em) {
+  .md-typeset div.arithmatex > mjx-container { width: auto !important; }
+  .md-typeset div.arithmatex mjx-container > svg { max-width: none !important; }
+}
