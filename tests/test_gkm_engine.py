@@ -1,5 +1,6 @@
-"""Engine-vs-engine certification: the Holmes-Muratore Theorem 3.4 GKM
-engine (gwflags.gkm) against the classical V3.nb-derived engine
+"""Engine-vs-engine certification: the Liu-Sheshmani (2017) GKM
+localization engine (gwflags.gkm; as implemented in GKMtools.jl and stated
+in Holmes-Muratore, arXiv:2509.07562, Theorem 3.4) against the classical V3.nb-derived engine
 (gwflags.localization), evaluated at the SAME random point of the
 equivariant torus — the raw localization sums must agree exactly as
 rational numbers, term reorganization notwithstanding.

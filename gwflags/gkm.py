@@ -1,6 +1,9 @@
-"""Independent Gromov-Witten engine implementing Holmes-Muratore,
-"Computations in equivariant Gromov-Witten theory of GKM spaces"
-(arXiv:2509.07562), Theorem 3.4, specialized to genus 0.
+"""Independent Gromov-Witten engine implementing the GKM localization
+formula of Liu-Sheshmani, "Equivariant Gromov-Witten invariants of
+algebraic GKM manifolds" (SIGMA 13 (2017), 048), as implemented in
+GKMtools.jl and stated in Holmes-Muratore, "Computations in equivariant
+Gromov-Witten theory of GKM spaces" (arXiv:2509.07562), Theorem 3.4,
+specialized to genus 0.
 
 This module deliberately re-derives the localization sum from the GKM
 formulation rather than reusing gwflags.localization: fixed loci are
