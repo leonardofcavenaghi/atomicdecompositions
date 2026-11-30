@@ -1,7 +1,8 @@
 """gwflags — Python/SageMath translation of V3.nb.
 
 Gromov–Witten invariants of flag varieties G/P (including semisimple
-products like 'A3xA3' for P^3 x P^3) via Graber–Pandharipande virtual localization, complete
+products like 'A3xA3' for P^3 x P^3) via torus localization (Kontsevich, 'Enumeration of rational
+curves via torus actions', 1995; virtual form of Graber–Pandharipande), complete
 intersections therein, and the small quantum multiplication matrix
 c1(TX)* with its eigenvalues.
 

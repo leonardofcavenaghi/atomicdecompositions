@@ -1,4 +1,5 @@
-"""The Graber–Pandharipande virtual-localization core of V3.nb: ChangeToPolynom, Billey's formula
+"""The torus-localization core of V3.nb (Kontsevich's graph sum, in the virtual form of
+Graber–Pandharipande): ChangeToPolynom, Billey's formula
 (`Bylleys`), edge factor (`OmegaLie`), Euler factor (`RFactor`),
 `KappaGamma`, `IVertex` and the graph sum `GWInvariant`.
 

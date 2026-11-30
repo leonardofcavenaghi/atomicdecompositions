@@ -4,7 +4,7 @@ description: Gromov–Witten invariants and quantum multiplication for flag vari
 
 # Localization on flag varieties
 
-Root systems describe the ambient flag variety, its Schubert classes and effective curves. Euler-twisted virtual localization supplies the invariants of a supported smooth complete intersection and its ambient quantum operator.
+Root systems describe the ambient flag variety, its Schubert classes and effective curves. Euler-twisted virtual localization supplies the invariants of a supported smooth complete intersection and its ambient quantum operator. The method is Kontsevich's ([Kontsevich, *Enumeration of rational curves via torus actions*](https://arxiv.org/abs/hep-th/9405035)): a torus acting on the target acts on the space of stable maps, the fixed loci are indexed by decorated trees, the Bott residue formula turns each invariant into a finite graph sum, and twisting by the Euler class of the bundle with fibres \(H^0(C,f^*E)\) restricts the count to a complete intersection.
 
 ## The flag variety and its inputs
 
@@ -57,7 +57,7 @@ It should be called an individual curve-class invariant only when the relevant i
 
 ## The decorated-tree formula
 
-For nonzero effective degree \(\beta\), torus-fixed loci in \(\overline{\mathcal M}_{0,m}(F,\beta)\) are indexed by decorated trees \(\Gamma=(\mathcal T,\ell,\mathbf d,\mathrm{mk})\). Here \(\mathcal T\) is the underlying tree, with vertex set \(V(\Gamma)\) and edge set \(E(\Gamma)\). Vertices carry fixed-point labels \(w_v\in W^F\), edges carry invariant curves and covering degrees \(d_e>0\), and \(\mathrm{mk}\) assigns the markings to vertices. The twisted localization contribution is
+This is Kontsevich's graph sum, written in the virtual form of Graber–Pandharipande. For nonzero effective degree \(\beta\), torus-fixed loci in \(\overline{\mathcal M}_{0,m}(F,\beta)\) are indexed by decorated trees \(\Gamma=(\mathcal T,\ell,\mathbf d,\mathrm{mk})\). Here \(\mathcal T\) is the underlying tree, with vertex set \(V(\Gamma)\) and edge set \(E(\Gamma)\). Vertices carry fixed-point labels \(w_v\in W^F\), edges carry invariant curves and covering degrees \(d_e>0\), and \(\mathrm{mk}\) assigns the markings to vertices. The twisted localization contribution is
 
 
 $$
@@ -138,7 +138,7 @@ Interpreting ambient spectral factors as coarse Hodge atoms—with rational Hodg
 
 ## Sources and reproducibility
 
-References: B. Alexeev et al., [*On the atomic decomposition of complete intersection in flag varieties*](https://arxiv.org/abs/2609.21914) (decorated-tree twisted localization and spectral/atomic framework); T. Graber and R. Pandharipande, [*Localization of virtual classes*](https://arxiv.org/abs/alg-geom/9708001), Invent. Math. 135 (1999), 487–518; and L. Katzarkov, M. Kontsevich, T. Pantev and T. Y. Yu, [*Birational invariants from Hodge structures and quantum multiplication*](https://arxiv.org/abs/2508.05105) (Hodge atoms and coarse Hodge-atom invariants).
+References: M. Kontsevich, [*Enumeration of rational curves via torus actions*](https://arxiv.org/abs/hep-th/9405035), in *The Moduli Space of Curves* (Texel Island, 1994), Progr. Math. 129, Birkhäuser, 1995, 335–368 (torus localization on spaces of stable maps and Euler-twisted counts on complete intersections: the source of the method); B. Alexeev et al., [*On the atomic decomposition of complete intersection in flag varieties*](https://arxiv.org/abs/2609.21914) (decorated-tree twisted localization and spectral/atomic framework); T. Graber and R. Pandharipande, [*Localization of virtual classes*](https://arxiv.org/abs/alg-geom/9708001), Invent. Math. 135 (1999), 487–518; and L. Katzarkov, M. Kontsevich, T. Pantev and T. Y. Yu, [*Birational invariants from Hodge structures and quantum multiplication*](https://arxiv.org/abs/2508.05105) (Hodge atoms and coarse Hodge-atom invariants).
 
 The [exact datasets](catalog/datasets.md) provide coefficients, curve coordinates, ordered bases and grading. See [software input/output formats](software/input-output.md) and [validation scope](software/launch-plan.md).
 

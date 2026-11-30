@@ -20,8 +20,8 @@ arithmetic is exact (`fractions.Fraction`) and semisimple products such as
 
 ## 2. Virtual localization (`gwflags/localization.py`)
 
-`GWCalculator` implements Graber–Pandharipande genus-zero virtual
-localization on decorated trees:
+`GWCalculator` implements genus-zero torus localization on decorated trees
+(Kontsevich's graph sum, in the virtual form of Graber–Pandharipande):
 
 - `rfactor(w)` evaluates the fixed-point Euler factor;
 - `billey(schubert, vertex)` evaluates a Schubert restriction by Billey's
