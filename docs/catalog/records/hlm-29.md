@@ -46,7 +46,6 @@ Repeated entries retain their multiplicity.
 ## Geometry and Hodge diamond
 
 **Positivity:** nef defining divisors.
-Verra fourfold
 **Hodge source:**  HLM-29, HLM Proposition 7.2, [1907.08000v3](https://arxiv.org/abs/1907.08000v3); see also Benedetti–Guéré–Manivel–Perrin, [2605.30450](https://arxiv.org/abs/2605.30450), for the small quantum cohomology and atomic birational geometry of Verra fourfolds.
 $\dim X=4$, $\dim Y=5$, codimension $1$, index $2$, $(-K_X)^4=192$, $e(X)=30$.
 
@@ -90,7 +89,7 @@ eval_y = {'y1': 2, 'y2': 3}
 ['1', 'x3', 'x0', 'x3^2', 'x0^2', 'x0*x3', 'x0*x3^2', 'x0^2*x3', 'x0*x3^3']
 ```
 
-## Complete curve images
+### Complete curve images
 
 The quadric is disjoint from the section corresponding to the trivial summand. Indeed, a quadric containing that section would have anticanonical degree zero on its base curves and would not be Fano. Projection from the section realizes the fourfold as a finite double cover of \(\mathbb P^2\times\mathbb P^2\), branched in bidegree \((2,2)\). If \(H,L\) are the two hyperplane classes, then \(\xi|_X=H+L\) and \(c_1(TX)=2(H+L)\).
 
@@ -111,3 +110,48 @@ A, G, basis = ambient.small_quantum_multiplication(
 ```
 
 The existing localization routine on this list reproduces the displayed symbolic matrix, ordered basis and grading exactly.
+
+### Quantum multiplication by $c_1(X)$
+
+Columns are images of basis vectors. All omitted matrix entries are zero; indices are zero based.
+
+```python
+basis = ['1', 'x3', 'x0', 'x3^2', 'x0^2', 'x0*x3', 'x0*x3^2', 'x0^2*x3', 'x0*x3^3']
+```
+
+
+$$
+G=\operatorname{diag}(-2,-1,-1,0,0,0,1,1,2)
+$$
+
+
+| $i$ | $j$ | $A_{ij}(\mathbf y)$ |
+|---|---|---|
+| 0 | 1 | $4 y_{1} y_{2} + 4 y_{2}$ |
+| 0 | 2 | $4 y_{2}$ |
+| 0 | 6 | $96 y_{1} y_{2}^{2}$ |
+| 0 | 7 | $32 y_{1} y_{2}^{2}$ |
+| 1 | 0 | $2$ |
+| 1 | 3 | $4 y_{1} y_{2} + 16 y_{2}$ |
+| 1 | 4 | $8 y_{2}$ |
+| 1 | 5 | $12 y_{2}$ |
+| 1 | 8 | $96 y_{1} y_{2}^{2}$ |
+| 2 | 3 | $12 y_{1} y_{2} - 12 y_{2}$ |
+| 2 | 4 | $- 4 y_{2}$ |
+| 2 | 5 | $4 y_{1} y_{2} - 8 y_{2}$ |
+| 3 | 1 | $2$ |
+| 3 | 6 | $20 y_{2}$ |
+| 3 | 7 | $8 y_{2}$ |
+| 4 | 6 | $12 y_{1} y_{2} + 12 y_{2}$ |
+| 4 | 7 | $4 y_{1} y_{2} + 4 y_{2}$ |
+| 5 | 2 | $2$ |
+| 5 | 6 | $4 y_{1} y_{2} - 32 y_{2}$ |
+| 5 | 7 | $- 12 y_{2}$ |
+| 6 | 3 | $6$ |
+| 6 | 5 | $2$ |
+| 6 | 8 | $12 y_{2}$ |
+| 7 | 3 | $-6$ |
+| 7 | 4 | $2$ |
+| 7 | 8 | $12 y_{1} y_{2} - 24 y_{2}$ |
+| 8 | 6 | $2$ |
+| 8 | 7 | $\frac{2}{3}$ |

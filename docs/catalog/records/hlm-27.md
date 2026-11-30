@@ -91,7 +91,7 @@ eval_y = {'y1': 2, 'y2': 3}
 
 Curve enumeration: complete 12-image finite-cover bound (verified against the saved 11-class Mori computation).
 
-## Complete curve images
+### Complete curve images
 
 The quotient-bundle quadric avoids the section corresponding to the trivial summand for every smooth Fano member. Projection from that section realizes the fourfold as a finite double cover of \(\mathbb P^3\times\mathbb P^1\) branched in bidegree \((4,2)\). Writing \(H\) and \(L\) for the pullbacks of the hyperplane classes of \(\mathbb P^3\) and \(\mathbb P^1\), we have \(\xi|_X=2H+L\) and \(c_1(TX)=2H+L\).
 

@@ -52,7 +52,7 @@ def additional_page(records):
         'Basis indices in the download are zero-based.', '',
         '[Download all symbolic matrices, bases, gradings and curve classes](../data/localization-results.json) '
         'or browse [Download matrices and inputs](computed.md). '
-        'See [How to Use](../how-to-use.md) for input conventions.', '',
+        'See the [flag software guide](../software/flags-1.0.6.md) for input conventions.', '',
         '| Geometry | Dimension | Ambient index | Basis rank |',
         '|---|---|---|---|',
     ]
@@ -61,8 +61,8 @@ def additional_page(records):
     for r in selected:
         lines += ['', '---', '', f'<span id="{r["catalog_anchor"]}"></span>', '',
                   f'??? example "{display_title(r)}"',
-                  f'    - **Ambient Space:** `{r["input"]["algebra"]}`',
-                  f'    - **Keep Nodes:** `{",".join(map(str, r["input"]["keep"]))}`',
+                  f'    - **Lie algebra:** `{r["input"]["algebra"]}`',
+                  f'    - **Kept simple roots:** `{",".join(map(str, r["input"]["keep"]))}`',
                   f'    - **Bundle K:** `{bundle_input(r)}`' if bundle_input(r) else '    - **Bundle K:** empty (the flag variety itself)',
                   f'    - **Dimension:** ${r["dimension"]}$',
                   f'    - **Ambient Index:** ${r["fano_index"]}$',
@@ -103,7 +103,7 @@ def computed_page(records):
         'ordered Schubert basis, and the grading. Rational numbers are stored as exact strings. '
         'The matrix acts on the returned ambient sector, with columns as inputs and rows as outputs.', '',
         'These are the same results displayed in the [catalog](index.md). '
-        'See [Methods and conventions](../methodology.md) for their mathematical scope.', '',
+        'See [Localization on flag varieties](../methodology.md) for their mathematical scope.', '',
         '## Use the exact dataset', '', '```python', 'import json',
         'from pathlib import Path', '',
         'data = json.loads(Path("localization-results.json").read_text())',

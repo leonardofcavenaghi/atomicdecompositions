@@ -124,7 +124,7 @@ The recorded ambient Chern gcd is not automatically the intrinsic Fano index; fo
 
 ## Quantum connection, spectra and atomic invariants
 
-On the returned homogeneous basis \((e_1,\ldots,e_N)\) of \(V\), the ambient first-Chern operator \(A(\mathbf y)\) and grading \(G=\operatorname{diag}\bigl(\operatorname{codim}(e_i)-d/2\bigr)\) (columns as images of basis vectors) determine the small-locus quantum connection
+On the returned homogeneous basis \((e_1,\ldots,e_N)\) of \(V\), the ambient first-Chern operator \(A(\mathbf y)\) and grading \(G=\operatorname{diag}\bigl(\operatorname{codim}(e_i)-d/2\bigr)\), with \(d=\dim X\) (columns as images of basis vectors) determine the small-locus quantum connection
 
 $$
 \nabla_{\partial_u}=\partial_u-\frac{A(\mathbf y)}{u^2}+\frac{G}{u}.
@@ -138,7 +138,7 @@ Interpreting ambient spectral factors as coarse Hodge atoms—with rational Hodg
 
 ## Sources and reproducibility
 
-References: B. Alexeev et al., [*On the atomic decomposition of complete intersection in flag varieties*](https://arxiv.org/abs/2609.21914) (decorated-tree twisted localization and spectral/atomic framework), and T. Graber and R. Pandharipande, [*Localization of virtual classes*](https://arxiv.org/abs/alg-geom/9708001).
+References: B. Alexeev et al., [*On the atomic decomposition of complete intersection in flag varieties*](https://arxiv.org/abs/2609.21914) (decorated-tree twisted localization and spectral/atomic framework), T. Graber and R. Pandharipande, [*Localization of virtual classes*](https://arxiv.org/abs/alg-geom/9708001), Invent. Math. 135 (1999), 487–518; and L. Katzarkov, M. Kontsevich, T. Pantev and T. Y. Yu, [*Birational invariants from Hodge structures and quantum multiplication*](https://arxiv.org/abs/2508.05105) (Hodge atoms and coarse Hodge-atom invariants).
 
 The [exact datasets](catalog/datasets.md) provide coefficients, curve coordinates, ordered bases and grading. See [software input/output formats](software/input-output.md) and [validation scope](software/launch-plan.md).
 

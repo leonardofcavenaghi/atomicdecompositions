@@ -5,7 +5,7 @@ description: Computed small quantum multiplication matrices for Fano threefolds,
 # Fanography 3-Folds
 
 This section records all 105 smooth Fano threefold families from [Fanography](https://fanography.info/).
-**81 of the 105 families** carry exact computed ambient quantum multiplication operators and connection-exponent data in GEOATOMS: 20 flag-variety and homogeneous-bundle realizations computed in `gwflags`, and 62 smooth toric and toric complete-intersection presentations computed in `gwtoric` (with family `2-32` realized in both models, and 12 additional flag entries independently cross-verified symbolically in `gwtoric`). The remaining 24 families are listed as **Catalog only** reference entries.
+**81 of the 105 families** carry exact computed ambient quantum multiplication operators and connection-exponent data in GEOATOMS: 20 flag-variety and homogeneous-bundle realizations computed in `gwflags`, and 62 smooth toric and toric complete-intersection presentations computed in `gwtoric` (with family `2-32` realized in both models, and 12 of these 20 flag entries independently cross-verified symbolically in `gwtoric`). The remaining 24 families are listed as **Catalog only** reference entries.
 
 **Realization types.** Entries realized directly via root systems and homogeneous bundles display their `gwflags` inputs and \(A(\mathbf 1)\) matrices inline below. Entries realized via smooth projective toric fans and nef complete intersections link directly to their dedicated record pages ([`toric-threefolds.json`](../data/toric-threefolds.json)) with exact ray/cone inputs, symbolic operators \(A(\mathbf y)\), and connection exponents. Catalog-only entries provide geometric descriptions without a computed matrix.
 
@@ -21,8 +21,8 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
 ### Fano Variety 1-2
 ??? example "1-2"
 
-    - **Ambient Space:** `$A4$`
-    - **Keep Nodes:** `1`
+    - **Lie algebra:** `A4`
+    - **Kept simple roots:** `1`
     - **Bundle K:** `4`
     - **Ambient Index:** `1`
     - **Dimension:** `3`
@@ -66,8 +66,8 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
 ### Fano Variety 1-3
 ??? example "1-3"
 
-    - **Ambient Space:** `$A5$`
-    - **Keep Nodes:** `1`
+    - **Lie algebra:** `A5`
+    - **Kept simple roots:** `1`
     - **Bundle K:** `2;3`
     - **Ambient Index:** `1`
     - **Dimension:** `3`
@@ -111,8 +111,8 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
 ### Fano Variety 1-4
 ??? example "1-4"
 
-    - **Ambient Space:** `$A6$`
-    - **Keep Nodes:** `1`
+    - **Lie algebra:** `A6`
+    - **Kept simple roots:** `1`
     - **Bundle K:** `2;2;2`
     - **Ambient Index:** `1`
     - **Dimension:** `3`
@@ -156,8 +156,8 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
 ### Fano Variety 1-5
 ??? example "1-5"
 
-    - **Ambient Space:** `$A4$`
-    - **Keep Nodes:** `2`
+    - **Lie algebra:** `A4`
+    - **Kept simple roots:** `2`
     - **Bundle K:** `1;1;2`
     - **Ambient Index:** `1`
     - **Dimension:** `3`
@@ -200,8 +200,8 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
 ### Fano Variety 1-6
 ??? example "1-6"
 
-    - **Ambient Space:** `$D5$`
-    - **Keep Nodes:** `5`
+    - **Lie algebra:** `D5`
+    - **Kept simple roots:** `5`
     - **Bundle K:** `1;1;1;1;1;1;1`
     - **Ambient Index:** `1`
     - **Dimension:** `3`
@@ -244,8 +244,8 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
 ### Fano Variety 1-7
 ??? example "1-7"
 
-    - **Ambient Space:** `$A5$`
-    - **Keep Nodes:** `2`
+    - **Lie algebra:** `A5`
+    - **Kept simple roots:** `2`
     - **Bundle K:** `1;1;1;1;1`
     - **Ambient Index:** `1`
     - **Dimension:** `3`
@@ -290,8 +290,8 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
 ### Fano Variety 1-8
 ??? example "1-8"
 
-    - **Ambient Space:** `$C3$`
-    - **Keep Nodes:** `3`
+    - **Lie algebra:** `C3`
+    - **Kept simple roots:** `3`
     - **Bundle K:** `1;1;1`
     - **Ambient Index:** `1`
     - **Dimension:** `3`
@@ -334,8 +334,8 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
 ### Fano Variety 1-9
 ??? example "1-9"
 
-    - **Ambient Space:** `$G2$`
-    - **Keep Nodes:** `2`
+    - **Lie algebra:** `G2`
+    - **Kept simple roots:** `2`
     - **Bundle K:** `1;1`
     - **Ambient Index:** `1`
     - **Dimension:** `3`
@@ -378,8 +378,8 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
 ### Fano Variety 1-10
 ??? example "1-10"
 
-    - **Ambient Space:** `$A6$`
-    - **Keep Nodes:** `3`
+    - **Lie algebra:** `A6`
+    - **Kept simple roots:** `3`
     - **Bundle K:** `osum(wedge(2, dual(taut_sub(X, 3))), wedge(2, dual(taut_sub(X, 3))), wedge(2, dual(taut_sub(X, 3))))`
     - **Ambient Index:** `1`
     - **Dimension:** `3`
@@ -439,8 +439,8 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
 ### Fano Variety 1-13
 ??? example "1-13"
 
-    - **Ambient Space:** `$A4$`
-    - **Keep Nodes:** `1`
+    - **Lie algebra:** `A4`
+    - **Kept simple roots:** `1`
     - **Bundle K:** `3`
     - **Ambient Index:** `2`
     - **Dimension:** `3`
@@ -484,8 +484,8 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
 ### Fano Variety 1-14
 ??? example "1-14"
 
-    - **Ambient Space:** `$A5$`
-    - **Keep Nodes:** `1`
+    - **Lie algebra:** `A5`
+    - **Kept simple roots:** `1`
     - **Bundle K:** `2;2`
     - **Ambient Index:** `2`
     - **Dimension:** `3`
@@ -532,8 +532,8 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
 ### Fano Variety 1-15
 ??? example "1-15"
 
-    - **Ambient Space:** `$A4$`
-    - **Keep Nodes:** `2`
+    - **Lie algebra:** `A4`
+    - **Kept simple roots:** `2`
     - **Bundle K:** `1;1;1`
     - **Ambient Index:** `2`
     - **Dimension:** `3`
@@ -574,8 +574,8 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
 ### Fano Variety 1-16
 ??? example "1-16"
 
-    - **Ambient Space:** `$A4$`
-    - **Keep Nodes:** `1`
+    - **Lie algebra:** `A4`
+    - **Kept simple roots:** `1`
     - **Bundle K:** `2`
     - **Ambient Index:** `3`
     - **Dimension:** `3`
@@ -619,8 +619,8 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
 ### Fano Variety 1-17
 ??? example "1-17"
 
-    - **Ambient Space:** `$A3$`
-    - **Keep Nodes:** `1`
+    - **Lie algebra:** `A3`
+    - **Kept simple roots:** `1`
     - **Bundle K:** *(none — projective space itself)*
     - **Ambient Index:** `4`
     - **Dimension:** `3`
@@ -854,8 +854,8 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
 
 ### Fano Variety 2-24
 ??? example "2-24"
-    - **Ambient Space:** `A2xA2`
-    - **Keep Nodes:** `1,3`
+    - **Lie algebra:** `A2xA2`
+    - **Kept simple roots:** `1,3`
     - **Bundle K:** `1,2`
     - **Ambient Index:** `1`
     - **Dimension:** `3`
@@ -959,8 +959,8 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
 
 ### Fano Variety 2-32
 ??? example "2-32"
-    - **Ambient Space:** `A2`
-    - **Keep Nodes:** `1,2`
+    - **Lie algebra:** `A2`
+    - **Kept simple roots:** `1,2`
     - **Bundle K:** `—`
     - **Ambient Index:** `2`
     - **Dimension:** `3`
@@ -1009,8 +1009,8 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
 
 ### Fano Variety 2-34
 ??? example "2-34"
-    - **Ambient Space:** `A1xA2`
-    - **Keep Nodes:** `1,2`
+    - **Lie algebra:** `A1xA2`
+    - **Kept simple roots:** `1,2`
     - **Bundle K:** `—`
     - **Ambient Index:** `1`
     - **Dimension:** `3`
@@ -1207,8 +1207,8 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
 
 ### Fano Variety 3-17
 ??? example "3-17"
-    - **Ambient Space:** `A1xA1xA2`
-    - **Keep Nodes:** `1,2,3`
+    - **Lie algebra:** `A1xA1xA2`
+    - **Kept simple roots:** `1,2,3`
     - **Bundle K:** `1,1,1`
     - **Ambient Index:** `1`
     - **Dimension:** `3`
@@ -1332,8 +1332,8 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
 ### Fano Variety 3-27
 ??? example "3-27"
 
-    - **Ambient Space:** `A1xA1xA1`
-    - **Keep Nodes:** `1,2,3`
+    - **Lie algebra:** `A1xA1xA1`
+    - **Kept simple roots:** `1,2,3`
     - **Bundle K:** *(none — product flag variety)*
     - **Ambient Index:** `2`
     - **Dimension:** `3`
@@ -1409,8 +1409,8 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
 
 ### Fano Variety 4-1
 ??? example "4-1"
-    - **Ambient Space:** `A1xA1xA1xA1`
-    - **Keep Nodes:** `1,2,3,4`
+    - **Lie algebra:** `A1xA1xA1xA1`
+    - **Kept simple roots:** `1,2,3,4`
     - **Bundle K:** `1,1,1,1`
     - **Ambient Index:** `1`
     - **Dimension:** `3`

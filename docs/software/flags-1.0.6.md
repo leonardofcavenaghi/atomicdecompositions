@@ -1,5 +1,5 @@
 ---
-description: Run gwflags to compute exact genus-zero Gromov-Witten invariants and small quantum multiplication for flag varieties and complete intersections.
+description: Run gwflags to compute exact genus-zero Gromov–Witten invariants and small quantum multiplication for flag varieties and complete intersections.
 ---
 
 # How to use flag software 1.0.6.dev0

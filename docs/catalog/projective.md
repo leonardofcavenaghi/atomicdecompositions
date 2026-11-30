@@ -11,14 +11,14 @@ conic, hence `P1`, with geometric Fano index 2. See the
 
 This section contains complete intersections inside this geometric family, systematically organized by dimension and ambient index.
 
-For the kept-root beta convention and copyable browser/CLI syntax, see [How to Use](../how-to-use.md).
+For the kept-root beta convention and copyable browser/CLI syntax, see the [flag software guide](../software/flags-1.0.6.md).
 
 The displayed matrices are \(A(\mathbf 1)\), first-Chern quantum multiplication on the returned ambient space, with columns as images of the ordered basis. The returned grading is \(G=\operatorname{diag}(\operatorname{codim} e_i-\dim X/2)\). Spectral tables state their own parameter point. See [notation and scope](notation.md).
 
 ## Reproduce an entry in the software
 
 Every card below is a complete intersection in projective space. For the
-ambient space `$P^n$`, run `A(n)` with **Kept simple roots** `1`. Each
+ambient space \(\mathbb P^n\), enter the Lie algebra `An` (e.g. `A8` for \(\mathbb P^8\)) with **Kept simple roots** `1`. Each
 displayed summand `/ O(d)` is one row in **Bundle K**: enter `d` for one
 summand, or `d1;d2;...` for several summands. For example, the card
 `P8 / O(2)+O(3)` is reproduced with `A8`, kept roots `1`, and Bundle K
@@ -36,7 +36,7 @@ checks that the input matches the card.
 
 <span id="p8fanoindex9"></span>
 ??? example "P8  Fano index 9"
-    - **Ambient Space:** `$A8$`
+    - **Lie algebra:** `A8`
     - **Dimension:** $8$
     - **Ambient Index:** $9$
     - **Basis Rank:** $9$
@@ -94,7 +94,7 @@ checks that the input matches the card.
 
 <span id="p7fanoindex8"></span>
 ??? example "P7  Fano index 8"
-    - **Ambient Space:** `$A7$`
+    - **Lie algebra:** `A7`
     - **Dimension:** $7$
     - **Ambient Index:** $8$
     - **Basis Rank:** $8$
@@ -140,7 +140,7 @@ checks that the input matches the card.
 
 <span id="p8o2"></span>
 ??? example "P8 / O(2)"
-    - **Ambient Space:** `$A8$`
+    - **Lie algebra:** `A8`
     - **Dimension:** $7$
     - **Ambient Index:** $7$
     - **Basis Rank:** $8$
@@ -204,7 +204,7 @@ checks that the input matches the card.
 
 <span id="p8o3"></span>
 ??? example "P8 / O(3)"
-    - **Ambient Space:** `$A8$`
+    - **Lie algebra:** `A8`
     - **Dimension:** $7$
     - **Ambient Index:** $6$
     - **Basis Rank:** $8$
@@ -270,7 +270,7 @@ checks that the input matches the card.
 
 <span id="p8o4"></span>
 ??? example "P8 / O(4)"
-    - **Ambient Space:** `$A8$`
+    - **Lie algebra:** `A8`
     - **Dimension:** $7$
     - **Ambient Index:** $5$
     - **Basis Rank:** $8$
@@ -334,7 +334,7 @@ checks that the input matches the card.
 
 <span id="p8o5"></span>
 ??? example "P8 / O(5)"
-    - **Ambient Space:** `$A8$`
+    - **Lie algebra:** `A8`
     - **Dimension:** $7$
     - **Ambient Index:** $4$
     - **Basis Rank:** $8$
@@ -398,7 +398,7 @@ checks that the input matches the card.
 
 <span id="p8o6"></span>
 ??? example "P8 / O(6)"
-    - **Ambient Space:** `$A8$`
+    - **Lie algebra:** `A8`
     - **Dimension:** $7$
     - **Ambient Index:** $3$
     - **Basis Rank:** $8$
@@ -464,7 +464,7 @@ checks that the input matches the card.
 
 <span id="p8o7"></span>
 ??? example "P8 / O(7)"
-    - **Ambient Space:** `$A8$`
+    - **Lie algebra:** `A8`
     - **Dimension:** $7$
     - **Ambient Index:** $2$
     - **Basis Rank:** $8$
@@ -547,7 +547,7 @@ checks that the input matches the card.
 
 <span id="p6fanoindex7"></span>
 ??? example "P6  Fano index 7"
-    - **Ambient Space:** `$A6$`
+    - **Lie algebra:** `A6`
     - **Dimension:** $6$
     - **Ambient Index:** $7$
     - **Basis Rank:** $7$
@@ -589,7 +589,7 @@ checks that the input matches the card.
 
 <span id="p7o2"></span>
 ??? example "P7 / O(2)"
-    - **Ambient Space:** `$A7$`
+    - **Lie algebra:** `A7`
     - **Dimension:** $6$
     - **Ambient Index:** $6$
     - **Basis Rank:** $7$
@@ -653,7 +653,7 @@ checks that the input matches the card.
 
 <span id="p7o3"></span>
 ??? example "P7 / O(3)"
-    - **Ambient Space:** `$A7$`
+    - **Lie algebra:** `A7`
     - **Dimension:** $6$
     - **Ambient Index:** $5$
     - **Basis Rank:** $7$
@@ -715,7 +715,7 @@ checks that the input matches the card.
 
 <span id="p8o2o2"></span>
 ??? example "P8 / O(2)+O(2)"
-    - **Ambient Space:** `$A8$`
+    - **Lie algebra:** `A8`
     - **Dimension:** $6$
     - **Ambient Index:** $5$
     - **Basis Rank:** $7$
@@ -777,7 +777,7 @@ checks that the input matches the card.
 
 <span id="p7o4"></span>
 ??? example "P7 / O(4)"
-    - **Ambient Space:** `$A7$`
+    - **Lie algebra:** `A7`
     - **Dimension:** $6$
     - **Ambient Index:** $4$
     - **Basis Rank:** $7$
@@ -843,7 +843,7 @@ checks that the input matches the card.
 
 <span id="p8o2o3"></span>
 ??? example "P8 / O(2)+O(3)"
-    - **Ambient Space:** `$A8$`
+    - **Lie algebra:** `A8`
     - **Dimension:** $6$
     - **Ambient Index:** $4$
     - **Basis Rank:** $7$
@@ -905,7 +905,7 @@ checks that the input matches the card.
 
 <span id="p7o5"></span>
 ??? example "P7 / O(5)"
-    - **Ambient Space:** `$A7$`
+    - **Lie algebra:** `A7`
     - **Dimension:** $6$
     - **Ambient Index:** $3$
     - **Basis Rank:** $7$
@@ -967,7 +967,7 @@ checks that the input matches the card.
 
 <span id="p8o2o4"></span>
 ??? example "P8 / O(2)+O(4)"
-    - **Ambient Space:** `$A8$`
+    - **Lie algebra:** `A8`
     - **Dimension:** $6$
     - **Ambient Index:** $3$
     - **Basis Rank:** $7$
@@ -1029,7 +1029,7 @@ checks that the input matches the card.
 
 <span id="p8o3o3"></span>
 ??? example "P8 / O(3)+O(3)"
-    - **Ambient Space:** `$A8$`
+    - **Lie algebra:** `A8`
     - **Dimension:** $6$
     - **Ambient Index:** $3$
     - **Basis Rank:** $7$
@@ -1093,7 +1093,7 @@ checks that the input matches the card.
 
 <span id="p7o6"></span>
 ??? example "P7 / O(6)"
-    - **Ambient Space:** `$A7$`
+    - **Lie algebra:** `A7`
     - **Dimension:** $6$
     - **Ambient Index:** $2$
     - **Basis Rank:** $7$
@@ -1157,7 +1157,7 @@ checks that the input matches the card.
 
 <span id="p8o2o5"></span>
 ??? example "P8 / O(2)+O(5)"
-    - **Ambient Space:** `$A8$`
+    - **Lie algebra:** `A8`
     - **Dimension:** $6$
     - **Ambient Index:** $2$
     - **Basis Rank:** $7$
@@ -1219,7 +1219,7 @@ checks that the input matches the card.
 
 <span id="p8o3o4"></span>
 ??? example "P8 / O(3)+O(4)"
-    - **Ambient Space:** `$A8$`
+    - **Lie algebra:** `A8`
     - **Dimension:** $6$
     - **Ambient Index:** $2$
     - **Basis Rank:** $7$
@@ -1299,7 +1299,7 @@ checks that the input matches the card.
 
 <span id="p5fanoindex6"></span>
 ??? example "P5  Fano index 6"
-    - **Ambient Space:** `$A5$`
+    - **Lie algebra:** `A5`
     - **Dimension:** $5$
     - **Ambient Index:** $6$
     - **Basis Rank:** $6$
@@ -1345,7 +1345,7 @@ checks that the input matches the card.
 
 <span id="p6o2"></span>
 ??? example "P6 / O(2)"
-    - **Ambient Space:** `$A6$`
+    - **Lie algebra:** `A6`
     - **Dimension:** $5$
     - **Ambient Index:** $5$
     - **Basis Rank:** $6$
@@ -1405,7 +1405,7 @@ checks that the input matches the card.
 
 <span id="p6o3"></span>
 ??? example "P6 / O(3)"
-    - **Ambient Space:** `$A6$`
+    - **Lie algebra:** `A6`
     - **Dimension:** $5$
     - **Ambient Index:** $4$
     - **Basis Rank:** $6$
@@ -1465,7 +1465,7 @@ checks that the input matches the card.
 
 <span id="p7o2o2"></span>
 ??? example "P7 / O(2)+O(2)"
-    - **Ambient Space:** `$A7$`
+    - **Lie algebra:** `A7`
     - **Dimension:** $5$
     - **Ambient Index:** $4$
     - **Basis Rank:** $6$
@@ -1529,7 +1529,7 @@ checks that the input matches the card.
 
 <span id="p6o4"></span>
 ??? example "P6 / O(4)"
-    - **Ambient Space:** `$A6$`
+    - **Lie algebra:** `A6`
     - **Dimension:** $5$
     - **Ambient Index:** $3$
     - **Basis Rank:** $6$
@@ -1589,7 +1589,7 @@ checks that the input matches the card.
 
 <span id="p7o2o3"></span>
 ??? example "P7 / O(2)+O(3)"
-    - **Ambient Space:** `$A7$`
+    - **Lie algebra:** `A7`
     - **Dimension:** $5$
     - **Ambient Index:** $3$
     - **Basis Rank:** $6$
@@ -1649,7 +1649,7 @@ checks that the input matches the card.
 
 <span id="p8o2o2o2"></span>
 ??? example "P8 / O(2)+O(2)+O(2)"
-    - **Ambient Space:** `$A8$`
+    - **Lie algebra:** `A8`
     - **Dimension:** $5$
     - **Ambient Index:** $3$
     - **Basis Rank:** $6$
@@ -1711,7 +1711,7 @@ checks that the input matches the card.
 
 <span id="p6o5"></span>
 ??? example "P6 / O(5)"
-    - **Ambient Space:** `$A6$`
+    - **Lie algebra:** `A6`
     - **Dimension:** $5$
     - **Ambient Index:** $2$
     - **Basis Rank:** $6$
@@ -1771,7 +1771,7 @@ checks that the input matches the card.
 
 <span id="p7o2o4"></span>
 ??? example "P7 / O(2)+O(4)"
-    - **Ambient Space:** `$A7$`
+    - **Lie algebra:** `A7`
     - **Dimension:** $5$
     - **Ambient Index:** $2$
     - **Basis Rank:** $6$
@@ -1833,7 +1833,7 @@ checks that the input matches the card.
 
 <span id="p7o3o3"></span>
 ??? example "P7 / O(3)+O(3)"
-    - **Ambient Space:** `$A7$`
+    - **Lie algebra:** `A7`
     - **Dimension:** $5$
     - **Ambient Index:** $2$
     - **Basis Rank:** $6$
@@ -1895,7 +1895,7 @@ checks that the input matches the card.
 
 <span id="p8o2o2o3"></span>
 ??? example "P8 / O(2)+O(2)+O(3)"
-    - **Ambient Space:** `$A8$`
+    - **Lie algebra:** `A8`
     - **Dimension:** $5$
     - **Ambient Index:** $2$
     - **Basis Rank:** $6$
@@ -1973,7 +1973,7 @@ checks that the input matches the card.
 
 <span id="p4fanoindex5"></span>
 ??? example "P4  Fano index 5"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $4$
     - **Ambient Index:** $5$
     - **Basis Rank:** $5$
@@ -2015,7 +2015,7 @@ checks that the input matches the card.
 
 <span id="p5o2"></span>
 ??? example "P5 / O(2)"
-    - **Ambient Space:** `$A5$`
+    - **Lie algebra:** `A5`
     - **Dimension:** $4$
     - **Ambient Index:** $4$
     - **Basis Rank:** $5$
@@ -2075,7 +2075,7 @@ checks that the input matches the card.
 
 <span id="p5o3"></span>
 ??? example "P5 / O(3)"
-    - **Ambient Space:** `$A5$`
+    - **Lie algebra:** `A5`
     - **Dimension:** $4$
     - **Ambient Index:** $3$
     - **Basis Rank:** $5$
@@ -2135,7 +2135,7 @@ checks that the input matches the card.
 
 <span id="p6o2o2"></span>
 ??? example "P6 / O(2)+O(2)"
-    - **Ambient Space:** `$A6$`
+    - **Lie algebra:** `A6`
     - **Dimension:** $4$
     - **Ambient Index:** $3$
     - **Basis Rank:** $5$
@@ -2193,7 +2193,7 @@ checks that the input matches the card.
 
 <span id="p5o4"></span>
 ??? example "P5 / O(4)"
-    - **Ambient Space:** `$A5$`
+    - **Lie algebra:** `A5`
     - **Dimension:** $4$
     - **Ambient Index:** $2$
     - **Basis Rank:** $5$
@@ -2253,7 +2253,7 @@ checks that the input matches the card.
 
 <span id="p6o2o3"></span>
 ??? example "P6 / O(2)+O(3)"
-    - **Ambient Space:** `$A6$`
+    - **Lie algebra:** `A6`
     - **Dimension:** $4$
     - **Ambient Index:** $2$
     - **Basis Rank:** $5$
@@ -2311,7 +2311,7 @@ checks that the input matches the card.
 
 <span id="p7o2o2o2"></span>
 ??? example "P7 / O(2)+O(2)+O(2)"
-    - **Ambient Space:** `$A7$`
+    - **Lie algebra:** `A7`
     - **Dimension:** $4$
     - **Ambient Index:** $2$
     - **Basis Rank:** $5$
@@ -2371,7 +2371,7 @@ checks that the input matches the card.
 
 <span id="p5o5"></span>
 ??? example "P5 / O(5)"
-    - **Ambient Space:** `$A5$`
+    - **Lie algebra:** `A5`
     - **Dimension:** $4$
     - **Ambient Index:** $1$
     - **Basis Rank:** $5$
@@ -2429,7 +2429,7 @@ checks that the input matches the card.
 
 <span id="p6o3o3"></span>
 ??? example "P6 / O(3)+O(3)"
-    - **Ambient Space:** `$A6$`
+    - **Lie algebra:** `A6`
     - **Dimension:** $4$
     - **Ambient Index:** $1$
     - **Basis Rank:** $5$
@@ -2487,7 +2487,7 @@ checks that the input matches the card.
 
 <span id="p6o2o4"></span>
 ??? example "P6 / O(2)+O(4)"
-    - **Ambient Space:** `$A6$`
+    - **Lie algebra:** `A6`
     - **Dimension:** $4$
     - **Ambient Index:** $1$
     - **Basis Rank:** $5$
@@ -2545,7 +2545,7 @@ checks that the input matches the card.
 
 <span id="p7o2o2o3"></span>
 ??? example "P7 / O(2)+O(2)+O(3)"
-    - **Ambient Space:** `$A7$`
+    - **Lie algebra:** `A7`
     - **Dimension:** $4$
     - **Ambient Index:** $1$
     - **Basis Rank:** $5$
@@ -2617,7 +2617,7 @@ checks that the input matches the card.
 
 <span id="p3fanoindex4"></span>
 ??? example "P3  Fano index 4"
-    - **Ambient Space:** `$A3$`
+    - **Lie algebra:** `A3`
     - **Dimension:** $3$
     - **Ambient Index:** $4$
     - **Basis Rank:** $4$
@@ -2661,7 +2661,7 @@ checks that the input matches the card.
 
 <span id="p4o2"></span>
 ??? example "P4 / O(2)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $3$
     - **Ambient Index:** $3$
     - **Basis Rank:** $4$
@@ -2717,7 +2717,7 @@ checks that the input matches the card.
 
 <span id="p4o3"></span>
 ??? example "P4 / O(3)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $3$
     - **Ambient Index:** $2$
     - **Basis Rank:** $4$
@@ -2773,7 +2773,7 @@ checks that the input matches the card.
 
 <span id="p5o2o2"></span>
 ??? example "P5 / O(2)+O(2)"
-    - **Ambient Space:** `$A5$`
+    - **Lie algebra:** `A5`
     - **Dimension:** $3$
     - **Ambient Index:** $2$
     - **Basis Rank:** $4$
@@ -2831,7 +2831,7 @@ checks that the input matches the card.
 
 <span id="p4o4"></span>
 ??? example "P4 / O(4)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $3$
     - **Ambient Index:** $1$
     - **Basis Rank:** $4$
@@ -2887,7 +2887,7 @@ checks that the input matches the card.
 
 <span id="p5o2o3"></span>
 ??? example "P5 / O(2)+O(3)"
-    - **Ambient Space:** `$A5$`
+    - **Lie algebra:** `A5`
     - **Dimension:** $3$
     - **Ambient Index:** $1$
     - **Basis Rank:** $4$
@@ -2943,7 +2943,7 @@ checks that the input matches the card.
 
 <span id="p6o2o2o2"></span>
 ??? example "P6 / O(2)+O(2)+O(2)"
-    - **Ambient Space:** `$A6$`
+    - **Lie algebra:** `A6`
     - **Dimension:** $3$
     - **Ambient Index:** $1$
     - **Basis Rank:** $4$
@@ -3010,7 +3010,7 @@ checks that the input matches the card.
 
 <span id="p2fanoindex3"></span>
 ??? example "P2 Fano index 3"
-    - **Ambient Space:** `$A2$`
+    - **Lie algebra:** `A2`
     - **Dimension:** $2$
     - **Ambient Index:** $3$
     - **Basis Rank:** $3$
@@ -3055,7 +3055,7 @@ checks that the input matches the card.
 
 <span id="p3o2"></span>
 ??? example "P3 / O(2)"
-    - **Ambient Space:** `$A3$`
+    - **Lie algebra:** `A3`
     - **Dimension:** $2$
     - **Ambient Index:** $2$
     - **Basis Rank:** $3$
@@ -3111,7 +3111,7 @@ checks that the input matches the card.
 
 <span id="p3o3"></span>
 ??? example "P3 / O(3)"
-    - **Ambient Space:** `$A3$`
+    - **Lie algebra:** `A3`
     - **Dimension:** $2$
     - **Ambient Index:** $1$
     - **Basis Rank:** $3$
@@ -3165,7 +3165,7 @@ checks that the input matches the card.
 
 <span id="p4o2o2"></span>
 ??? example "P4 / O(2)+O(2)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $2$
     - **Ambient Index:** $1$
     - **Basis Rank:** $3$
@@ -3227,7 +3227,7 @@ checks that the input matches the card.
 
 <span id="p2o2"></span>
 ??? example "P2 / O(2)"
-    - **Ambient Space:** `$A2$`
+    - **Lie algebra:** `A2`
     - **Dimension:** $1$
     - **Ambient Index:** $1$
     - **Basis Rank:** $2$

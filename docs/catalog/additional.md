@@ -10,7 +10,7 @@ For a worked full-flag example, see [Fl(1,2,3)](flag_varieties.md#afl123).
 
 Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, with every Novikov variable set to $1$. Columns are inputs and rows are outputs. The ordered basis below uses reduced Schubert words; `()` is the unit. Basis indices in the download are zero-based.
 
-[Download all symbolic matrices, bases, gradings and curve classes](../data/localization-results.json) or browse [Download matrices and inputs](computed.md). See [How to Use](../how-to-use.md) for input conventions.
+[Download all symbolic matrices, bases, gradings and curve classes](../data/localization-results.json) or browse [Download matrices and inputs](computed.md). See the [flag software guide](../software/flags-1.0.6.md) for input conventions.
 
 | Geometry | Dimension | Ambient index | Basis rank |
 |---|---|---|---|
@@ -35,8 +35,8 @@ Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, w
 <span id="fl145"></span>
 
 ??? example "Fl(1,4,5)"
-    - **Ambient Space:** `A4`
-    - **Keep Nodes:** `1,4`
+    - **Lie algebra:** `A4`
+    - **Kept simple roots:** `1,4`
     - **Bundle K:** empty (the flag variety itself)
     - **Dimension:** $7$
     - **Ambient Index:** $4$
@@ -101,8 +101,8 @@ Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, w
 <span id="fl145o11o11"></span>
 
 ??? example "Fl(1,4,5) / O(1,1)+O(1,1)"
-    - **Ambient Space:** `A4`
-    - **Keep Nodes:** `1,4`
+    - **Lie algebra:** `A4`
+    - **Kept simple roots:** `1,4`
     - **Bundle K:** `1,1;1,1`
     - **Dimension:** $5$
     - **Ambient Index:** $2$
@@ -161,8 +161,8 @@ Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, w
 <span id="g2p1"></span>
 
 ??? example "G2/P1"
-    - **Ambient Space:** `G2`
-    - **Keep Nodes:** `1`
+    - **Lie algebra:** `G2`
+    - **Kept simple roots:** `1`
     - **Bundle K:** empty (the flag variety itself)
     - **Dimension:** $5$
     - **Ambient Index:** $5$
@@ -215,8 +215,8 @@ Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, w
 <span id="g2p2"></span>
 
 ??? example "G2/P2"
-    - **Ambient Space:** `G2`
-    - **Keep Nodes:** `2`
+    - **Lie algebra:** `G2`
+    - **Kept simple roots:** `2`
     - **Bundle K:** empty (the flag variety itself)
     - **Dimension:** $5$
     - **Ambient Index:** $3$
@@ -267,8 +267,8 @@ Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, w
 <span id="lg36o1"></span>
 
 ??? example "LG(3,6) / O(1)"
-    - **Ambient Space:** `C3`
-    - **Keep Nodes:** `3`
+    - **Lie algebra:** `C3`
+    - **Kept simple roots:** `3`
     - **Bundle K:** `1`
     - **Dimension:** $5$
     - **Ambient Index:** $3$
@@ -319,8 +319,8 @@ Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, w
 <span id="og37o2"></span>
 
 ??? example "OG(3,7) / O(2)"
-    - **Ambient Space:** `B3`
-    - **Keep Nodes:** `3`
+    - **Lie algebra:** `B3`
+    - **Kept simple roots:** `3`
     - **Bundle K:** `2`
     - **Dimension:** $5$
     - **Ambient Index:** $4$
@@ -377,8 +377,8 @@ Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, w
 <span id="og37o3"></span>
 
 ??? example "OG(3,7) / O(3)"
-    - **Ambient Space:** `B3`
-    - **Keep Nodes:** `3`
+    - **Lie algebra:** `B3`
+    - **Kept simple roots:** `3`
     - **Bundle K:** `3`
     - **Dimension:** $5$
     - **Ambient Index:** $3$
@@ -431,8 +431,8 @@ Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, w
 <span id="og37o4"></span>
 
 ??? example "OG(3,7) / O(4)"
-    - **Ambient Space:** `B3`
-    - **Keep Nodes:** `3`
+    - **Lie algebra:** `B3`
+    - **Kept simple roots:** `3`
     - **Bundle K:** `4`
     - **Dimension:** $5$
     - **Ambient Index:** $2$
@@ -487,8 +487,8 @@ Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, w
 <span id="fl125o01o02o10gm20"></span>
 
 ??? example "Fl(1,2,5) / O(0,1)+O(0,2)+O(1,0)"
-    - **Ambient Space:** `A4`
-    - **Keep Nodes:** `1,2`
+    - **Lie algebra:** `A4`
+    - **Kept simple roots:** `1,2`
     - **Bundle K:** `0,1;0,2;1,0`
     - **Dimension:** $4$
     - **Ambient Index:** $1$
@@ -548,8 +548,8 @@ Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, w
 <span id="fl134o11"></span>
 
 ??? example "Fl(1,3,4) / O(1,1)"
-    - **Ambient Space:** `A3`
-    - **Keep Nodes:** `1,3`
+    - **Lie algebra:** `A3`
+    - **Kept simple roots:** `1,3`
     - **Bundle K:** `1,1`
     - **Dimension:** $4$
     - **Ambient Index:** $2$
@@ -605,8 +605,8 @@ Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, w
 <span id="g2p2o1"></span>
 
 ??? example "G2/P2 / O(1)"
-    - **Ambient Space:** `G2`
-    - **Keep Nodes:** `2`
+    - **Lie algebra:** `G2`
+    - **Kept simple roots:** `2`
     - **Bundle K:** `1`
     - **Dimension:** $4$
     - **Ambient Index:** $2$
@@ -658,8 +658,8 @@ Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, w
 <span id="lg36o1o1"></span>
 
 ??? example "LG(3,6) / O(1)+O(1)"
-    - **Ambient Space:** `C3`
-    - **Keep Nodes:** `3`
+    - **Lie algebra:** `C3`
+    - **Kept simple roots:** `3`
     - **Bundle K:** `1;1`
     - **Dimension:** $4$
     - **Ambient Index:** $2$
@@ -713,8 +713,8 @@ Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, w
 <span id="og37o2o2"></span>
 
 ??? example "OG(3,7) / O(2)+O(2)"
-    - **Ambient Space:** `B3`
-    - **Keep Nodes:** `3`
+    - **Lie algebra:** `B3`
+    - **Kept simple roots:** `3`
     - **Bundle K:** `2;2`
     - **Dimension:** $4$
     - **Ambient Index:** $2$
@@ -768,8 +768,8 @@ Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, w
 <span id="b2bo11"></span>
 
 ??? example "B2/B / O(1,1)"
-    - **Ambient Space:** `B2`
-    - **Keep Nodes:** `1,2`
+    - **Lie algebra:** `B2`
+    - **Kept simple roots:** `1,2`
     - **Bundle K:** `1,1`
     - **Dimension:** $3$
     - **Ambient Index:** $1$
@@ -822,8 +822,8 @@ Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, w
 <span id="fl134o11o11"></span>
 
 ??? example "Fl(1,3,4) / O(1,1)+O(1,1)"
-    - **Ambient Space:** `A3`
-    - **Keep Nodes:** `1,3`
+    - **Lie algebra:** `A3`
+    - **Kept simple roots:** `1,3`
     - **Bundle K:** `1,1;1,1`
     - **Dimension:** $3$
     - **Ambient Index:** $1$

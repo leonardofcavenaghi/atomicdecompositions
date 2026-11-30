@@ -1,5 +1,5 @@
 ---
-description: Choose the combined flag and toric application or a individual distribution, with preserved original software and reproducible guides.
+description: Choose the combined flag and toric application or an individual distribution, with preserved original software and reproducible guides.
 ---
 
 # Choose the software
@@ -18,9 +18,9 @@ Flag 1.0.6.dev0 and flag, toric and combined 1.1.0.dev1 are development distribu
 
 The individual 1.1.0.dev1 distributions include shared flag and toric infrastructure needed by their execution tools. They omit the combined launcher; select the combined distribution for both workspaces. Install the flag versions in separate environments because they share the import name `gwflags`.
 
-For a comparison of capabilities, read [Main changes](launch-2026-11.md), [Input/output conventions](input-output.md), and [Validation and reproducibility](launch-plan.md).
+For a comparison of capabilities, read [Version comparison](launch-2026-11.md), [Input/output conventions](input-output.md), and [Validation and reproducibility](launch-plan.md).
 
-Start with [Installation](../installation.md). Read [Notation](notation.md) for parameter names, [Changes](changes.md) for the behavior changes, and [Releases](../releases.md) for the preserved stable download.
+Start with [Installation](../installation.md). Read [Notation](notation.md) for parameter names, [Version differences](changes.md) for the behavior changes, and [Releases](../releases.md) for the preserved stable download.
 
 Existing catalog matrices retain their original ambient-node parameter names. Select the ambient compatibility convention to reproduce them; their coordinate conventions remain unchanged.
 

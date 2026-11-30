@@ -7,7 +7,7 @@ description: Small quantum multiplication for flag varieties, with exact matrice
 The full flag variety `Fl(1,2;3)` illustrates the untwisted calculation.
 See [Flag varieties and sections](additional.md) for the other computed flag examples.
 
-For the kept-root beta convention and copyable browser/CLI syntax, see [How to Use](../how-to-use.md).
+For the kept-root beta convention and copyable browser/CLI syntax, see the [flag software guide](../software/flags-1.0.6.md).
 
 The displayed matrices are \(A(\mathbf 1)\), first-Chern quantum multiplication on the returned ambient space, with columns as images of the ordered basis. The returned grading is \(G=\operatorname{diag}(\operatorname{codim} e_i-\dim X/2)\). Spectral tables state their own parameter point. See [notation and scope](notation.md).
 
@@ -27,7 +27,7 @@ can be copied into a GW-invariant request.
 
 <span id="afl123"></span>
 ### (a)  Fl(1,2,3)
-- **Ambient Space:** `$A2$`
+- **Lie algebra:** `A2`
 - **Dimension:** $3$
 - **Ambient Index:** $2$
 - **Basis Rank:** $6$

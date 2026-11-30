@@ -35,8 +35,8 @@ FANOGRAPHY_INPUTS = {
 }
 
 FIELD_TEXT_RE = {
-    'ambient': re.compile(r'^\s*- \*\*Ambient Space:\*\*\s*`\$?([^`$\n]+)\$?`', re.MULTILINE),
-    'keep': re.compile(r'^\s*- \*\*Keep Nodes:\*\*\s*`([^`]*)`', re.MULTILINE),
+    'ambient': re.compile(r'^\s*- \*\*Lie algebra:\*\*\s*`\$?([^`$\n]+)\$?`', re.MULTILINE),
+    'keep': re.compile(r'^\s*- \*\*Kept simple roots:\*\*\s*`([^`]*)`', re.MULTILINE),
     'bundle': re.compile(r'^\s*- \*\*Bundle K:\*\*\s*`([^`]*)`', re.MULTILINE),
 }
 
@@ -132,7 +132,7 @@ def validate() -> list[str]:
             type_match = re.search(r'Realization type:\*?\s*([^\n]+)', card.text)
             if type_match and not type_match.group(1).strip(' `*_:.'):
                 errors.append(f'{prefix}: empty realization type')
-            if 'Catalog only' in card.text and 'Ambient Space:' in card.text:
+            if 'Catalog only' in card.text and 'Lie algebra:' in card.text:
                 errors.append(f'{prefix}: catalog-only entry must not advertise an ambient space')
             if card.title in FANOGRAPHY_INPUTS:
                 expected = FANOGRAPHY_INPUTS[card.title]
@@ -171,7 +171,7 @@ def validate() -> list[str]:
                 errors.append(f'{prefix}: anchor \"{card.anchor}\" does not match normalized title \"{normalize_anchor(card.title)}\"')
         # Only populated catalog cards need all numerical metadata. Catalog-only
         # Fanography records deliberately have no geometry fields.
-        if 'Ambient Space:' in card.text:
+        if 'Lie algebra:' in card.text:
             for key in ('dimension', 'index', 'rank'):
                 if key not in values:
                     errors.append(f'{prefix}: missing {key} metadata')

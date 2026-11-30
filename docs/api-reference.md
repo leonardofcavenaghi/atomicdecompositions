@@ -1,5 +1,5 @@
 ---
-description: Python API for gwflags: flag varieties, homogeneous bundles, Gromov-Witten invariants, and small quantum multiplication.
+description: "Python API for gwflags: flag varieties, homogeneous bundles, Gromov–Witten invariants, and small quantum multiplication."
 ---
 
 # GWFlags Python API Reference (`1.0.6.dev0`)
@@ -20,7 +20,7 @@ arithmetic is exact (`fractions.Fraction`) and semisimple products such as
 
 ## 2. Virtual localization (`gwflags/localization.py`)
 
-`GWCalculator` implements Graber--Pandharipande genus-zero virtual
+`GWCalculator` implements Graber–Pandharipande genus-zero virtual
 localization on decorated trees:
 
 - `rfactor(w)` evaluates the fixed-point Euler factor;
@@ -136,8 +136,8 @@ per-beta blocks over forked processes.
 - `classes`, `class_words()`, `schubert(word)`, and `pt` expose the minimal
   Schubert representatives;
 - `gw_raw(...)` returns the unspecialized symbolic localization sum;
-- `eigenvalues(M, at_one=True)` computes the spectrum after setting all
-  Novikov variables to one.
+- `eigenvalues(M, at_one=False)` returns the eigenvalues of `M`; with
+  `at_one=True` all Novikov variables are first set to one.
 
 ## 5. Schubert words and interface syntax
 

@@ -17,4 +17,10 @@ def on_post_build(config):
         doc = by_location[location]
         keywords = " · ".join(record["keywords"])
         doc["text"] += " " + keywords
+        # Record H1s are TeX; show the plain Unicode catalogue title in search results.
+        doc["title"] = record["title"]
+    for doc in index["docs"]:
+        # Search snippets are plain text: drop inline/display math delimiters.
+        for delimiter in ("\\(", "\\)", "\\[", "\\]"):
+            doc["text"] = doc["text"].replace(delimiter, "")
     path.write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")))

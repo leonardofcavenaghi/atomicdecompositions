@@ -39,7 +39,7 @@ Its nonvanishing proves that these quantum powers span the computed space. The *
 
 The matrix size \(N\) is the ambient cohomology dimension, which may differ from both the full rational Hodge-invariant dimension and the total cohomology dimension. Atomic interpretations drawn from these matrices require the cohomological and genericity hypotheses stated with each result. A zero cyclic determinant at a particular point does not imply vanishing at every point.
 
-The **Recorded Chern index** uses the presentation's convention. In the original flag collection it is an ambient Chern gcd: a conic has ambient gcd one in \(\mathbb P^2\), but intrinsic Fano index two. A point has no geometric Fano index defined by that gcd. In the table, \(h(1,1)\) means \(h^{1,1}(X)\); a dash indicates that no value is asserted in this summary.
+The **Recorded Chern index** uses the presentation's convention. In the original flag collection it is an ambient Chern gcd: a conic has ambient gcd one in \(\mathbb P^2\), but intrinsic Fano index two. A point has no geometric Fano index defined by that gcd. In the table, \(h(1,1)\) means \(h^{1,1}(X)\).
 
 [Complete notation key](notation.md) · [Geometric constructions and references](sources.md) · [Exact datasets](datasets.md) · [Atomic invariants](atomic-invariants.md)
 

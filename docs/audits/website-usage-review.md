@@ -6,4 +6,4 @@ search:
 
 # Using gwflags
 
-See the [documentation](../how-to-use.md).
+See the [documentation](../software/flags-1.0.6.md).

@@ -77,7 +77,7 @@ mjx-math {
 .geometry-card { border:1px solid var(--md-default-fg-color--lightest); border-top:4px solid; border-radius:6px; padding:1rem 1.2rem; }
 .geometry-card.flags { border-top-color:#526cfe; }
 .geometry-card.toric { border-top-color:#009688; }
-.geometry-card h2 { margin-top:0.3em; }
+.geometry-card h3 { margin-top:0.3em; }
 
 /* Bound intrinsic SVG and table widths to the reading column. */
 .md-content, .md-content__inner { min-width: 0; }
@@ -119,3 +119,7 @@ mjx-math {
   .md-typeset div.arithmatex > mjx-container { width: auto !important; }
   .md-typeset div.arithmatex mjx-container > svg { max-width: none !important; }
 }
+
+/* Long inline formulas in table cells: keep their natural size (the table
+   scrolls) instead of shrinking the SVG to the cell width. */
+.md-typeset td span.arithmatex mjx-container > svg { max-width: none !important; }

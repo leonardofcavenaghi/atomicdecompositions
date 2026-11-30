@@ -6,6 +6,6 @@ search:
 
 # Mathematical notes
 
-See [Methods and conventions](methodology.md) for the mathematical scope and
+See [Localization on flag varieties](methodology.md) for the mathematical scope and
 verification procedures, and the [catalog](catalog/index.md) for the current
 matrices and their inputs.

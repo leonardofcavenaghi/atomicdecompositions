@@ -8,6 +8,8 @@ The unit cyclic determinant, the full Hodge-invariant sector and the action on p
 
 The entries below give exact analysis points, cyclicity results and atomic Hodge invariants under their stated geometric hypotheses. A vanishing determinant at the tested points leaves cyclicity at other parameters open.
 
+Coarse Hodge atoms and the invariants \((\rho_\alpha, P_\alpha(t))\) are those of L. Katzarkov, M. Kontsevich, T. Pantev and T. Y. Yu, [*Birational invariants from Hodge structures and quantum multiplication*](https://arxiv.org/abs/2508.05105) (Hodge atoms and coarse Hodge-atom invariants).
+
 [Download exact points, determinants, Hodge data and factors](../data/atomic-invariants.json).
 
 ## What the invariants mean
@@ -28,7 +30,7 @@ The matrix must span the full Hodge-invariant sector, have a nonzero unit determ
 
 The finite numerical point is a display normalization. The corresponding admissible small-locus point is obtained by homogeneous Novikov rescaling along the ample anticanonical class. The non-further-splitting criterion then identifies the local coarse factors. The [mathematical conventions](../toric/mathematics.md) state the criterion and the distinction between ambient computations and full Hodge data.
 
-For projective complete intersections of index one, the primitive eigenvalue uses the factorial correction described in [Hu, Proposition 5.9 and the index-one shift](https://arxiv.org/html/1501.03683v6). The two exceptional Hodge reconstructions use the projective incidence/blow-up model and [Mukai’s genus-twelve model](https://www.kurims.kyoto-u.ac.jp/~mukai/paper/Trieste.pdf); the ordinary Gushel–Mukai Hodge data appear in [Debarre, §5.1](https://arxiv.org/html/2001.03485). For those two Hodge reconstructions, characteristic numbers were checked independently at two exact torus points.
+For projective complete intersections of index one, the primitive eigenvalue uses the factorial correction described in X. Hu, [*Big quantum cohomology of Fano complete intersections*](https://arxiv.org/abs/1501.03683v6), Proposition 5.9 and the index-one shift. The two exceptional Hodge reconstructions use the projective incidence/blow-up model and [Mukai’s genus-twelve model](https://www.kurims.kyoto-u.ac.jp/~mukai/paper/Trieste.pdf); the ordinary Gushel–Mukai Hodge data appear in [Debarre, §5.1](https://arxiv.org/html/2001.03485). For those two Hodge reconstructions, characteristic numbers were checked independently at two exact torus points.
 
 For the [incidence complete intersection in Fl(1,2,5)](additional.md#fl125o01o02o10gm20) and the [cubic-divisor construction CKP-551](records/ckp-551.md), the very-general Hodge-invariant ranks are both 14, while the ambient matrices have ranks 9 and 8. Their nonzero ambient determinants therefore do not certify full atomic decompositions.
 
@@ -42,7 +44,7 @@ For the [incidence complete intersection in Fl(1,2,5)](additional.md#fl125o01o02
 
 **Projective complete intersection of index one.** For a projective complete intersection of degrees \(d_1,\ldots,d_s\) and index one, the primitive eigenvalue is \(-\bigl(\prod_i d_i!\bigr)q\); the source and shift are cited above.
 
-**Odd middle cohomology.** When unit-cyclic first-Chern multiplication generates all even cohomology and odd cohomology is middle-dimensional, each generalized eigenspace \(H^3_\lambda\) over \(\overline{\mathbb Q}\) carries a nondegenerate Poincaré pairing by Frobenius self-adjointness. If \(H^3_\lambda\neq 0\), choosing \(\alpha,\beta\in H^3_\lambda\) with \((\alpha,\beta)=1\) gives a nonzero element \(\Theta=\alpha\star\beta\in H^{\mathrm{even}}_\lambda\) satisfying \(\Theta\star\Theta=-(\alpha\star\alpha)\star(\beta\star\beta)=0\) by graded-commutativity and associativity. Hence \(\lambda\) must be a repeated root of \(\chi_A(z)\). When \(\chi_A(z)\) has a unique repeated factor and that factor is linear, all odd cohomology lies on that rational eigenvalue.
+**Odd middle cohomology.** When unit-cyclic first-Chern multiplication generates all even cohomology and odd cohomology is middle-dimensional, each generalized eigenspace \(H^{\mathrm{odd}}_\lambda\) over \(\overline{\mathbb Q}\) carries a nondegenerate Poincaré pairing by Frobenius self-adjointness. If \(H^{\mathrm{odd}}_\lambda\neq 0\), choosing \(\alpha,\beta\in H^{\mathrm{odd}}_\lambda\) with \((\alpha,\beta)=1\) gives a nonzero element \(\Theta=\alpha\star\beta\in H^{\mathrm{even}}_\lambda\) satisfying \(\Theta\star\Theta=-(\alpha\star\alpha)\star(\beta\star\beta)=0\) by graded-commutativity and associativity. Hence \(\lambda\) must be a repeated root of \(\chi_A(z)\). When \(\chi_A(z)\) has a unique repeated factor and that factor is linear, all odd cohomology lies on that rational eigenvalue.
 
 **Projective bundle over a cubic threefold.** In CKP-169 and CKP-567, the projective-bundle theorem gives two Tate-shifted copies of the cubic threefold middle Hodge structure. A simple one-dimensional even spectral factor cannot carry odd cohomology: nondegeneracy and associativity would contradict the square-zero relation of an odd class. Hence all odd classes lie on the unique repeated quadratic factor. Absolute irreducibility of cubic-threefold monodromy reduces the action to a rational \(2\times 2\) multiplicity operator; each of its two roots carries one copy, with Hodge polynomial \(5t+5t^{-1}\).
 

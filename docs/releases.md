@@ -22,6 +22,12 @@ The flag updates introduce parameter-name choices, correct empty CLI insertions 
 
 Contributor and maintenance guides describe the source tree, distribution snapshots, mathematical collections, generators and validation procedures. A machine-readable repository catalogue checks that tracked files, software distributions and exact datasets are registered. Historical utilities are indexed separately from maintained tools.
 
+## GKMtools.jl companion page and website audit — 2026-11-29
+
+- New page on the Julia/OSCAR package [GKMtools.jl](software/gkmtools.md) by Daniel Holmes and Giosuè Muratore, with text revised by its authors, the parabolic-root convention, and a cross-verified cubic-fourfold example.
+- Display formulas render on phone screens.
+- Corrections from an independent review of the website: catalogue cards use the GUI field names, the Verra fourfold record shows its operator, search results show plain titles, and the mathematical pages cite their sources in full.
+
 ## Catalogue notation and spectral data — 2026-11-14
 
 - The spinor-tenfold section by five hyperplanes and a quadric includes a fresh exact matrix, connection exponents and very-general atomic Hodge invariants.

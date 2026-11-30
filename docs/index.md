@@ -1,5 +1,5 @@
 ---
-title: GEOATOMS — Quantum cohomology and varieties
+title: Quantum cohomology and varieties
 description: A universal catalogue of varieties and complete intersections, with exact quantum-cohomology data and flag and toric localization software.
 ---
 

@@ -34,7 +34,7 @@ Open <http://127.0.0.1:8650/flag/>. The [combined guide](combined.md) describes 
 
 ## Input fields
 
-The flag fields use the same conventions as the [original flag guide](flags-1.0.6.md): algebra names such as `A4` or `A2xA2`; 1-based kept nodes; semicolon-separated bundle summands; and beta in kept-root order or zero-padded ambient-root coordinates.
+The flag fields use the same conventions as the [flag 1.0.6.dev0 guide](flags-1.0.6.md): algebra names such as `A4` or `A2xA2`; 1-based kept nodes; semicolon-separated bundle summands; and beta in kept-root order or zero-padded ambient-root coordinates.
 
 Examples of **Bundle K** are `3`, `1,1;2,2`, `Q(2)`, `dual(S(2))` and `osum(Q(2),O(1))`. The node must be kept, and S/Q constructions require a supported type A factor. Python list notation such as `[[3]]` belongs to the Python API, not the form.
 

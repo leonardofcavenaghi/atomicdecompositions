@@ -1,5 +1,5 @@
 ---
-description: Run gwflags to compute exact genus-zero Gromov-Witten invariants and small quantum multiplication for flag varieties and complete intersections.
+description: Run gwflags to compute exact genus-zero Gromov–Witten invariants and small quantum multiplication for flag varieties and complete intersections.
 ---
 
 # Preserved original flag software (v1.0.5)
@@ -325,7 +325,7 @@ allows the documented constructors and rejects arbitrary Python code.
 ### Before computing
 
 1. Confirm that every component uses the same algebra and kept nodes.
-2. Use **Describe this space** first; it reports the resulting bundle rank.
+2. Use **Describe this space** first; it reports the resulting dimension (ambient dimension minus the bundle rank).
 3. Ensure the combined bundle is curvewise convex for the requested twisted
    computation. A non-convex bundle is reported as an error rather than being
    silently accepted.

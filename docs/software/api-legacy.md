@@ -1,5 +1,5 @@
 ---
-description: Python API for gwflags: flag varieties, homogeneous bundles, Gromov-Witten invariants, and small quantum multiplication.
+description: "Python API for gwflags: flag varieties, homogeneous bundles, Gromov–Witten invariants, and small quantum multiplication."
 ---
 
 # Original v1.0.5 API reference
@@ -18,7 +18,7 @@ arithmetic is exact (`fractions.Fraction`) and semisimple products such as
 
 ## 2. Virtual localization (`gwflags/localization.py`)
 
-`GWCalculator` implements Graber--Pandharipande genus-zero virtual
+`GWCalculator` implements Graber–Pandharipande genus-zero virtual
 localization on decorated trees:
 
 - `rfactor(w)` evaluates the fixed-point Euler factor;
@@ -61,7 +61,7 @@ example `[[1], [2]]` for `O(1) + O(2)` on a one-generator space.
 
 ## 4. Main interface (`gwflags/__init__.py`)
 
-### `FlagVariety(algebra, roots_that_stay, backend=None)`
+### `FlagVariety(algebra, roots_that_stay, backend=None, seed=0)`
 
 `roots_that_stay` is a distinct list of 1-based simple-root nodes not in the
 parabolic, in the order used for Picard coordinates. For example,
@@ -136,8 +136,8 @@ per-beta blocks over forked processes.
 - `classes`, `class_words()`, `schubert(word)`, and `pt` expose the minimal
   Schubert representatives;
 - `gw_raw(...)` returns the unspecialized symbolic localization sum;
-- `eigenvalues(M, at_one=True)` computes the spectrum after setting all
-  Novikov variables to one.
+- `eigenvalues(M, at_one=False)` returns the eigenvalues of `M`; with
+  `at_one=True` all Novikov variables are first set to one.
 
 ## 5. Schubert words and interface syntax
 

@@ -11,7 +11,7 @@ define a geometric Fano index. See the [catalog conventions](index.md).
 
 This section contains complete intersections inside this geometric family, systematically organized by dimension and ambient index.
 
-For the kept-root beta convention and copyable browser/CLI syntax, see [How to Use](../how-to-use.md).
+For the kept-root beta convention and copyable browser/CLI syntax, see the [flag software guide](../software/flags-1.0.6.md).
 
 The displayed matrices are \(A(\mathbf 1)\), first-Chern quantum multiplication on the returned ambient space, with columns as images of the ordered basis. The returned grading is \(G=\operatorname{diag}(\operatorname{codim} e_i-\dim X/2)\). Spectral tables state their own parameter point. See [notation and scope](notation.md).
 
@@ -35,7 +35,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr26"></span>
 ??? example "Gr(2,6)"
-    - **Ambient Space:** `$A5$`
+    - **Lie algebra:** `A5`
     - **Dimension:** $8$
     - **Ambient Index:** $6$
     - **Basis Rank:** $15$
@@ -92,7 +92,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr26o1"></span>
 ??? example "Gr(2,6) / O(1)"
-    - **Ambient Space:** `$A5$`
+    - **Lie algebra:** `A5`
     - **Dimension:** $7$
     - **Ambient Index:** $5$
     - **Basis Rank:** $12$
@@ -150,7 +150,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr25"></span>
 ??? example "Gr(2,5)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $6$
     - **Ambient Index:** $5$
     - **Basis Rank:** $10$
@@ -194,7 +194,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr35"></span>
 ??? example "Gr(3,5)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $6$
     - **Ambient Index:** $5$
     - **Basis Rank:** $10$
@@ -238,7 +238,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr26o1o1"></span>
 ??? example "Gr(2,6) / O(1)+O(1)"
-    - **Ambient Space:** `$A5$`
+    - **Lie algebra:** `A5`
     - **Dimension:** $6$
     - **Ambient Index:** $4$
     - **Basis Rank:** $10$
@@ -283,7 +283,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr26o1o2"></span>
 ??? example "Gr(2,6) / O(1)+O(2)"
-    - **Ambient Space:** `$A5$`
+    - **Lie algebra:** `A5`
     - **Dimension:** $6$
     - **Ambient Index:** $3$
     - **Basis Rank:** $10$
@@ -343,7 +343,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr25o1"></span>
 ??? example "Gr(2,5) / O(1)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $5$
     - **Ambient Index:** $4$
     - **Basis Rank:** $8$
@@ -383,7 +383,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr35o1"></span>
 ??? example "Gr(3,5) / O(1)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $5$
     - **Ambient Index:** $4$
     - **Basis Rank:** $8$
@@ -423,7 +423,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr25o2"></span>
 ??? example "Gr(2,5) / O(2)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $5$
     - **Ambient Index:** $3$
     - **Basis Rank:** $8$
@@ -465,7 +465,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr35o2"></span>
 ??? example "Gr(3,5) / O(2)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $5$
     - **Ambient Index:** $3$
     - **Basis Rank:** $8$
@@ -507,7 +507,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr26o1o1o1"></span>
 ??? example "Gr(2,6) / O(1)+O(1)+O(1)"
-    - **Ambient Space:** `$A5$`
+    - **Lie algebra:** `A5`
     - **Dimension:** $5$
     - **Ambient Index:** $3$
     - **Basis Rank:** $8$
@@ -556,7 +556,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr25o3"></span>
 ??? example "Gr(2,5) / O(3)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $5$
     - **Ambient Index:** $2$
     - **Basis Rank:** $8$
@@ -598,7 +598,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr35o3"></span>
 ??? example "Gr(3,5) / O(3)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $5$
     - **Ambient Index:** $2$
     - **Basis Rank:** $8$
@@ -639,14 +639,12 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
     
 
-    ***
-    *Note: This catalog is automatically generated.*
 
 ---
 
 <span id="gr26o1o1o2"></span>
 ??? example "Gr(2,6) / O(1)+O(1)+O(2)"
-    - **Ambient Space:** `$A5$`
+    - **Lie algebra:** `A5`
     - **Dimension:** $5$
     - **Ambient Index:** $2$
     - **Basis Rank:** $8$
@@ -708,7 +706,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr45"></span>
 ??? example "Gr(4,5)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $4$
     - **Ambient Index:** $5$
     - **Basis Rank:** $5$
@@ -751,7 +749,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr24"></span>
 ??? example "Gr(2,4)"
-    - **Ambient Space:** `$A3$`
+    - **Lie algebra:** `A3`
     - **Dimension:** $4$
     - **Ambient Index:** $4$
     - **Basis Rank:** $6$
@@ -795,7 +793,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr25o1o1"></span>
 ??? example "Gr(2,5) / O(1)+O(1)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $4$
     - **Ambient Index:** $3$
     - **Basis Rank:** $6$
@@ -835,7 +833,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr35o1o1"></span>
 ??? example "Gr(3,5) / O(1)+O(1)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $4$
     - **Ambient Index:** $3$
     - **Basis Rank:** $6$
@@ -875,7 +873,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr25o1o2"></span>
 ??? example "Gr(2,5) / O(1)+O(2)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $4$
     - **Ambient Index:** $2$
     - **Basis Rank:** $6$
@@ -917,7 +915,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr35o1o2"></span>
 ??? example "Gr(3,5) / O(1)+O(2)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $4$
     - **Ambient Index:** $2$
     - **Basis Rank:** $6$
@@ -959,7 +957,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr25o1o3"></span>
 ??? example "Gr(2,5) / O(1)+O(3)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $4$
     - **Ambient Index:** $1$
     - **Basis Rank:** $6$
@@ -1001,7 +999,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr25o2o2"></span>
 ??? example "Gr(2,5) / O(2)+O(2)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $4$
     - **Ambient Index:** $1$
     - **Basis Rank:** $6$
@@ -1043,7 +1041,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr35o1o3"></span>
 ??? example "Gr(3,5) / O(1)+O(3)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $4$
     - **Ambient Index:** $1$
     - **Basis Rank:** $6$
@@ -1085,7 +1083,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr35o2o2"></span>
 ??? example "Gr(3,5) / O(2)+O(2)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $4$
     - **Ambient Index:** $1$
     - **Basis Rank:** $6$
@@ -1147,7 +1145,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr34"></span>
 ??? example "Gr(3,4)"
-    - **Ambient Space:** `$A3$`
+    - **Lie algebra:** `A3`
     - **Dimension:** $3$
     - **Ambient Index:** $4$
     - **Basis Rank:** $4$
@@ -1191,7 +1189,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr45o1"></span>
 ??? example "Gr(4,5) / O(1)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $3$
     - **Ambient Index:** $4$
     - **Basis Rank:** $4$
@@ -1236,7 +1234,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr24o1"></span>
 ??? example "Gr(2,4) / O(1)"
-    - **Ambient Space:** `$A3$`
+    - **Lie algebra:** `A3`
     - **Dimension:** $3$
     - **Ambient Index:** $3$
     - **Basis Rank:** $4$
@@ -1278,7 +1276,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr45o2"></span>
 ??? example "Gr(4,5) / O(2)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $3$
     - **Ambient Index:** $3$
     - **Basis Rank:** $4$
@@ -1321,7 +1319,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr24o2"></span>
 ??? example "Gr(2,4) / O(2)"
-    - **Ambient Space:** `$A3$`
+    - **Lie algebra:** `A3`
     - **Dimension:** $3$
     - **Ambient Index:** $2$
     - **Basis Rank:** $4$
@@ -1365,7 +1363,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr25o1o1o1"></span>
 ??? example "Gr(2,5) / O(1)+O(1)+O(1)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $3$
     - **Ambient Index:** $2$
     - **Basis Rank:** $4$
@@ -1405,7 +1403,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr35o1o1o1"></span>
 ??? example "Gr(3,5) / O(1)+O(1)+O(1)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $3$
     - **Ambient Index:** $2$
     - **Basis Rank:** $4$
@@ -1445,7 +1443,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr45o3"></span>
 ??? example "Gr(4,5) / O(3)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $3$
     - **Ambient Index:** $2$
     - **Basis Rank:** $4$
@@ -1488,7 +1486,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr24o3"></span>
 ??? example "Gr(2,4) / O(3)"
-    - **Ambient Space:** `$A3$`
+    - **Lie algebra:** `A3`
     - **Dimension:** $3$
     - **Ambient Index:** $1$
     - **Basis Rank:** $4$
@@ -1530,7 +1528,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr25o1o1o2"></span>
 ??? example "Gr(2,5) / O(1)+O(1)+O(2)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $3$
     - **Ambient Index:** $1$
     - **Basis Rank:** $4$
@@ -1572,7 +1570,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr35o1o1o2"></span>
 ??? example "Gr(3,5) / O(1)+O(1)+O(2)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $3$
     - **Ambient Index:** $1$
     - **Basis Rank:** $4$
@@ -1614,7 +1612,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr45o4"></span>
 ??? example "Gr(4,5) / O(4)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $3$
     - **Ambient Index:** $1$
     - **Basis Rank:** $4$
@@ -1673,7 +1671,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr34o1"></span>
 ??? example "Gr(3,4) / O(1)"
-    - **Ambient Space:** `$A3$`
+    - **Lie algebra:** `A3`
     - **Dimension:** $2$
     - **Ambient Index:** $3$
     - **Basis Rank:** $3$
@@ -1715,7 +1713,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr45o1o1"></span>
 ??? example "Gr(4,5) / O(1)+O(1)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $2$
     - **Ambient Index:** $3$
     - **Basis Rank:** $3$
@@ -1758,7 +1756,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr24o1o1"></span>
 ??? example "Gr(2,4) / O(1)+O(1)"
-    - **Ambient Space:** `$A3$`
+    - **Lie algebra:** `A3`
     - **Dimension:** $2$
     - **Ambient Index:** $2$
     - **Basis Rank:** $3$
@@ -1802,7 +1800,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr34o2"></span>
 ??? example "Gr(3,4) / O(2)"
-    - **Ambient Space:** `$A3$`
+    - **Lie algebra:** `A3`
     - **Dimension:** $2$
     - **Ambient Index:** $2$
     - **Basis Rank:** $3$
@@ -1846,7 +1844,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr45o1o2"></span>
 ??? example "Gr(4,5) / O(1)+O(2)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $2$
     - **Ambient Index:** $2$
     - **Basis Rank:** $3$
@@ -1891,7 +1889,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr24o1o2"></span>
 ??? example "Gr(2,4) / O(1)+O(2)"
-    - **Ambient Space:** `$A3$`
+    - **Lie algebra:** `A3`
     - **Dimension:** $2$
     - **Ambient Index:** $1$
     - **Basis Rank:** $3$
@@ -1933,7 +1931,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr34o3"></span>
 ??? example "Gr(3,4) / O(3)"
-    - **Ambient Space:** `$A3$`
+    - **Lie algebra:** `A3`
     - **Dimension:** $2$
     - **Ambient Index:** $1$
     - **Basis Rank:** $3$
@@ -1975,7 +1973,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr45o1o3"></span>
 ??? example "Gr(4,5) / O(1)+O(3)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $2$
     - **Ambient Index:** $1$
     - **Basis Rank:** $3$
@@ -2018,7 +2016,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr45o2o2"></span>
 ??? example "Gr(4,5) / O(2)+O(2)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $2$
     - **Ambient Index:** $1$
     - **Basis Rank:** $3$
@@ -2073,7 +2071,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr34o1o1"></span>
 ??? example "Gr(3,4) / O(1)+O(1)"
-    - **Ambient Space:** `$A3$`
+    - **Lie algebra:** `A3`
     - **Dimension:** $1$
     - **Ambient Index:** $2$
     - **Basis Rank:** $2$
@@ -2115,7 +2113,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr45o1o1o1"></span>
 ??? example "Gr(4,5) / O(1)+O(1)+O(1)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $1$
     - **Ambient Index:** $2$
     - **Basis Rank:** $2$
@@ -2158,7 +2156,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr24o1o1o1"></span>
 ??? example "Gr(2,4) / O(1)+O(1)+O(1)"
-    - **Ambient Space:** `$A3$`
+    - **Lie algebra:** `A3`
     - **Dimension:** $1$
     - **Ambient Index:** $1$
     - **Basis Rank:** $2$
@@ -2200,7 +2198,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr34o1o2"></span>
 ??? example "Gr(3,4) / O(1)+O(2)"
-    - **Ambient Space:** `$A3$`
+    - **Lie algebra:** `A3`
     - **Dimension:** $1$
     - **Ambient Index:** $1$
     - **Basis Rank:** $2$
@@ -2242,7 +2240,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr45o1o1o2"></span>
 ??? example "Gr(4,5) / O(1)+O(1)+O(2)"
-    - **Ambient Space:** `$A4$`
+    - **Lie algebra:** `A4`
     - **Dimension:** $1$
     - **Ambient Index:** $1$
     - **Basis Rank:** $2$
@@ -2293,7 +2291,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 <span id="gr34o1o1o1"></span>
 ??? example "Gr(3,4) / O(1)+O(1)+O(1)"
-    - **Ambient Space:** `$A3$`
+    - **Lie algebra:** `A3`
     - **Dimension:** $0$
     - **Ambient Index:** $1$
     - **Basis Rank:** $1$
