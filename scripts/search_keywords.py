@@ -1,5 +1,6 @@
 """Index scientific catalogue keywords without displaying metadata paragraphs."""
 import json
+import re
 from pathlib import Path
 from mkdocs.plugins import event_priority
 
@@ -19,8 +20,13 @@ def on_post_build(config):
         doc["text"] += " " + keywords
         # Record H1s are TeX; show the plain Unicode catalogue title in search results.
         doc["title"] = record["title"]
+        # Titles name the construction; the CKP/HLM source label is a search tag,
+        # so a query such as "CKP-702" still ranks its record first.
+        if re.fullmatch(r"(?:CKP|HLM)-\d+", record["id"]):
+            doc["tags"] = [record["id"]]
     for doc in index["docs"]:
         # Search snippets are plain text: drop inline/display math delimiters.
         for delimiter in ("\\(", "\\)", "\\[", "\\]"):
             doc["text"] = doc["text"].replace(delimiter, "")
+            doc["title"] = doc["title"].replace(delimiter, "")
     path.write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")))

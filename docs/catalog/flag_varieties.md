@@ -19,7 +19,7 @@ can be copied into a GW-invariant request.
 
 ## 3-folds
 
-| Geometry | Ambient Index | Basis Rank |
+| Geometry | Ambient index | Basis rank |
 |---|---|---|
 | [(a) Fl(1,2,3)](#afl123) | 2 | 6 |
 

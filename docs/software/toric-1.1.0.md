@@ -115,4 +115,4 @@ Ambient toric Hodge diamonds come from the fan. Full CI Hodge support is limited
 - Leave insertions empty for an unmarked invariant; `one` means one marked unit insertion.
 - Inspect warnings about truncation or Mori assumptions before treating a matrix as complete.
 
-See [Notation and compatibility](notation.md), [Version differences](changes.md), [Input/output conventions](input-output.md) for result formats and [Version comparison](launch-2026-11.md) for the differences between distributions.
+See [Notation and compatibility](notation.md) and [Version differences](changes.md) for parameter names and behavior changes, [Input/output conventions](input-output.md) for result formats, and [Version comparison](launch-2026-11.md) for the differences between distributions.

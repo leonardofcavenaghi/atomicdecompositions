@@ -9,8 +9,8 @@ theme:
   color:
     primary: black
   name: material
-  logo: assets/logo.jpg
-  favicon: assets/logo.jpg
+  logo: assets/logo-mark-white.png
+  favicon: assets/favicon.png
   icon:
     repo: fontawesome/brands/github
   font:
@@ -48,7 +48,8 @@ markdown_extensions:
   - md_in_html
   - footnotes
   - pymdownx.details
-  - pymdownx.tabbed
+  - pymdownx.tabbed:
+      alternate_style: true
   - pymdownx.arithmatex:
       generic: true
   - pymdownx.highlight:
@@ -92,10 +93,18 @@ nav:
       - Projective spaces: catalog/projective.md
       - Grassmannians: catalog/grassmannians.md
       - Flag varieties and sections: catalog/additional.md
+      - Full flag example: catalog/flag_varieties.md
       - Fano threefolds (Fanography): catalog/fanography.md
       - Algebraic-geometry databases: catalog/databases.md
       - Constructions and references: catalog/sources.md
-      - Atomic invariants: catalog/atomic-invariants.md
+      - Atomic invariants:
+          - Overview: catalog/atomic-invariants.md
+          - Points and curves: catalog/invariants-points-curves.md
+          - Surfaces: catalog/invariants-surfaces.md
+          - Threefolds: catalog/invariants-threefolds.md
+          - Fourfolds: catalog/invariants-fourfolds.md
+          - Fivefolds: catalog/invariants-fivefolds.md
+          - Higher dimensions: catalog/invariants-higher-dimensional.md
       - Exact datasets: catalog/datasets.md
       - Download matrices and inputs: catalog/computed.md
   - Mathematics:

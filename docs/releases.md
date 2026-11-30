@@ -24,16 +24,19 @@ Contributor and maintenance guides describe the source tree, distribution snapsh
 
 ## Catalogue standardization and editorial review — 2026-11-30
 
-- Catalogue tables name each ambient variety explicitly (for example Gr(2,5), P²×P³ or LG(3,6)), sort names naturally, and list common names and Fanography identifiers, so searching for "quartic threefold" or "Fanography 1-2" finds the entry. The dimension pages are generated and checked with the master index.
-- Record pages share one set of section names and labels; characteristic factors on the atomic-invariant pages are typeset in \(z\).
-- Cleaned downloads: search keywords for repeated exponents follow the spectral data, record statuses are current, and grading and polynomial strings no longer carry LaTeX alignment debris.
-- Rationality criteria cite Carazolli–Cavenaghi–Katzarkov–Kontsevich–Muniz Martins (arXiv:2610.06669, Theorem 4.5) and Cavenaghi–Katzarkov–Kontsevich (Theorem 7.7, as restated in arXiv:2611.16068); prose was revised throughout, with "catalogue" spelled consistently.
+- Catalogue titles name each example by its construction. Records from Coates–Kasprzyk–Prince and Hausen–Laface–Mauz cite the period ID or case number on the record page, and search still accepts `CKP-n` and `HLM-n`. Two hypersurfaces in toric fivefolds now carry their geometric names.
+- Catalogue tables name each ambient variety explicitly (for example Gr(2,5), P²×P³ or LG(3,6)), sort names with numbers compared numerically, and list common names and Fanography identifiers, so searching for "quartic threefold" or "Fanography 1-2" finds the entry. The dimension pages and the headline counts are generated or checked together with the master index.
+- Record pages share one set of section names and labels; characteristic factors on the atomic-invariant pages are typeset in \(z\); long Hodge polynomials are displayed.
+- Rationality criteria cite Carazolli–Cavenaghi–Katzarkov–Kontsevich–Muniz Martins (arXiv:2610.06669, Theorem 4.5) and, for fivefolds, Cavenaghi–Katzarkov–Kontsevich as stated in Theorem 4.10 of arXiv:2611.16068.
+- Cleaned downloads: search keywords for repeated exponents follow the spectral data, record statuses are current, and grading and polynomial strings no longer contain stray LaTeX alignment markup.
+- Navigation lists the atomic-invariant pages by dimension and the full-flag example; page titles match their navigation labels; prose was revised throughout, with "catalogue" spelled consistently; the old flag guide at `how-to-use.md` is excluded from search.
+- New header logo and favicon, and a shadow at the edge of wide tables that scroll sideways.
 
-## GKMtools.jl companion page and website audit — 2026-11-29
+## GKMtools.jl companion page and website corrections — 2026-11-29
 
-- New page on the Julia/OSCAR package [GKMtools.jl](software/gkmtools.md) by Daniel Holmes and Giosuè Muratore, with text revised by its authors, the parabolic-root convention, and a cross-verified cubic-fourfold example.
+- New page on the Julia/OSCAR package [GKMtools.jl](software/gkmtools.md) by Daniel Holmes and Giosuè Muratore, revised by its authors; it explains the parabolic-root convention and includes a cross-verified cubic-fourfold example.
 - Display formulas render on phone screens.
-- Corrections from an independent review of the website: catalogue cards use the GUI field names, the Verra fourfold record shows its operator, search results show plain titles, and the mathematical pages cite their sources in full.
+- Website corrections: catalogue cards use the GUI field names, the Verra fourfold record shows its operator, search results show plain titles, and the mathematical pages cite their sources in full.
 
 ## Catalogue notation and spectral data — 2026-11-14
 
@@ -75,7 +78,7 @@ Contributor and maintenance guides describe the source tree, distribution snapsh
 - Published symbolic matrices, bases, gradings and curve lists for 131
   completed computations.
 - Synchronized the master catalogue with the displayed entries and added exact
-  data-to-catalog validation.
+  data-to-catalogue validation.
 
 ## v1.0.3 — 2026-10-02
 

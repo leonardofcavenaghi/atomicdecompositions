@@ -1,14 +1,14 @@
 ---
-title: "Section of P_{P³}(O ⊕ O(2)^2) by 2ξ (HLM-27)"
-description: "Exact inputs, ordered basis, quantum multiplication and connection exponents for Section of P_{P³}(O ⊕ O(2)^2) by 2ξ (HLM-27)."
+title: "Section of P_{P³}(O ⊕ O(2)^2) by 2ξ"
+description: "Exact inputs, ordered basis, quantum multiplication and connection exponents for Section of P_{P³}(O ⊕ O(2)^2) by 2ξ."
 keywords: ["HLM-27", "dimension 4", "fourfold", "Complete intersection of codimension 1", "Fano", "quantum cohomology", "Gromov-Witten", "Hodge diamond", "quantum multiplication", "connection exponents", "Hausen Laface Mauz", "HLM", "Section of P_{P³}(O ⊕ O(2)^2) by 2ξ", "split projective bundle", "regularized exponent multiset", "repeated exponents"]
 ---
 
-# Complete intersection in \(\mathbb P_{\mathbb P^{3}}(\mathcal O\oplus \mathcal O(2)^{\oplus 2})\)
+# Section of \(\mathbb P_{\mathbb P^{3}}(\mathcal O\oplus \mathcal O(2)^{\oplus 2})\) by \(2\xi\)
 
 **Geometric presentation.** Ambient variety: \(\mathbb P_{\mathbb P^{3}}(\mathcal O\oplus \mathcal O(2)^{\oplus 2})\), in the quotient convention. With \(H\) the pullback of the base hyperplane class and \(\xi=c_1(\mathcal O(1))\), the defining divisors are \(2\xi\).
 
-Source identifier: **HLM-27**; see [CKP and HLM terminology](../sources.md). [Geometric identification](../sources.md#geometric-identification).
+**Source:** Hausen–Laface–Mauz, [*On smooth Fano fourfolds of Picard number two*](https://arxiv.org/abs/1907.08000), Theorem 1.1, No. 27; see [CKP and HLM references](../sources.md#ckp-and-hlm-references). [Geometric identification](../sources.md#geometric-identification).
 
 **Construction:** Complete intersection of codimension 1. **Dimension:** 4. **Index:** 1. **h(1,1):** 2.
 
@@ -46,7 +46,7 @@ Repeated entries retain their multiplicity.
 ## Geometry and Hodge diamond
 
 **Positivity:** nef defining divisors.
-**Hodge source:**  HLM-27, HLM Proposition 7.2, [1907.08000v3](https://arxiv.org/abs/1907.08000v3).
+**Hodge source:** Hausen–Laface–Mauz, No. 27 and Proposition 7.2, [arXiv:1907.08000v3](https://arxiv.org/abs/1907.08000v3).
 $\dim X=4$, $\dim Y=5$, codimension $1$, index $1$, $(-K_X)^4=64$, $e(X)=184$.
 
 

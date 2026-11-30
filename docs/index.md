@@ -1,11 +1,11 @@
 ---
-title: Quantum cohomology and varieties
+title: Varieties and quantum cohomology
 description: Exact genus-zero localization software for flag and toric varieties, and a catalogue of their complete intersections with quantum multiplication and Hodge data.
 ---
 
 # Varieties and quantum cohomology
 
-We compute genus-zero Gromov–Witten invariants and small quantum multiplication for complete intersections in flag and toric varieties by exact torus localization, and collect the results in a catalogue. Each entry gives the construction, the exact input, the matrix of first-Chern quantum multiplication on ambient cohomology with its grading, and the Hodge data and atomic invariants we could establish.
+We compute genus-zero Gromov–Witten invariants and small quantum multiplication for complete intersections in flag and toric varieties by exact torus localization, and collect the results in a catalogue. Each entry gives the construction, the exact input, the matrix of quantum multiplication by \(c_1(X)\) on ambient cohomology with its grading, and the Hodge data and atomic invariants we could establish.
 
 [Explore the catalogue](catalog/index.md){ .md-button .md-button--primary }
 [Choose and install software](installation.md){ .md-button }

@@ -1,5 +1,5 @@
 ---
-description: Mathematical conventions and verification for the gwflags catalog.
+description: Mathematical conventions and verification for the gwflags catalogue.
 search:
   exclude: true
 ---

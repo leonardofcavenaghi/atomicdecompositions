@@ -12711,7 +12711,7 @@
     },
     {
       "id": "HLM-29",
-      "title": "Verra fourfold (HLM-29)",
+      "title": "Verra fourfold",
       "record_link": "records/hlm-29.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -12806,7 +12806,7 @@
     },
     {
       "id": "HLM-27",
-      "title": "Section of P_{P³}(O ⊕ O(2)^2) by 2ξ (HLM-27)",
+      "title": "Section of P_{P³}(O ⊕ O(2)^2) by 2ξ",
       "record_link": "records/hlm-27.md",
       "dimension": 4,
       "ambient_rank": 8,
@@ -12901,7 +12901,7 @@
     },
     {
       "id": "CKP-001",
-      "title": "P⁴ (CKP-001)",
+      "title": "P⁴",
       "record_link": "records/ckp-001.md",
       "dimension": 4,
       "ambient_rank": 5,
@@ -12974,7 +12974,7 @@
     },
     {
       "id": "CKP-002",
-      "title": "Complete intersection of multidegrees (1,1) in P¹ × P⁴ (CKP-002)",
+      "title": "Complete intersection of multidegrees (1,1) in P¹ × P⁴",
       "record_link": "records/ckp-002.md",
       "dimension": 4,
       "ambient_rank": 8,
@@ -13049,7 +13049,7 @@
     },
     {
       "id": "CKP-003",
-      "title": "Quadric fourfold in P⁵ (CKP-003)",
+      "title": "Quadric fourfold in P⁵",
       "record_link": "records/ckp-003.md",
       "dimension": 4,
       "ambient_rank": 5,
@@ -13122,7 +13122,7 @@
     },
     {
       "id": "CKP-004",
-      "title": "Section of P_{P⁴}(O ⊕ O(1)) by ξ+H (CKP-004)",
+      "title": "Section of P_{P⁴}(O ⊕ O(1)) by ξ+H",
       "record_link": "records/ckp-004.md",
       "dimension": 4,
       "ambient_rank": 8,
@@ -13197,7 +13197,7 @@
     },
     {
       "id": "CKP-005",
-      "title": "Section of P_{P⁴}(O ⊕ O(2)) by ξ+H (CKP-005)",
+      "title": "Section of P_{P⁴}(O ⊕ O(2)) by ξ+H",
       "record_link": "records/ckp-005.md",
       "dimension": 4,
       "ambient_rank": 8,
@@ -13272,7 +13272,7 @@
     },
     {
       "id": "CKP-006",
-      "title": "Section of P_{P⁴}(O ⊕ O(3)) by ξ+H (CKP-006)",
+      "title": "Section of P_{P⁴}(O ⊕ O(3)) by ξ+H",
       "record_link": "records/ckp-006.md",
       "dimension": 4,
       "ambient_rank": 8,
@@ -13367,7 +13367,7 @@
     },
     {
       "id": "CKP-014",
-      "title": "Section of P_{P²}(O^3 ⊕ O(1)) by ξ+H (CKP-014)",
+      "title": "Section of P_{P²}(O^3 ⊕ O(1)) by ξ+H",
       "record_link": "records/ckp-014.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -13442,7 +13442,7 @@
     },
     {
       "id": "CKP-018",
-      "title": "Complete intersection of multidegrees (1,1), (1,1) in P² × P⁴ (CKP-018)",
+      "title": "Complete intersection of multidegrees (1,1), (1,1) in P² × P⁴",
       "record_link": "records/ckp-018.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -13517,7 +13517,7 @@
     },
     {
       "id": "CKP-026",
-      "title": "Section of P_{P¹}(O^4 ⊕ O(1)) by 2ξ (CKP-026)",
+      "title": "Section of P_{P¹}(O^4 ⊕ O(1)) by 2ξ",
       "record_link": "records/ckp-026.md",
       "dimension": 4,
       "ambient_rank": 8,
@@ -13598,7 +13598,7 @@
     },
     {
       "id": "CKP-030",
-      "title": "Complete intersection of multidegrees (1,2) in P¹ × P⁴ (CKP-030)",
+      "title": "Complete intersection of multidegrees (1,2) in P¹ × P⁴",
       "record_link": "records/ckp-030.md",
       "dimension": 4,
       "ambient_rank": 8,
@@ -13673,7 +13673,7 @@
     },
     {
       "id": "CKP-033",
-      "title": "Complete intersection (2,2) in P⁶ (CKP-033)",
+      "title": "Complete intersection (2,2) in P⁶",
       "record_link": "records/ckp-033.md",
       "dimension": 4,
       "ambient_rank": 5,
@@ -13746,7 +13746,7 @@
     },
     {
       "id": "CKP-036",
-      "title": "Section of P_{P⁴}(O^2 ⊕ O(1)) by ξ+H, ξ+H (CKP-036)",
+      "title": "Section of P_{P⁴}(O^2 ⊕ O(1)) by ξ+H, ξ+H",
       "record_link": "records/ckp-036.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -13821,7 +13821,7 @@
     },
     {
       "id": "CKP-037",
-      "title": "Cubic fourfold in P⁵ (CKP-037)",
+      "title": "Cubic fourfold in P⁵",
       "record_link": "records/ckp-037.md",
       "dimension": 4,
       "ambient_rank": 5,
@@ -13920,7 +13920,7 @@
     },
     {
       "id": "CKP-039",
-      "title": "Section of P_{P⁴}(O ⊕ O(1)) by ξ+2H (CKP-039)",
+      "title": "Section of P_{P⁴}(O ⊕ O(1)) by ξ+2H",
       "record_link": "records/ckp-039.md",
       "dimension": 4,
       "ambient_rank": 8,
@@ -14015,7 +14015,7 @@
     },
     {
       "id": "CKP-040",
-      "title": "Section of P_{P⁴}(O^2 ⊕ O(2)) by ξ+H, ξ+H (CKP-040)",
+      "title": "Section of P_{P⁴}(O^2 ⊕ O(2)) by ξ+H, ξ+H",
       "record_link": "records/ckp-040.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -14110,7 +14110,7 @@
     },
     {
       "id": "CKP-041",
-      "title": "Section of P_{P⁴}(O ⊕ O(2)) by ξ+2H (CKP-041)",
+      "title": "Section of P_{P⁴}(O ⊕ O(2)) by ξ+2H",
       "record_link": "records/ckp-041.md",
       "dimension": 4,
       "ambient_rank": 8,
@@ -14211,7 +14211,7 @@
     },
     {
       "id": "CKP-046",
-      "title": "Section of P_{P⁴}(O ⊕ O(2)) by 2H (CKP-046)",
+      "title": "Section of P_{P⁴}(O ⊕ O(2)) by 2H",
       "record_link": "records/ckp-046.md",
       "dimension": 4,
       "ambient_rank": 8,
@@ -14297,7 +14297,7 @@
     },
     {
       "id": "CKP-049",
-      "title": "Section of P_{P³}(O^2 ⊕ O(2)) by ξ+H (CKP-049)",
+      "title": "Section of P_{P³}(O^2 ⊕ O(2)) by ξ+H",
       "record_link": "records/ckp-049.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -14372,7 +14372,7 @@
     },
     {
       "id": "CKP-060",
-      "title": "Section of P_{P⁴}(O ⊕ O(1)) by 2H (CKP-060)",
+      "title": "Section of P_{P⁴}(O ⊕ O(1)) by 2H",
       "record_link": "records/ckp-060.md",
       "dimension": 4,
       "ambient_rank": 8,
@@ -14480,7 +14480,7 @@
     },
     {
       "id": "CKP-061",
-      "title": "Section of P_{P³}(O^2 ⊕ O(1)) by ξ+H (CKP-061)",
+      "title": "Section of P_{P³}(O^2 ⊕ O(1)) by ξ+H",
       "record_link": "records/ckp-061.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -14555,7 +14555,7 @@
     },
     {
       "id": "CKP-078",
-      "title": "Complete intersection of multidegrees (1,1) in P² × P³ (CKP-078)",
+      "title": "Complete intersection of multidegrees (1,1) in P² × P³",
       "record_link": "records/ckp-078.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -14630,7 +14630,7 @@
     },
     {
       "id": "CKP-102",
-      "title": "Complete intersection of multidegrees (1,1,1) in P¹ × P¹ × P³ (CKP-102)",
+      "title": "Complete intersection of multidegrees (1,1,1) in P¹ × P¹ × P³",
       "record_link": "records/ckp-102.md",
       "dimension": 4,
       "ambient_rank": 12,
@@ -14707,7 +14707,7 @@
     },
     {
       "id": "CKP-107",
-      "title": "Complete intersection of multidegrees (2,1) in P² × P³ (CKP-107)",
+      "title": "Complete intersection of multidegrees (2,1) in P² × P³",
       "record_link": "records/ckp-107.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -14782,7 +14782,7 @@
     },
     {
       "id": "CKP-111",
-      "title": "Complete intersection of multidegrees (0,2) in P¹ × P⁴ (CKP-111)",
+      "title": "Complete intersection of multidegrees (0,2) in P¹ × P⁴",
       "record_link": "records/ckp-111.md",
       "dimension": 4,
       "ambient_rank": 8,
@@ -14879,7 +14879,7 @@
     },
     {
       "id": "CKP-114",
-      "title": "Section of P_{P³}(O ⊕ O(1)^2) by ξ+H (CKP-114)",
+      "title": "Section of P_{P³}(O ⊕ O(1)^2) by ξ+H",
       "record_link": "records/ckp-114.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -14954,7 +14954,7 @@
     },
     {
       "id": "CKP-144",
-      "title": "Section of P_{P¹ × P³}(O ⊕ O(0,1)) by ξ+H1+H2 (CKP-144)",
+      "title": "Section of P_{P¹ × P³}(O ⊕ O(0,1)) by ξ+H1+H2",
       "record_link": "records/ckp-144.md",
       "dimension": 4,
       "ambient_rank": 12,
@@ -15031,7 +15031,7 @@
     },
     {
       "id": "CKP-145",
-      "title": "Section of P_{P³}(O ⊕ O(1)^2) by 2ξ (CKP-145)",
+      "title": "Section of P_{P³}(O ⊕ O(1)^2) by 2ξ",
       "record_link": "records/ckp-145.md",
       "dimension": 4,
       "ambient_rank": 8,
@@ -15106,7 +15106,7 @@
     },
     {
       "id": "CKP-155",
-      "title": "Section of P_{P¹ × P²}(O^2 ⊕ O(0,1)) by ξ+H1+H2 (CKP-155)",
+      "title": "Section of P_{P¹ × P²}(O^2 ⊕ O(0,1)) by ξ+H1+H2",
       "record_link": "records/ckp-155.md",
       "dimension": 4,
       "ambient_rank": 13,
@@ -15183,7 +15183,7 @@
     },
     {
       "id": "CKP-157",
-      "title": "Section of P_{P¹ × P³}(O ⊕ O(0,2)) by ξ+H1+H2 (CKP-157)",
+      "title": "Section of P_{P¹ × P³}(O ⊕ O(0,2)) by ξ+H1+H2",
       "record_link": "records/ckp-157.md",
       "dimension": 4,
       "ambient_rank": 12,
@@ -15281,7 +15281,7 @@
     },
     {
       "id": "CKP-160",
-      "title": "Section of P_{P³}(O^3 ⊕ O(1)) by ξ+H, ξ+H (CKP-160)",
+      "title": "Section of P_{P³}(O^3 ⊕ O(1)) by ξ+H, ξ+H",
       "record_link": "records/ckp-160.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -15356,7 +15356,7 @@
     },
     {
       "id": "CKP-169",
-      "title": "Section of P_{P⁴}(O ⊕ O(1)) by 3H (CKP-169)",
+      "title": "Section of P_{P⁴}(O ⊕ O(1)) by 3H",
       "record_link": "records/ckp-169.md",
       "dimension": 4,
       "ambient_rank": 8,
@@ -15466,7 +15466,7 @@
     },
     {
       "id": "CKP-170",
-      "title": "Section of P_{P³}(O^2 ⊕ O(1)) by ξ+2H (CKP-170)",
+      "title": "Section of P_{P³}(O^2 ⊕ O(1)) by ξ+2H",
       "record_link": "records/ckp-170.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -15541,7 +15541,7 @@
     },
     {
       "id": "CKP-172",
-      "title": "Hypersurface in a toric fivefold (CKP-172)",
+      "title": "Section of P_{P³}(O ⊕ O(1)) ×_{P³} P_{P³}(O ⊕ O(1)) by ξ1+ξ2+H",
       "record_link": "records/ckp-172.md",
       "dimension": 4,
       "ambient_rank": 12,
@@ -15639,7 +15639,7 @@
     },
     {
       "id": "CKP-174",
-      "title": "Section of P_{P³}(O^2 ⊕ O(1)) by 2ξ+H (CKP-174)",
+      "title": "Section of P_{P³}(O^2 ⊕ O(1)) by 2ξ+H",
       "record_link": "records/ckp-174.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -15740,7 +15740,7 @@
     },
     {
       "id": "CKP-175",
-      "title": "Complete intersection of multidegrees (1,1), (1,1), (1,1) in P³ × P⁴ (CKP-175)",
+      "title": "Complete intersection of multidegrees (1,1), (1,1), (1,1) in P³ × P⁴",
       "record_link": "records/ckp-175.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -15815,7 +15815,7 @@
     },
     {
       "id": "CKP-179",
-      "title": "Section of P_{P³}(O^2 ⊕ O(2)) by 2ξ+H (CKP-179)",
+      "title": "Section of P_{P³}(O^2 ⊕ O(2)) by 2ξ+H",
       "record_link": "records/ckp-179.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -15910,7 +15910,7 @@
     },
     {
       "id": "CKP-182",
-      "title": "Section of P_{P²}(O^3 ⊕ O(2)) by 2ξ (CKP-182)",
+      "title": "Section of P_{P²}(O^3 ⊕ O(2)) by 2ξ",
       "record_link": "records/ckp-182.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -15991,7 +15991,7 @@
     },
     {
       "id": "CKP-186",
-      "title": "Section of P_{P²}(O^3 ⊕ O(1)) by 2ξ (CKP-186)",
+      "title": "Section of P_{P²}(O^3 ⊕ O(1)) by 2ξ",
       "record_link": "records/ckp-186.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -16072,7 +16072,7 @@
     },
     {
       "id": "CKP-189",
-      "title": "Complete intersection of multidegrees (1,1), (1,1) in P³ × P³ (CKP-189)",
+      "title": "Complete intersection of multidegrees (1,1), (1,1) in P³ × P³",
       "record_link": "records/ckp-189.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -16147,7 +16147,7 @@
     },
     {
       "id": "CKP-233",
-      "title": "Section of P_{P²}(O^2 ⊕ O(1)^2) by 2ξ (CKP-233)",
+      "title": "Section of P_{P²}(O^2 ⊕ O(1)^2) by 2ξ",
       "record_link": "records/ckp-233.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -16228,7 +16228,7 @@
     },
     {
       "id": "CKP-247",
-      "title": "Complete intersection of multidegrees (1,1,1) in P¹ × P² × P² (CKP-247)",
+      "title": "Complete intersection of multidegrees (1,1,1) in P¹ × P² × P²",
       "record_link": "records/ckp-247.md",
       "dimension": 4,
       "ambient_rank": 13,
@@ -16305,7 +16305,7 @@
     },
     {
       "id": "CKP-314",
-      "title": "Section of P_{P²}(O^3 ⊕ O(1)) by 2ξ+H (CKP-314)",
+      "title": "Section of P_{P²}(O^3 ⊕ O(1)) by 2ξ+H",
       "record_link": "records/ckp-314.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -16400,7 +16400,7 @@
     },
     {
       "id": "CKP-320",
-      "title": "Hypersurface in a toric fivefold (CKP-320)",
+      "title": "Section of P_Z(O ⊕ O_Z(1)), Z = P_{P²}(O^2 ⊕ O(1)), by ξ1+ξ2+H",
       "record_link": "records/ckp-320.md",
       "dimension": 4,
       "ambient_rank": 13,
@@ -16498,7 +16498,7 @@
     },
     {
       "id": "CKP-322",
-      "title": "Complete intersection of multidegrees (1,1), (1,2) in P² × P⁴ (CKP-322)",
+      "title": "Complete intersection of multidegrees (1,1), (1,2) in P² × P⁴",
       "record_link": "records/ckp-322.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -16593,7 +16593,7 @@
     },
     {
       "id": "CKP-323",
-      "title": "Complete intersection of multidegrees (1,1), (2,1) in P³ × P³ (CKP-323)",
+      "title": "Complete intersection of multidegrees (1,1), (2,1) in P³ × P³",
       "record_link": "records/ckp-323.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -16668,7 +16668,7 @@
     },
     {
       "id": "CKP-327",
-      "title": "Complete intersection of multidegrees (1,2) in P² × P³ (CKP-327)",
+      "title": "Complete intersection of multidegrees (1,2) in P² × P³",
       "record_link": "records/ckp-327.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -16743,7 +16743,7 @@
     },
     {
       "id": "CKP-363",
-      "title": "Section of P_{P² × P²}(O ⊕ O(1,0)) by ξ+H1+H2 (CKP-363)",
+      "title": "Section of P_{P² × P²}(O ⊕ O(1,0)) by ξ+H1+H2",
       "record_link": "records/ckp-363.md",
       "dimension": 4,
       "ambient_rank": 13,
@@ -16820,7 +16820,7 @@
     },
     {
       "id": "CKP-432",
-      "title": "Complete intersection of multidegrees (1,1,2) in P¹ × P¹ × P³ (CKP-432)",
+      "title": "Complete intersection of multidegrees (1,1,2) in P¹ × P¹ × P³",
       "record_link": "records/ckp-432.md",
       "dimension": 4,
       "ambient_rank": 12,
@@ -16918,7 +16918,7 @@
     },
     {
       "id": "CKP-439",
-      "title": "Complete intersection of multidegrees (2,2) in P² × P³ (CKP-439)",
+      "title": "Complete intersection of multidegrees (2,2) in P² × P³",
       "record_link": "records/ckp-439.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -17019,7 +17019,7 @@
     },
     {
       "id": "CKP-450",
-      "title": "Section of P_{P² × P²}(O ⊕ O(1,1)) by ξ+H1+H2 (CKP-450)",
+      "title": "Section of P_{P² × P²}(O ⊕ O(1,1)) by ξ+H1+H2",
       "record_link": "records/ckp-450.md",
       "dimension": 4,
       "ambient_rank": 13,
@@ -17117,7 +17117,7 @@
     },
     {
       "id": "CKP-475",
-      "title": "Complete intersection of multidegrees (1,1,1,1) in P¹ × P¹ × P¹ × P² (CKP-475)",
+      "title": "Complete intersection of multidegrees (1,1,1,1) in P¹ × P¹ × P¹ × P²",
       "record_link": "records/ckp-475.md",
       "dimension": 4,
       "ambient_rank": 17,
@@ -17196,7 +17196,7 @@
     },
     {
       "id": "CKP-492",
-      "title": "Section of P_{P² × P²}(O(0,1) ⊕ O(1,0)) by ξ+H1+H2 (CKP-492)",
+      "title": "Section of P_{P² × P²}(O(0,1) ⊕ O(1,0)) by ξ+H1+H2",
       "record_link": "records/ckp-492.md",
       "dimension": 4,
       "ambient_rank": 13,
@@ -17294,7 +17294,7 @@
     },
     {
       "id": "CKP-498",
-      "title": "Section of P_{P⁴}(O ⊕ O(1)^2) by ξ+H, ξ+H (CKP-498)",
+      "title": "Section of P_{P⁴}(O ⊕ O(1)^2) by ξ+H, ξ+H",
       "record_link": "records/ckp-498.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -17389,7 +17389,7 @@
     },
     {
       "id": "CKP-535",
-      "title": "Section of P_{P¹ × P¹ × P²}(O ⊕ O(0,0,1)) by ξ+H1+H2+H3 (CKP-535)",
+      "title": "Section of P_{P¹ × P¹ × P²}(O ⊕ O(0,0,1)) by ξ+H1+H2+H3",
       "record_link": "records/ckp-535.md",
       "dimension": 4,
       "ambient_rank": 17,
@@ -17490,7 +17490,7 @@
     },
     {
       "id": "CKP-551",
-      "title": "Section of P_{P¹}(O^4 ⊕ O(1)) by 3ξ (CKP-551)",
+      "title": "Section of P_{P¹}(O^4 ⊕ O(1)) by 3ξ",
       "record_link": "records/ckp-551.md",
       "dimension": 4,
       "ambient_rank": 8,
@@ -17583,7 +17583,7 @@
     },
     {
       "id": "CKP-560",
-      "title": "Complete intersection of multidegrees (1,2,1) in P¹ × P² × P² (CKP-560)",
+      "title": "Complete intersection of multidegrees (1,2,1) in P¹ × P² × P²",
       "record_link": "records/ckp-560.md",
       "dimension": 4,
       "ambient_rank": 13,
@@ -17660,7 +17660,7 @@
     },
     {
       "id": "CKP-566",
-      "title": "Complete intersection of multidegrees (1,3) in P¹ × P⁴ (CKP-566)",
+      "title": "Complete intersection of multidegrees (1,3) in P¹ × P⁴",
       "record_link": "records/ckp-566.md",
       "dimension": 4,
       "ambient_rank": 8,
@@ -17761,7 +17761,7 @@
     },
     {
       "id": "CKP-567",
-      "title": "Complete intersection of multidegrees (0,3) in P¹ × P⁴ (CKP-567)",
+      "title": "Complete intersection of multidegrees (0,3) in P¹ × P⁴",
       "record_link": "records/ckp-567.md",
       "dimension": 4,
       "ambient_rank": 8,
@@ -17871,7 +17871,7 @@
     },
     {
       "id": "CKP-593",
-      "title": "Section of P_{P¹ × P³}(O ⊕ O(0,1)) by ξ+H1+2H2 (CKP-593)",
+      "title": "Section of P_{P¹ × P³}(O ⊕ O(0,1)) by ξ+H1+2H2",
       "record_link": "records/ckp-593.md",
       "dimension": 4,
       "ambient_rank": 12,
@@ -17969,7 +17969,7 @@
     },
     {
       "id": "CKP-594",
-      "title": "Section of P_{P² × P²}(O ⊕ O(1,0)) by ξ+H1+2H2 (CKP-594)",
+      "title": "Section of P_{P² × P²}(O ⊕ O(1,0)) by ξ+H1+2H2",
       "record_link": "records/ckp-594.md",
       "dimension": 4,
       "ambient_rank": 13,
@@ -18067,7 +18067,7 @@
     },
     {
       "id": "CKP-595",
-      "title": "Section of P_{P³}(O ⊕ O(1)^2) by 2ξ+H (CKP-595)",
+      "title": "Section of P_{P³}(O ⊕ O(1)^2) by 2ξ+H",
       "record_link": "records/ckp-595.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -18162,7 +18162,7 @@
     },
     {
       "id": "CKP-596",
-      "title": "Complete intersection (2,2,2) in P⁷ (CKP-596)",
+      "title": "Complete intersection (2,2,2) in P⁷",
       "record_link": "records/ckp-596.md",
       "dimension": 4,
       "ambient_rank": 5,
@@ -18261,7 +18261,7 @@
     },
     {
       "id": "CKP-611",
-      "title": "Section of P_{P⁴}(O^3 ⊕ O(1)) by ξ+H, ξ+H, ξ+H (CKP-611)",
+      "title": "Section of P_{P⁴}(O^3 ⊕ O(1)) by ξ+H, ξ+H, ξ+H",
       "record_link": "records/ckp-611.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -18356,7 +18356,7 @@
     },
     {
       "id": "CKP-623",
-      "title": "Complete intersection of multidegrees (1,1,1), (1,1,1) in P² × P² × P² (CKP-623)",
+      "title": "Complete intersection of multidegrees (1,1,1), (1,1,1) in P² × P² × P²",
       "record_link": "records/ckp-623.md",
       "dimension": 4,
       "ambient_rank": 14,
@@ -18454,7 +18454,7 @@
     },
     {
       "id": "CKP-628",
-      "title": "Complete intersection of multidegrees (1,1,1,1,1) in P¹ × P¹ × P¹ × P¹ × P¹ (CKP-628)",
+      "title": "Complete intersection of multidegrees (1,1,1,1,1) in P¹ × P¹ × P¹ × P¹ × P¹",
       "record_link": "records/ckp-628.md",
       "dimension": 4,
       "ambient_rank": 22,
@@ -18558,7 +18558,7 @@
     },
     {
       "id": "CKP-639",
-      "title": "Section of P_{P¹ × P²}(O^2 ⊕ O(0,1)) by 2ξ+H1+H2 (CKP-639)",
+      "title": "Section of P_{P¹ × P²}(O^2 ⊕ O(0,1)) by 2ξ+H1+H2",
       "record_link": "records/ckp-639.md",
       "dimension": 4,
       "ambient_rank": 13,
@@ -18656,7 +18656,7 @@
     },
     {
       "id": "CKP-640",
-      "title": "Complete intersection (2,3) in P⁶ (CKP-640)",
+      "title": "Complete intersection (2,3) in P⁶",
       "record_link": "records/ckp-640.md",
       "dimension": 4,
       "ambient_rank": 5,
@@ -18755,7 +18755,7 @@
     },
     {
       "id": "CKP-645",
-      "title": "Section of P_{P⁴}(O^2 ⊕ O(1)) by ξ+H, ξ+2H (CKP-645)",
+      "title": "Section of P_{P⁴}(O^2 ⊕ O(1)) by ξ+H, ξ+2H",
       "record_link": "records/ckp-645.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -18850,7 +18850,7 @@
     },
     {
       "id": "CKP-656",
-      "title": "Section of P_{P³}(O^3 ⊕ O(1)) by ξ+H, 2ξ+H (CKP-656)",
+      "title": "Section of P_{P³}(O^3 ⊕ O(1)) by ξ+H, 2ξ+H",
       "record_link": "records/ckp-656.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -18945,7 +18945,7 @@
     },
     {
       "id": "CKP-665",
-      "title": "Complete intersection of multidegrees (1,1), (1,1), (1,1), (1,1) in P⁴ × P⁴ (CKP-665)",
+      "title": "Complete intersection of multidegrees (1,1), (1,1), (1,1), (1,1) in P⁴ × P⁴",
       "record_link": "records/ckp-665.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -19040,7 +19040,7 @@
     },
     {
       "id": "CKP-667",
-      "title": "Complete intersection of multidegrees (1,1,1,2) in P¹ × P¹ × P¹ × P² (CKP-667)",
+      "title": "Complete intersection of multidegrees (1,1,1,2) in P¹ × P¹ × P¹ × P²",
       "record_link": "records/ckp-667.md",
       "dimension": 4,
       "ambient_rank": 17,
@@ -19141,7 +19141,7 @@
     },
     {
       "id": "CKP-681",
-      "title": "Complete intersection of multidegrees (1,1), (1,1), (1,2) in P³ × P⁴ (CKP-681)",
+      "title": "Complete intersection of multidegrees (1,1), (1,1), (1,2) in P³ × P⁴",
       "record_link": "records/ckp-681.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -19236,7 +19236,7 @@
     },
     {
       "id": "CKP-682",
-      "title": "Quartic fourfold in P⁵ (CKP-682)",
+      "title": "Quartic fourfold in P⁵",
       "record_link": "records/ckp-682.md",
       "dimension": 4,
       "ambient_rank": 5,
@@ -19335,7 +19335,7 @@
     },
     {
       "id": "CKP-683",
-      "title": "Section of P_{P⁴}(O ⊕ O(1)) by ξ+3H (CKP-683)",
+      "title": "Section of P_{P⁴}(O ⊕ O(1)) by ξ+3H",
       "record_link": "records/ckp-683.md",
       "dimension": 4,
       "ambient_rank": 8,
@@ -19436,7 +19436,7 @@
     },
     {
       "id": "CKP-685",
-      "title": "Section of P_{P³}(O^2 ⊕ O(1)) by 2ξ+2H (CKP-685)",
+      "title": "Section of P_{P³}(O^2 ⊕ O(1)) by 2ξ+2H",
       "record_link": "records/ckp-685.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -19531,7 +19531,7 @@
     },
     {
       "id": "CKP-688",
-      "title": "Section of P_{P²}(O^3 ⊕ O(1)) by 3ξ (CKP-688)",
+      "title": "Section of P_{P²}(O^3 ⊕ O(1)) by 3ξ",
       "record_link": "records/ckp-688.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -19654,7 +19654,7 @@
     },
     {
       "id": "CKP-691",
-      "title": "Section of P_{P²}(O^3 ⊕ O(2)) by 3ξ (CKP-691)",
+      "title": "Section of P_{P²}(O^3 ⊕ O(2)) by 3ξ",
       "record_link": "records/ckp-691.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -19777,7 +19777,7 @@
     },
     {
       "id": "CKP-694",
-      "title": "Complete intersection of multidegrees (1,3) in P² × P³ (CKP-694)",
+      "title": "Complete intersection of multidegrees (1,3) in P² × P³",
       "record_link": "records/ckp-694.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -19852,7 +19852,7 @@
     },
     {
       "id": "CKP-698",
-      "title": "Complete intersection of multidegrees (1,2,2) in P¹ × P² × P² (CKP-698)",
+      "title": "Complete intersection of multidegrees (1,2,2) in P¹ × P² × P²",
       "record_link": "records/ckp-698.md",
       "dimension": 4,
       "ambient_rank": 13,
@@ -19950,7 +19950,7 @@
     },
     {
       "id": "CKP-702",
-      "title": "Section of P_{P²}(O^2 ⊕ O(1)^2) by 3ξ (CKP-702)",
+      "title": "Section of P_{P²}(O^2 ⊕ O(1)^2) by 3ξ",
       "record_link": "records/ckp-702.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -20051,7 +20051,7 @@
     },
     {
       "id": "CKP-705",
-      "title": "Complete intersection of multidegrees (2,1), (1,2) in P³ × P³ (CKP-705)",
+      "title": "Complete intersection of multidegrees (2,1), (1,2) in P³ × P³",
       "record_link": "records/ckp-705.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -20146,7 +20146,7 @@
     },
     {
       "id": "CKP-711",
-      "title": "Complete intersection of multidegrees (1,2), (1,2) in P² × P⁴ (CKP-711)",
+      "title": "Complete intersection of multidegrees (1,2), (1,2) in P² × P⁴",
       "record_link": "records/ckp-711.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -20241,7 +20241,7 @@
     },
     {
       "id": "CKP-715",
-      "title": "Complete intersection of multidegrees (1,1), (2,2) in P³ × P³ (CKP-715)",
+      "title": "Complete intersection of multidegrees (1,1), (2,2) in P³ × P³",
       "record_link": "records/ckp-715.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -20336,7 +20336,7 @@
     },
     {
       "id": "CKP-718",
-      "title": "Section of P_{P²}(O^3 ⊕ O(1)) by 3ξ+H (CKP-718)",
+      "title": "Section of P_{P²}(O^3 ⊕ O(1)) by 3ξ+H",
       "record_link": "records/ckp-718.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -20431,7 +20431,7 @@
     },
     {
       "id": "CKP-721",
-      "title": "Complete intersection of multidegrees (1,1,3) in P¹ × P¹ × P³ (CKP-721)",
+      "title": "Complete intersection of multidegrees (1,1,3) in P¹ × P¹ × P³",
       "record_link": "records/ckp-721.md",
       "dimension": 4,
       "ambient_rank": 12,
@@ -20529,7 +20529,7 @@
     },
     {
       "id": "CKP-722",
-      "title": "Complete intersection of multidegrees (1,1), (1,3) in P² × P⁴ (CKP-722)",
+      "title": "Complete intersection of multidegrees (1,1), (1,3) in P² × P⁴",
       "record_link": "records/ckp-722.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -20624,7 +20624,7 @@
     },
     {
       "id": "CKP-726",
-      "title": "Complete intersection of multidegrees (2,3) in P² × P³ (CKP-726)",
+      "title": "Complete intersection of multidegrees (2,3) in P² × P³",
       "record_link": "records/ckp-726.md",
       "dimension": 4,
       "ambient_rank": 9,
@@ -20719,7 +20719,7 @@
     },
     {
       "id": "CKP-731",
-      "title": "Complete intersection (2,2,2,2) in P⁸ (CKP-731)",
+      "title": "Complete intersection (2,2,2,2) in P⁸",
       "record_link": "records/ckp-731.md",
       "dimension": 4,
       "ambient_rank": 5,
@@ -20818,7 +20818,7 @@
     },
     {
       "id": "CKP-733",
-      "title": "Section of P_{P¹}(O^4 ⊕ O(1)) by 4ξ (CKP-733)",
+      "title": "Section of P_{P¹}(O^4 ⊕ O(1)) by 4ξ",
       "record_link": "records/ckp-733.md",
       "dimension": 4,
       "ambient_rank": 8,
@@ -20919,7 +20919,7 @@
     },
     {
       "id": "CKP-734",
-      "title": "Complete intersection of multidegrees (1,4) in P¹ × P⁴ (CKP-734)",
+      "title": "Complete intersection of multidegrees (1,4) in P¹ × P⁴",
       "record_link": "records/ckp-734.md",
       "dimension": 4,
       "ambient_rank": 8,
@@ -21020,7 +21020,7 @@
     },
     {
       "id": "CKP-735",
-      "title": "Complete intersection (2,2,3) in P⁷ (CKP-735)",
+      "title": "Complete intersection (2,2,3) in P⁷",
       "record_link": "records/ckp-735.md",
       "dimension": 4,
       "ambient_rank": 5,
@@ -21119,7 +21119,7 @@
     },
     {
       "id": "CKP-736",
-      "title": "Complete intersection (3,3) in P⁶ (CKP-736)",
+      "title": "Complete intersection (3,3) in P⁶",
       "record_link": "records/ckp-736.md",
       "dimension": 4,
       "ambient_rank": 5,
@@ -21218,7 +21218,7 @@
     },
     {
       "id": "CKP-737",
-      "title": "Complete intersection (2,4) in P⁶ (CKP-737)",
+      "title": "Complete intersection (2,4) in P⁶",
       "record_link": "records/ckp-737.md",
       "dimension": 4,
       "ambient_rank": 5,
@@ -21317,7 +21317,7 @@
     },
     {
       "id": "CKP-738",
-      "title": "Quintic fourfold in P⁵ (CKP-738)",
+      "title": "Quintic fourfold in P⁵",
       "record_link": "records/ckp-738.md",
       "dimension": 4,
       "ambient_rank": 5,
@@ -29319,7 +29319,7 @@
     },
     {
       "id": "PB5-028",
-      "title": "Complete intersection of multidegrees (2,2) in P³ × P³",
+      "title": "Complete intersection of multidegrees (2,2) in P³ × P³ (trivial-bundle presentation)",
       "record_link": "records/pb5-028.md",
       "dimension": 5,
       "ambient_rank": 12,
@@ -29431,7 +29431,7 @@
     },
     {
       "id": "PB5-051",
-      "title": "Complete intersection of multidegrees (2,1), (1,2) in P³ × P⁴",
+      "title": "Complete intersection of multidegrees (2,1), (1,2) in P³ × P⁴ (trivial-bundle presentation)",
       "record_link": "records/pb5-051.md",
       "dimension": 5,
       "ambient_rank": 12,

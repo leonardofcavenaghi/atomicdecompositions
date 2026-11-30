@@ -383,7 +383,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="pb5-051"></span>
 
-## Complete intersection of multidegrees (2,1), (1,2) in P³ × P⁴
+## Complete intersection of multidegrees (2,1), (1,2) in P³ × P⁴ (trivial-bundle presentation)
 
 [Construction, inputs and matrix](records/pb5-051.md)
 
@@ -474,7 +474,7 @@ Full Hodge polynomial: \(P_X(t)=35t + 12 + 35t^{-1}\).
 
 <span id="pb5-028"></span>
 
-## Complete intersection of multidegrees (2,2) in P³ × P³
+## Complete intersection of multidegrees (2,2) in P³ × P³ (trivial-bundle presentation)
 
 [Construction, inputs and matrix](records/pb5-028.md)
 

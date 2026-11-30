@@ -7,7 +7,10 @@
     var table = document.querySelector(atomicPage ? '.atomic-index table' : '.md-typeset table');
     var $ = window.jQuery;
     if (!table || !$ || !$.fn.dataTable || $.fn.dataTable.isDataTable(table)) return;
-    $(table).DataTable({pageLength: 25, order: atomicPage ? [[1, 'desc'], [0, 'asc']] : [[2, 'desc'], [3, 'desc'], [0, 'asc']]});
+    // Rows are generated in natural order (dimension, index, then name with
+    // numbers compared numerically); keep that order instead of re-sorting
+    // names as plain strings.
+    $(table).DataTable({pageLength: 25, order: []});
   }
   if (typeof document$ !== 'undefined' && document$.subscribe) {
     document$.subscribe(initializeCatalog);

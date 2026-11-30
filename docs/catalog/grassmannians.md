@@ -4,7 +4,7 @@ description: Quantum multiplication matrices for Grassmannians and their Fano co
 
 # Complete intersections in Grassmannians
 
-**Index convention:** the displayed **Ambient Index** is the software's ambient
+**Index convention:** the displayed **Ambient index** is the software's ambient
 Chern gcd. A smooth conic has geometric index 2 even when this field is 1;
 the zero-dimensional linear section is a point, for which this gcd does not
 define a geometric Fano index. See the [catalogue conventions](index.md).
@@ -17,17 +17,17 @@ The displayed matrices are \(A(\mathbf 1)\), first-Chern quantum multiplication 
 
 ## Reproduce an entry in the software
 
-For a Grassmannian `Gr(k,n)`, run `A(n-1)` with **Kept simple roots** `k`.
+For a Grassmannian `Gr(k,n)`, enter the Lie algebra \(\mathsf A_{n-1}\) (for example `A5` for `Gr(2,6)`) with **Kept simple roots** `k`.
 Each displayed `/ O(d)` is one row in **Bundle K**: enter `d`, or enter
 `d1;d2;...` for several summands. For example, `Gr(2,6) / O(1)+O(2)` is
 `A5`, kept roots `2`, and Bundle K `1;2` (or `[[1],[2]]` in Python). The
 card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 `n - sum(d)`. This convention also covers the dual presentation
-`Gr(n-k,n)` shown in the catalog.
+`Gr(n-k,n)` shown in the catalogue.
 
 ## 8-folds
 
-| Geometry | Ambient Index | Basis Rank |
+| Geometry | Ambient index | Basis rank |
 |---|---|---|
 | [Gr(2,6)](#gr26) | 6 | 15 |
 
@@ -84,7 +84,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 ## 7-folds
 
-| Geometry | Ambient Index | Basis Rank |
+| Geometry | Ambient index | Basis rank |
 |---|---|---|
 | [Gr(2,6) / O(1)](#gr26o1) | 5 | 12 |
 
@@ -139,7 +139,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 ## 6-folds
 
-| Geometry | Ambient Index | Basis Rank |
+| Geometry | Ambient index | Basis rank |
 |---|---|---|
 | [Gr(2,5)](#gr25) | 5 | 10 |
 | [Gr(3,5)](#gr35) | 5 | 10 |
@@ -328,7 +328,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 ## 5-folds
 
-| Geometry | Ambient Index | Basis Rank |
+| Geometry | Ambient index | Basis rank |
 |---|---|---|
 | [Gr(2,5) / O(1)](#gr25o1) | 4 | 8 |
 | [Gr(3,5) / O(1)](#gr35o1) | 4 | 8 |
@@ -689,7 +689,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 ## 4-folds
 
-| Geometry | Ambient Index | Basis Rank |
+| Geometry | Ambient index | Basis rank |
 |---|---|---|
 | [Gr(4,5)](#gr45) | 5 | 5 |
 | [Gr(2,4)](#gr24) | 4 | 6 |
@@ -1126,7 +1126,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 ## 3-folds
 
-| Geometry | Ambient Index | Basis Rank |
+| Geometry | Ambient index | Basis rank |
 |---|---|---|
 | [Gr(3,4)](#gr34) | 4 | 4 |
 | [Gr(4,5) / O(1)](#gr45o1) | 4 | 4 |
@@ -1655,7 +1655,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 ## Surfaces (2-folds)
 
-| Geometry | Ambient Index | Basis Rank |
+| Geometry | Ambient index | Basis rank |
 |---|---|---|
 | [Gr(3,4) / O(1)](#gr34o1) | 3 | 3 |
 | [Gr(4,5) / O(1)+O(1)](#gr45o1o1) | 3 | 3 |
@@ -2059,7 +2059,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 ## Curves (1-folds)
 
-| Geometry | Ambient Index | Basis Rank |
+| Geometry | Ambient index | Basis rank |
 |---|---|---|
 | [Gr(3,4) / O(1)+O(1)](#gr34o1o1) | 2 | 2 |
 | [Gr(4,5) / O(1)+O(1)+O(1)](#gr45o1o1o1) | 2 | 2 |
@@ -2283,7 +2283,7 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 
 ## 0-folds
 
-| Geometry | Ambient Index | Basis Rank |
+| Geometry | Ambient index | Basis rank |
 |---|---|---|
 | [Gr(3,4) / O(1)+O(1)+O(1)](#gr34o1o1o1) | 1 | 1 |
 

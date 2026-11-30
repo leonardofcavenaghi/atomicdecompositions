@@ -30,7 +30,7 @@ curve_classes = [[0, 0, 0, 0, 0], [0, 0, 0, 1, 0], [0, 0, 0, 2, 0], [0, 0, 0, 3,
 
 The exact matrix uses the returned Schubert basis and the complete automatically supported curve list. It was computed with the existing virtual-localization routines and checked at two independent exact torus evaluations.
 
-## Exact operator and grading
+## Quantum multiplication by $c_1(X)$
 
 Columns are images of the ordered ambient basis. The Python variable `M` holds the first-Chern operator \(A(y_1)\).
 
@@ -64,7 +64,7 @@ Repeated entries retain their multiplicity.
 
 [Exact matrix, ordered basis and grading](../../data/flag-fourfolds.json) · [Hodge data and atomic invariants](../invariants-fourfolds.md#spinor-1x5-2). The full atomic interpretation uses the Hodge-space and curve hypotheses stated there.
 
-The cyclic rank-three factor at \(\lambda=-10\) has exponent multiset \(\{\!\{0,\tfrac12,\tfrac12\}\!\}\). The fourfold rationality criterion permits only \((1,\{\!\{0\}\!\})\), \((2,\{\!\{\tfrac12,\tfrac12\}\!\})\), and \((3,\{\!\{0,0,0\}\!\})\). Together with the very-general Hodge identification, this excludes rationality for a very general smooth member.
+The cyclic rank-three factor at \(\lambda=-10\) has exponent multiset \(\{\!\{0,\tfrac12,\tfrac12\}\!\}\). The fourfold rationality criterion ([Carazolli–Cavenaghi–Katzarkov–Kontsevich–Muniz Martins](https://arxiv.org/abs/2610.06669), Theorem 4.5) permits only \((1,\{\!\{0\}\!\})\), \((2,\{\!\{\tfrac12,\tfrac12\}\!\})\), and \((3,\{\!\{0,0,0\}\!\})\). Together with the very-general Hodge identification, this excludes rationality for a very general smooth member.
 
 ## Full Hodge and atomic invariants
 

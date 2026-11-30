@@ -4,7 +4,7 @@ description: "Exact inputs, ordered basis, quantum multiplication and connection
 keywords: ["dimension 5", "fivefold", "Complete intersection in a product of projective spaces", "Fano", "quantum cohomology", "Gromov-Witten", "Hodge diamond", "quantum multiplication", "connection exponents", "Complete intersection of multidegrees (2,2,2) in P² × P² × P²", "product of projective spaces", "regularized exponent multiset", "repeated exponents"]
 ---
 
-# Complete intersection in \(\mathbb P^{2}\times \mathbb P^{2}\times \mathbb P^{2}\)
+# Complete intersection of multidegrees \((2,2,2)\) in \(\mathbb P^{2}\times \mathbb P^{2}\times \mathbb P^{2}\)
 
 **Geometric presentation.** Ambient variety: \(\mathbb P^{2}\times \mathbb P^{2}\times \mathbb P^{2}\). Defining multidegrees in this factor order: `[[2, 2, 2]]`.
 

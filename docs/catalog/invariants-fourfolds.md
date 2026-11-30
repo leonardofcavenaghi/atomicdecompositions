@@ -10,7 +10,7 @@ The factor numbers below refer to the characteristic polynomial of \(A=c_1\star\
 
 <span id="ckp-172"></span>
 
-## Hypersurface in a toric fivefold (CKP-172)
+## Section of P_{P³}(O ⊕ O(1)) ×_{P³} P_{P³}(O ⊕ O(1)) by ξ1+ξ2+H
 
 [Construction, inputs and matrix](records/ckp-172.md)
 
@@ -25,7 +25,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-320"></span>
 
-## Hypersurface in a toric fivefold (CKP-320)
+## Section of P_Z(O ⊕ O_Z(1)), Z = P_{P²}(O^2 ⊕ O(1)), by ξ1+ξ2+H
 
 [Construction, inputs and matrix](records/ckp-320.md)
 
@@ -40,7 +40,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-033"></span>
 
-## Complete intersection (2,2) in P⁶ (CKP-033)
+## Complete intersection (2,2) in P⁶
 
 [Construction, inputs and matrix](records/ckp-033.md)
 
@@ -57,7 +57,7 @@ No full atomic Hodge polynomial is assigned by this test.
 
 <span id="ckp-596"></span>
 
-## Complete intersection (2,2,2) in P⁷ (CKP-596)
+## Complete intersection (2,2,2) in P⁷
 
 [Construction, inputs and matrix](records/ckp-596.md)
 
@@ -88,7 +88,7 @@ Full Hodge polynomial: \(P_X(t)=3t^{2} + 42 + 3t^{-2}\).
 
 <span id="ckp-731"></span>
 
-## Complete intersection (2,2,2,2) in P⁸ (CKP-731)
+## Complete intersection (2,2,2,2) in P⁸
 
 [Construction, inputs and matrix](records/ckp-731.md)
 
@@ -119,7 +119,7 @@ Full Hodge polynomial: \(P_X(t)=27t^{2} + 170 + 27t^{-2}\).
 
 <span id="ckp-735"></span>
 
-## Complete intersection (2,2,3) in P⁷ (CKP-735)
+## Complete intersection (2,2,3) in P⁷
 
 [Construction, inputs and matrix](records/ckp-735.md)
 
@@ -150,7 +150,7 @@ Full Hodge polynomial: \(P_X(t)=42t^{2} + 240 + 42t^{-2}\).
 
 <span id="ckp-640"></span>
 
-## Complete intersection (2,3) in P⁶ (CKP-640)
+## Complete intersection (2,3) in P⁶
 
 [Construction, inputs and matrix](records/ckp-640.md)
 
@@ -181,7 +181,7 @@ Full Hodge polynomial: \(P_X(t)=8t^{2} + 74 + 8t^{-2}\).
 
 <span id="ckp-737"></span>
 
-## Complete intersection (2,4) in P⁶ (CKP-737)
+## Complete intersection (2,4) in P⁶
 
 [Construction, inputs and matrix](records/ckp-737.md)
 
@@ -212,7 +212,7 @@ Full Hodge polynomial: \(P_X(t)=77t^{2} + 398 + 77t^{-2}\).
 
 <span id="ckp-736"></span>
 
-## Complete intersection (3,3) in P⁶ (CKP-736)
+## Complete intersection (3,3) in P⁶
 
 [Construction, inputs and matrix](records/ckp-736.md)
 
@@ -243,7 +243,7 @@ Full Hodge polynomial: \(P_X(t)=49t^{2} + 271 + 49t^{-2}\).
 
 <span id="ckp-111"></span>
 
-## Complete intersection of multidegrees (0,2) in P¹ × P⁴ (CKP-111)
+## Complete intersection of multidegrees (0,2) in P¹ × P⁴
 
 [Construction, inputs and matrix](records/ckp-111.md)
 
@@ -276,7 +276,7 @@ Full Hodge polynomial: \(P_X(t)=8\).
 
 <span id="ckp-567"></span>
 
-## Complete intersection of multidegrees (0,3) in P¹ × P⁴ (CKP-567)
+## Complete intersection of multidegrees (0,3) in P¹ × P⁴
 
 [Construction, inputs and matrix](records/ckp-567.md)
 
@@ -307,7 +307,7 @@ Full Hodge polynomial: \(P_X(t)=10t + 8 + 10t^{-1}\).
 
 <span id="ckp-078"></span>
 
-## Complete intersection of multidegrees (1,1) in P² × P³ (CKP-078)
+## Complete intersection of multidegrees (1,1) in P² × P³
 
 [Construction, inputs and matrix](records/ckp-078.md)
 
@@ -336,7 +336,7 @@ Full Hodge polynomial: \(P_X(t)=9\).
 
 <span id="ckp-002"></span>
 
-## Complete intersection of multidegrees (1,1) in P¹ × P⁴ (CKP-002)
+## Complete intersection of multidegrees (1,1) in P¹ × P⁴
 
 [Construction, inputs and matrix](records/ckp-002.md)
 
@@ -365,7 +365,7 @@ Full Hodge polynomial: \(P_X(t)=8\).
 
 <span id="ckp-018"></span>
 
-## Complete intersection of multidegrees (1,1), (1,1) in P² × P⁴ (CKP-018)
+## Complete intersection of multidegrees (1,1), (1,1) in P² × P⁴
 
 [Construction, inputs and matrix](records/ckp-018.md)
 
@@ -394,7 +394,7 @@ Full Hodge polynomial: \(P_X(t)=9\).
 
 <span id="ckp-189"></span>
 
-## Complete intersection of multidegrees (1,1), (1,1) in P³ × P³ (CKP-189)
+## Complete intersection of multidegrees (1,1), (1,1) in P³ × P³
 
 [Construction, inputs and matrix](records/ckp-189.md)
 
@@ -411,7 +411,7 @@ No full atomic Hodge polynomial is assigned by this test.
 
 <span id="ckp-175"></span>
 
-## Complete intersection of multidegrees (1,1), (1,1), (1,1) in P³ × P⁴ (CKP-175)
+## Complete intersection of multidegrees (1,1), (1,1), (1,1) in P³ × P⁴
 
 [Construction, inputs and matrix](records/ckp-175.md)
 
@@ -428,7 +428,7 @@ No full atomic Hodge polynomial is assigned by this test.
 
 <span id="ckp-665"></span>
 
-## Complete intersection of multidegrees (1,1), (1,1), (1,1), (1,1) in P⁴ × P⁴ (CKP-665)
+## Complete intersection of multidegrees (1,1), (1,1), (1,1), (1,1) in P⁴ × P⁴
 
 [Construction, inputs and matrix](records/ckp-665.md)
 
@@ -443,7 +443,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-681"></span>
 
-## Complete intersection of multidegrees (1,1), (1,1), (1,2) in P³ × P⁴ (CKP-681)
+## Complete intersection of multidegrees (1,1), (1,1), (1,2) in P³ × P⁴
 
 [Construction, inputs and matrix](records/ckp-681.md)
 
@@ -458,7 +458,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-322"></span>
 
-## Complete intersection of multidegrees (1,1), (1,2) in P² × P⁴ (CKP-322)
+## Complete intersection of multidegrees (1,1), (1,2) in P² × P⁴
 
 [Construction, inputs and matrix](records/ckp-322.md)
 
@@ -473,7 +473,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-722"></span>
 
-## Complete intersection of multidegrees (1,1), (1,3) in P² × P⁴ (CKP-722)
+## Complete intersection of multidegrees (1,1), (1,3) in P² × P⁴
 
 [Construction, inputs and matrix](records/ckp-722.md)
 
@@ -488,7 +488,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-323"></span>
 
-## Complete intersection of multidegrees (1,1), (2,1) in P³ × P³ (CKP-323)
+## Complete intersection of multidegrees (1,1), (2,1) in P³ × P³
 
 [Construction, inputs and matrix](records/ckp-323.md)
 
@@ -505,7 +505,7 @@ No full atomic Hodge polynomial is assigned by this test.
 
 <span id="ckp-715"></span>
 
-## Complete intersection of multidegrees (1,1), (2,2) in P³ × P³ (CKP-715)
+## Complete intersection of multidegrees (1,1), (2,2) in P³ × P³
 
 [Construction, inputs and matrix](records/ckp-715.md)
 
@@ -520,7 +520,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-247"></span>
 
-## Complete intersection of multidegrees (1,1,1) in P¹ × P² × P² (CKP-247)
+## Complete intersection of multidegrees (1,1,1) in P¹ × P² × P²
 
 [Construction, inputs and matrix](records/ckp-247.md)
 
@@ -537,7 +537,7 @@ No full atomic Hodge polynomial is assigned by this test.
 
 <span id="ckp-102"></span>
 
-## Complete intersection of multidegrees (1,1,1) in P¹ × P¹ × P³ (CKP-102)
+## Complete intersection of multidegrees (1,1,1) in P¹ × P¹ × P³
 
 [Construction, inputs and matrix](records/ckp-102.md)
 
@@ -566,7 +566,7 @@ Full Hodge polynomial: \(P_X(t)=12\).
 
 <span id="ckp-623"></span>
 
-## Complete intersection of multidegrees (1,1,1), (1,1,1) in P² × P² × P² (CKP-623)
+## Complete intersection of multidegrees (1,1,1), (1,1,1) in P² × P² × P²
 
 [Construction, inputs and matrix](records/ckp-623.md)
 
@@ -581,7 +581,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-475"></span>
 
-## Complete intersection of multidegrees (1,1,1,1) in P¹ × P¹ × P¹ × P² (CKP-475)
+## Complete intersection of multidegrees (1,1,1,1) in P¹ × P¹ × P¹ × P²
 
 [Construction, inputs and matrix](records/ckp-475.md)
 
@@ -598,7 +598,7 @@ No full atomic Hodge polynomial is assigned by this test.
 
 <span id="ckp-628"></span>
 
-## Complete intersection of multidegrees (1,1,1,1,1) in P¹ × P¹ × P¹ × P¹ × P¹ (CKP-628)
+## Complete intersection of multidegrees (1,1,1,1,1) in P¹ × P¹ × P¹ × P¹ × P¹
 
 [Construction, inputs and matrix](records/ckp-628.md)
 
@@ -613,7 +613,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-667"></span>
 
-## Complete intersection of multidegrees (1,1,1,2) in P¹ × P¹ × P¹ × P² (CKP-667)
+## Complete intersection of multidegrees (1,1,1,2) in P¹ × P¹ × P¹ × P²
 
 [Construction, inputs and matrix](records/ckp-667.md)
 
@@ -628,7 +628,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-432"></span>
 
-## Complete intersection of multidegrees (1,1,2) in P¹ × P¹ × P³ (CKP-432)
+## Complete intersection of multidegrees (1,1,2) in P¹ × P¹ × P³
 
 [Construction, inputs and matrix](records/ckp-432.md)
 
@@ -643,7 +643,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-721"></span>
 
-## Complete intersection of multidegrees (1,1,3) in P¹ × P¹ × P³ (CKP-721)
+## Complete intersection of multidegrees (1,1,3) in P¹ × P¹ × P³
 
 [Construction, inputs and matrix](records/ckp-721.md)
 
@@ -658,7 +658,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-327"></span>
 
-## Complete intersection of multidegrees (1,2) in P² × P³ (CKP-327)
+## Complete intersection of multidegrees (1,2) in P² × P³
 
 [Construction, inputs and matrix](records/ckp-327.md)
 
@@ -675,7 +675,7 @@ No full atomic Hodge polynomial is assigned by this test.
 
 <span id="ckp-030"></span>
 
-## Complete intersection of multidegrees (1,2) in P¹ × P⁴ (CKP-030)
+## Complete intersection of multidegrees (1,2) in P¹ × P⁴
 
 [Construction, inputs and matrix](records/ckp-030.md)
 
@@ -692,7 +692,7 @@ No full atomic Hodge polynomial is assigned by this test.
 
 <span id="ckp-711"></span>
 
-## Complete intersection of multidegrees (1,2), (1,2) in P² × P⁴ (CKP-711)
+## Complete intersection of multidegrees (1,2), (1,2) in P² × P⁴
 
 [Construction, inputs and matrix](records/ckp-711.md)
 
@@ -707,7 +707,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-560"></span>
 
-## Complete intersection of multidegrees (1,2,1) in P¹ × P² × P² (CKP-560)
+## Complete intersection of multidegrees (1,2,1) in P¹ × P² × P²
 
 [Construction, inputs and matrix](records/ckp-560.md)
 
@@ -724,7 +724,7 @@ No full atomic Hodge polynomial is assigned by this test.
 
 <span id="ckp-698"></span>
 
-## Complete intersection of multidegrees (1,2,2) in P¹ × P² × P² (CKP-698)
+## Complete intersection of multidegrees (1,2,2) in P¹ × P² × P²
 
 [Construction, inputs and matrix](records/ckp-698.md)
 
@@ -739,7 +739,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-694"></span>
 
-## Complete intersection of multidegrees (1,3) in P² × P³ (CKP-694)
+## Complete intersection of multidegrees (1,3) in P² × P³
 
 [Construction, inputs and matrix](records/ckp-694.md)
 
@@ -756,7 +756,7 @@ No full atomic Hodge polynomial is assigned by this test.
 
 <span id="ckp-566"></span>
 
-## Complete intersection of multidegrees (1,3) in P¹ × P⁴ (CKP-566)
+## Complete intersection of multidegrees (1,3) in P¹ × P⁴
 
 [Construction, inputs and matrix](records/ckp-566.md)
 
@@ -787,7 +787,7 @@ Full Hodge polynomial: \(P_X(t)=5t^{2} + 58 + 5t^{-2}\).
 
 <span id="ckp-734"></span>
 
-## Complete intersection of multidegrees (1,4) in P¹ × P⁴ (CKP-734)
+## Complete intersection of multidegrees (1,4) in P¹ × P⁴
 
 [Construction, inputs and matrix](records/ckp-734.md)
 
@@ -818,7 +818,7 @@ Full Hodge polynomial: \(P_X(t)=35t^{2} + 223 + 35t^{-2}\).
 
 <span id="ckp-107"></span>
 
-## Complete intersection of multidegrees (2,1) in P² × P³ (CKP-107)
+## Complete intersection of multidegrees (2,1) in P² × P³
 
 [Construction, inputs and matrix](records/ckp-107.md)
 
@@ -847,7 +847,7 @@ Full Hodge polynomial: \(P_X(t)=9\).
 
 <span id="ckp-705"></span>
 
-## Complete intersection of multidegrees (2,1), (1,2) in P³ × P³ (CKP-705)
+## Complete intersection of multidegrees (2,1), (1,2) in P³ × P³
 
 [Construction, inputs and matrix](records/ckp-705.md)
 
@@ -862,7 +862,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-439"></span>
 
-## Complete intersection of multidegrees (2,2) in P² × P³ (CKP-439)
+## Complete intersection of multidegrees (2,2) in P² × P³
 
 [Construction, inputs and matrix](records/ckp-439.md)
 
@@ -893,7 +893,7 @@ Full Hodge polynomial: \(P_X(t)=3t^{2} + 46 + 3t^{-2}\).
 
 <span id="ckp-726"></span>
 
-## Complete intersection of multidegrees (2,3) in P² × P³ (CKP-726)
+## Complete intersection of multidegrees (2,3) in P² × P³
 
 [Construction, inputs and matrix](records/ckp-726.md)
 
@@ -908,7 +908,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-037"></span>
 
-## Cubic fourfold in P⁵ (CKP-037)
+## Cubic fourfold in P⁵
 
 [Construction, inputs and matrix](records/ckp-037.md)
 
@@ -1601,7 +1601,7 @@ Full Hodge polynomial: \(P_X(t)=42t^{2} + 240 + 42t^{-2}\).
 
 <span id="ckp-001"></span>
 
-## P⁴ (CKP-001)
+## P⁴
 
 [Construction, inputs and matrix](records/ckp-001.md)
 
@@ -1630,7 +1630,7 @@ Full Hodge polynomial: \(P_X(t)=5\).
 
 <span id="ckp-003"></span>
 
-## Quadric fourfold in P⁵ (CKP-003)
+## Quadric fourfold in P⁵
 
 [Construction, inputs and matrix](records/ckp-003.md)
 
@@ -1679,7 +1679,7 @@ Full Hodge polynomial: \(P_X(t)=14t^{2} + 104 + 14t^{-2}\).
 
 <span id="ckp-682"></span>
 
-## Quartic fourfold in P⁵ (CKP-682)
+## Quartic fourfold in P⁵
 
 [Construction, inputs and matrix](records/ckp-682.md)
 
@@ -1710,7 +1710,7 @@ Full Hodge polynomial: \(P_X(t)=21t^{2} + 146 + 21t^{-2}\).
 
 <span id="ckp-738"></span>
 
-## Quintic fourfold in P⁵ (CKP-738)
+## Quintic fourfold in P⁵
 
 [Construction, inputs and matrix](records/ckp-738.md)
 
@@ -1741,7 +1741,7 @@ Full Hodge polynomial: \(P_X(t)=120t^{2} + 585 + 120t^{-2}\).
 
 <span id="ckp-594"></span>
 
-## Section of P_{P² × P²}(O ⊕ O(1,0)) by ξ+H1+2H2 (CKP-594)
+## Section of P_{P² × P²}(O ⊕ O(1,0)) by ξ+H1+2H2
 
 [Construction, inputs and matrix](records/ckp-594.md)
 
@@ -1756,7 +1756,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-363"></span>
 
-## Section of P_{P² × P²}(O ⊕ O(1,0)) by ξ+H1+H2 (CKP-363)
+## Section of P_{P² × P²}(O ⊕ O(1,0)) by ξ+H1+H2
 
 [Construction, inputs and matrix](records/ckp-363.md)
 
@@ -1773,7 +1773,7 @@ No full atomic Hodge polynomial is assigned by this test.
 
 <span id="ckp-450"></span>
 
-## Section of P_{P² × P²}(O ⊕ O(1,1)) by ξ+H1+H2 (CKP-450)
+## Section of P_{P² × P²}(O ⊕ O(1,1)) by ξ+H1+H2
 
 [Construction, inputs and matrix](records/ckp-450.md)
 
@@ -1788,7 +1788,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-492"></span>
 
-## Section of P_{P² × P²}(O(0,1) ⊕ O(1,0)) by ξ+H1+H2 (CKP-492)
+## Section of P_{P² × P²}(O(0,1) ⊕ O(1,0)) by ξ+H1+H2
 
 [Construction, inputs and matrix](records/ckp-492.md)
 
@@ -1803,7 +1803,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-233"></span>
 
-## Section of P_{P²}(O^2 ⊕ O(1)^2) by 2ξ (CKP-233)
+## Section of P_{P²}(O^2 ⊕ O(1)^2) by 2ξ
 
 [Construction, inputs and matrix](records/ckp-233.md)
 
@@ -1820,7 +1820,7 @@ No full atomic Hodge polynomial is assigned by this test.
 
 <span id="ckp-702"></span>
 
-## Section of P_{P²}(O^2 ⊕ O(1)^2) by 3ξ (CKP-702)
+## Section of P_{P²}(O^2 ⊕ O(1)^2) by 3ξ
 
 [Construction, inputs and matrix](records/ckp-702.md)
 
@@ -1837,7 +1837,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-186"></span>
 
-## Section of P_{P²}(O^3 ⊕ O(1)) by 2ξ (CKP-186)
+## Section of P_{P²}(O^3 ⊕ O(1)) by 2ξ
 
 [Construction, inputs and matrix](records/ckp-186.md)
 
@@ -1854,7 +1854,7 @@ No full atomic Hodge polynomial is assigned by this test.
 
 <span id="ckp-314"></span>
 
-## Section of P_{P²}(O^3 ⊕ O(1)) by 2ξ+H (CKP-314)
+## Section of P_{P²}(O^3 ⊕ O(1)) by 2ξ+H
 
 [Construction, inputs and matrix](records/ckp-314.md)
 
@@ -1869,7 +1869,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-688"></span>
 
-## Section of P_{P²}(O^3 ⊕ O(1)) by 3ξ (CKP-688)
+## Section of P_{P²}(O^3 ⊕ O(1)) by 3ξ
 
 [Construction, inputs and matrix](records/ckp-688.md)
 
@@ -1886,7 +1886,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-718"></span>
 
-## Section of P_{P²}(O^3 ⊕ O(1)) by 3ξ+H (CKP-718)
+## Section of P_{P²}(O^3 ⊕ O(1)) by 3ξ+H
 
 [Construction, inputs and matrix](records/ckp-718.md)
 
@@ -1901,7 +1901,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-014"></span>
 
-## Section of P_{P²}(O^3 ⊕ O(1)) by ξ+H (CKP-014)
+## Section of P_{P²}(O^3 ⊕ O(1)) by ξ+H
 
 [Construction, inputs and matrix](records/ckp-014.md)
 
@@ -1930,7 +1930,7 @@ Full Hodge polynomial: \(P_X(t)=9\).
 
 <span id="ckp-182"></span>
 
-## Section of P_{P²}(O^3 ⊕ O(2)) by 2ξ (CKP-182)
+## Section of P_{P²}(O^3 ⊕ O(2)) by 2ξ
 
 [Construction, inputs and matrix](records/ckp-182.md)
 
@@ -1947,7 +1947,7 @@ No full atomic Hodge polynomial is assigned by this test.
 
 <span id="ckp-691"></span>
 
-## Section of P_{P²}(O^3 ⊕ O(2)) by 3ξ (CKP-691)
+## Section of P_{P²}(O^3 ⊕ O(2)) by 3ξ
 
 [Construction, inputs and matrix](records/ckp-691.md)
 
@@ -1964,7 +1964,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-145"></span>
 
-## Section of P_{P³}(O ⊕ O(1)^2) by 2ξ (CKP-145)
+## Section of P_{P³}(O ⊕ O(1)^2) by 2ξ
 
 [Construction, inputs and matrix](records/ckp-145.md)
 
@@ -1981,7 +1981,7 @@ No full atomic Hodge polynomial is assigned by this test.
 
 <span id="ckp-595"></span>
 
-## Section of P_{P³}(O ⊕ O(1)^2) by 2ξ+H (CKP-595)
+## Section of P_{P³}(O ⊕ O(1)^2) by 2ξ+H
 
 [Construction, inputs and matrix](records/ckp-595.md)
 
@@ -1996,7 +1996,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-114"></span>
 
-## Section of P_{P³}(O ⊕ O(1)^2) by ξ+H (CKP-114)
+## Section of P_{P³}(O ⊕ O(1)^2) by ξ+H
 
 [Construction, inputs and matrix](records/ckp-114.md)
 
@@ -2013,7 +2013,7 @@ No full atomic Hodge polynomial is assigned by this test.
 
 <span id="hlm-27"></span>
 
-## Section of P_{P³}(O ⊕ O(2)^2) by 2ξ (HLM-27)
+## Section of P_{P³}(O ⊕ O(2)^2) by 2ξ
 
 [Construction, inputs and matrix](records/hlm-27.md)
 
@@ -2030,7 +2030,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-685"></span>
 
-## Section of P_{P³}(O^2 ⊕ O(1)) by 2ξ+2H (CKP-685)
+## Section of P_{P³}(O^2 ⊕ O(1)) by 2ξ+2H
 
 [Construction, inputs and matrix](records/ckp-685.md)
 
@@ -2045,7 +2045,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-174"></span>
 
-## Section of P_{P³}(O^2 ⊕ O(1)) by 2ξ+H (CKP-174)
+## Section of P_{P³}(O^2 ⊕ O(1)) by 2ξ+H
 
 [Construction, inputs and matrix](records/ckp-174.md)
 
@@ -2076,7 +2076,7 @@ Full Hodge polynomial: \(P_X(t)=t^{2} + 29 + t^{-2}\).
 
 <span id="ckp-170"></span>
 
-## Section of P_{P³}(O^2 ⊕ O(1)) by ξ+2H (CKP-170)
+## Section of P_{P³}(O^2 ⊕ O(1)) by ξ+2H
 
 [Construction, inputs and matrix](records/ckp-170.md)
 
@@ -2093,7 +2093,7 @@ No full atomic Hodge polynomial is assigned by this test.
 
 <span id="ckp-061"></span>
 
-## Section of P_{P³}(O^2 ⊕ O(1)) by ξ+H (CKP-061)
+## Section of P_{P³}(O^2 ⊕ O(1)) by ξ+H
 
 [Construction, inputs and matrix](records/ckp-061.md)
 
@@ -2110,7 +2110,7 @@ No full atomic Hodge polynomial is assigned by this test.
 
 <span id="ckp-179"></span>
 
-## Section of P_{P³}(O^2 ⊕ O(2)) by 2ξ+H (CKP-179)
+## Section of P_{P³}(O^2 ⊕ O(2)) by 2ξ+H
 
 [Construction, inputs and matrix](records/ckp-179.md)
 
@@ -2125,7 +2125,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-049"></span>
 
-## Section of P_{P³}(O^2 ⊕ O(2)) by ξ+H (CKP-049)
+## Section of P_{P³}(O^2 ⊕ O(2)) by ξ+H
 
 [Construction, inputs and matrix](records/ckp-049.md)
 
@@ -2142,7 +2142,7 @@ No full atomic Hodge polynomial is assigned by this test.
 
 <span id="ckp-656"></span>
 
-## Section of P_{P³}(O^3 ⊕ O(1)) by ξ+H, 2ξ+H (CKP-656)
+## Section of P_{P³}(O^3 ⊕ O(1)) by ξ+H, 2ξ+H
 
 [Construction, inputs and matrix](records/ckp-656.md)
 
@@ -2157,7 +2157,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-160"></span>
 
-## Section of P_{P³}(O^3 ⊕ O(1)) by ξ+H, ξ+H (CKP-160)
+## Section of P_{P³}(O^3 ⊕ O(1)) by ξ+H, ξ+H
 
 [Construction, inputs and matrix](records/ckp-160.md)
 
@@ -2174,7 +2174,7 @@ No full atomic Hodge polynomial is assigned by this test.
 
 <span id="ckp-639"></span>
 
-## Section of P_{P¹ × P²}(O^2 ⊕ O(0,1)) by 2ξ+H1+H2 (CKP-639)
+## Section of P_{P¹ × P²}(O^2 ⊕ O(0,1)) by 2ξ+H1+H2
 
 [Construction, inputs and matrix](records/ckp-639.md)
 
@@ -2189,7 +2189,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-155"></span>
 
-## Section of P_{P¹ × P²}(O^2 ⊕ O(0,1)) by ξ+H1+H2 (CKP-155)
+## Section of P_{P¹ × P²}(O^2 ⊕ O(0,1)) by ξ+H1+H2
 
 [Construction, inputs and matrix](records/ckp-155.md)
 
@@ -2206,7 +2206,7 @@ No full atomic Hodge polynomial is assigned by this test.
 
 <span id="ckp-593"></span>
 
-## Section of P_{P¹ × P³}(O ⊕ O(0,1)) by ξ+H1+2H2 (CKP-593)
+## Section of P_{P¹ × P³}(O ⊕ O(0,1)) by ξ+H1+2H2
 
 [Construction, inputs and matrix](records/ckp-593.md)
 
@@ -2221,7 +2221,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-144"></span>
 
-## Section of P_{P¹ × P³}(O ⊕ O(0,1)) by ξ+H1+H2 (CKP-144)
+## Section of P_{P¹ × P³}(O ⊕ O(0,1)) by ξ+H1+H2
 
 [Construction, inputs and matrix](records/ckp-144.md)
 
@@ -2238,7 +2238,7 @@ No full atomic Hodge polynomial is assigned by this test.
 
 <span id="ckp-157"></span>
 
-## Section of P_{P¹ × P³}(O ⊕ O(0,2)) by ξ+H1+H2 (CKP-157)
+## Section of P_{P¹ × P³}(O ⊕ O(0,2)) by ξ+H1+H2
 
 [Construction, inputs and matrix](records/ckp-157.md)
 
@@ -2253,7 +2253,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-535"></span>
 
-## Section of P_{P¹ × P¹ × P²}(O ⊕ O(0,0,1)) by ξ+H1+H2+H3 (CKP-535)
+## Section of P_{P¹ × P¹ × P²}(O ⊕ O(0,0,1)) by ξ+H1+H2+H3
 
 [Construction, inputs and matrix](records/ckp-535.md)
 
@@ -2268,7 +2268,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-026"></span>
 
-## Section of P_{P¹}(O^4 ⊕ O(1)) by 2ξ (CKP-026)
+## Section of P_{P¹}(O^4 ⊕ O(1)) by 2ξ
 
 [Construction, inputs and matrix](records/ckp-026.md)
 
@@ -2285,7 +2285,7 @@ No full atomic Hodge polynomial is assigned by this test.
 
 <span id="ckp-551"></span>
 
-## Section of P_{P¹}(O^4 ⊕ O(1)) by 3ξ (CKP-551)
+## Section of P_{P¹}(O^4 ⊕ O(1)) by 3ξ
 
 [Construction, inputs and matrix](records/ckp-551.md)
 
@@ -2302,7 +2302,7 @@ No full atomic Hodge polynomial is assigned by this test.
 
 <span id="ckp-733"></span>
 
-## Section of P_{P¹}(O^4 ⊕ O(1)) by 4ξ (CKP-733)
+## Section of P_{P¹}(O^4 ⊕ O(1)) by 4ξ
 
 [Construction, inputs and matrix](records/ckp-733.md)
 
@@ -2319,7 +2319,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-060"></span>
 
-## Section of P_{P⁴}(O ⊕ O(1)) by 2H (CKP-060)
+## Section of P_{P⁴}(O ⊕ O(1)) by 2H
 
 [Construction, inputs and matrix](records/ckp-060.md)
 
@@ -2354,7 +2354,7 @@ Full Hodge polynomial: \(P_X(t)=8\).
 
 <span id="ckp-169"></span>
 
-## Section of P_{P⁴}(O ⊕ O(1)) by 3H (CKP-169)
+## Section of P_{P⁴}(O ⊕ O(1)) by 3H
 
 [Construction, inputs and matrix](records/ckp-169.md)
 
@@ -2385,7 +2385,7 @@ Full Hodge polynomial: \(P_X(t)=10t + 8 + 10t^{-1}\).
 
 <span id="ckp-039"></span>
 
-## Section of P_{P⁴}(O ⊕ O(1)) by ξ+2H (CKP-039)
+## Section of P_{P⁴}(O ⊕ O(1)) by ξ+2H
 
 [Construction, inputs and matrix](records/ckp-039.md)
 
@@ -2400,7 +2400,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-683"></span>
 
-## Section of P_{P⁴}(O ⊕ O(1)) by ξ+3H (CKP-683)
+## Section of P_{P⁴}(O ⊕ O(1)) by ξ+3H
 
 [Construction, inputs and matrix](records/ckp-683.md)
 
@@ -2431,7 +2431,7 @@ Full Hodge polynomial: \(P_X(t)=15t^{2} + 119 + 15t^{-2}\).
 
 <span id="ckp-004"></span>
 
-## Section of P_{P⁴}(O ⊕ O(1)) by ξ+H (CKP-004)
+## Section of P_{P⁴}(O ⊕ O(1)) by ξ+H
 
 [Construction, inputs and matrix](records/ckp-004.md)
 
@@ -2448,7 +2448,7 @@ No full atomic Hodge polynomial is assigned by this test.
 
 <span id="ckp-498"></span>
 
-## Section of P_{P⁴}(O ⊕ O(1)^2) by ξ+H, ξ+H (CKP-498)
+## Section of P_{P⁴}(O ⊕ O(1)^2) by ξ+H, ξ+H
 
 [Construction, inputs and matrix](records/ckp-498.md)
 
@@ -2463,7 +2463,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-046"></span>
 
-## Section of P_{P⁴}(O ⊕ O(2)) by 2H (CKP-046)
+## Section of P_{P⁴}(O ⊕ O(2)) by 2H
 
 [Construction, inputs and matrix](records/ckp-046.md)
 
@@ -2494,7 +2494,7 @@ Full Hodge polynomial: \(P_X(t)=8\).
 
 <span id="ckp-041"></span>
 
-## Section of P_{P⁴}(O ⊕ O(2)) by ξ+2H (CKP-041)
+## Section of P_{P⁴}(O ⊕ O(2)) by ξ+2H
 
 [Construction, inputs and matrix](records/ckp-041.md)
 
@@ -2525,7 +2525,7 @@ Full Hodge polynomial: \(P_X(t)=5t^{2} + 59 + 5t^{-2}\).
 
 <span id="ckp-005"></span>
 
-## Section of P_{P⁴}(O ⊕ O(2)) by ξ+H (CKP-005)
+## Section of P_{P⁴}(O ⊕ O(2)) by ξ+H
 
 [Construction, inputs and matrix](records/ckp-005.md)
 
@@ -2542,7 +2542,7 @@ No full atomic Hodge polynomial is assigned by this test.
 
 <span id="ckp-006"></span>
 
-## Section of P_{P⁴}(O ⊕ O(3)) by ξ+H (CKP-006)
+## Section of P_{P⁴}(O ⊕ O(3)) by ξ+H
 
 [Construction, inputs and matrix](records/ckp-006.md)
 
@@ -2557,7 +2557,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-645"></span>
 
-## Section of P_{P⁴}(O^2 ⊕ O(1)) by ξ+H, ξ+2H (CKP-645)
+## Section of P_{P⁴}(O^2 ⊕ O(1)) by ξ+H, ξ+2H
 
 [Construction, inputs and matrix](records/ckp-645.md)
 
@@ -2572,7 +2572,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-036"></span>
 
-## Section of P_{P⁴}(O^2 ⊕ O(1)) by ξ+H, ξ+H (CKP-036)
+## Section of P_{P⁴}(O^2 ⊕ O(1)) by ξ+H, ξ+H
 
 [Construction, inputs and matrix](records/ckp-036.md)
 
@@ -2589,7 +2589,7 @@ No full atomic Hodge polynomial is assigned by this test.
 
 <span id="ckp-040"></span>
 
-## Section of P_{P⁴}(O^2 ⊕ O(2)) by ξ+H, ξ+H (CKP-040)
+## Section of P_{P⁴}(O^2 ⊕ O(2)) by ξ+H, ξ+H
 
 [Construction, inputs and matrix](records/ckp-040.md)
 
@@ -2604,7 +2604,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="ckp-611"></span>
 
-## Section of P_{P⁴}(O^3 ⊕ O(1)) by ξ+H, ξ+H, ξ+H (CKP-611)
+## Section of P_{P⁴}(O^3 ⊕ O(1)) by ξ+H, ξ+H, ξ+H
 
 [Construction, inputs and matrix](records/ckp-611.md)
 
@@ -2619,7 +2619,7 @@ No atomic decomposition is certified at these points; cyclicity may hold at othe
 
 <span id="hlm-29"></span>
 
-## Verra fourfold (HLM-29)
+## Verra fourfold
 
 [Construction, inputs and matrix](records/hlm-29.md)
 

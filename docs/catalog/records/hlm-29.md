@@ -1,6 +1,6 @@
 ---
-title: "Verra fourfold (HLM-29)"
-description: "Exact inputs, ordered basis, quantum multiplication and connection exponents for Verra fourfold (HLM-29)."
+title: "Verra fourfold"
+description: "Exact inputs, ordered basis, quantum multiplication and connection exponents for Verra fourfold."
 keywords: ["HLM-29", "dimension 4", "fourfold", "Verra fourfold", "Fano", "quantum cohomology", "Gromov-Witten", "Hodge diamond", "quantum multiplication", "connection exponents", "Hausen Laface Mauz", "HLM", "split projective bundle", "regularized exponent multiset", "repeated exponents"]
 ---
 
@@ -8,7 +8,7 @@ keywords: ["HLM-29", "dimension 4", "fourfold", "Verra fourfold", "Fano", "quant
 
 **Geometric presentation.** Ambient variety: \(\mathbb P_{\mathbb P^{2}}(\mathcal O\oplus \mathcal O(1)^{\oplus 3})\), in the quotient convention. With \(H\) the pullback of the base hyperplane class and \(\xi=c_1(\mathcal O(1))\), the defining divisors are \(2\xi\).
 
-Source identifier: **HLM-29**; see [CKP and HLM terminology](../sources.md). [Geometric identification](../sources.md#geometric-identification).
+**Source:** Hausen–Laface–Mauz, [*On smooth Fano fourfolds of Picard number two*](https://arxiv.org/abs/1907.08000), Theorem 1.1, No. 29; see [CKP and HLM references](../sources.md#ckp-and-hlm-references). [Geometric identification](../sources.md#geometric-identification).
 
 **Construction:** Verra fourfold. **Dimension:** 4. **Index:** 2. **h(1,1):** 2.
 
@@ -46,7 +46,7 @@ Repeated entries retain their multiplicity.
 ## Geometry and Hodge diamond
 
 **Positivity:** nef defining divisors.
-**Hodge source:**  HLM-29, HLM Proposition 7.2, [1907.08000v3](https://arxiv.org/abs/1907.08000v3); see also Benedetti–Guéré–Manivel–Perrin, [2605.30450](https://arxiv.org/abs/2605.30450), for the small quantum cohomology and atomic birational geometry of Verra fourfolds.
+**Hodge source:** Hausen–Laface–Mauz, No. 29 and Proposition 7.2, [arXiv:1907.08000v3](https://arxiv.org/abs/1907.08000v3); see also Benedetti–Guéré–Manivel–Perrin, [2605.30450](https://arxiv.org/abs/2605.30450), for the small quantum cohomology and atomic birational geometry of Verra fourfolds.
 $\dim X=4$, $\dim Y=5$, codimension $1$, index $2$, $(-K_X)^4=192$, $e(X)=30$.
 
 

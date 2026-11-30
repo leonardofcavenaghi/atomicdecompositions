@@ -129,4 +129,4 @@ This version includes the 7f167e1 execution update: faster unmarked shape genera
 - Read the reported Hodge support error rather than inferring that every accepted GW bundle supports Hodge reconstruction.
 - Use a separate environment from the preserved original flag distribution: both install the package name `gwflags`.
 
-See [Notation and compatibility](notation.md), [Version differences](changes.md), [Input/output conventions](input-output.md) for result formats and [Version comparison](launch-2026-11.md) for the differences between distributions.
+See [Notation and compatibility](notation.md) and [Version differences](changes.md) for parameter names and behavior changes, [Input/output conventions](input-output.md) for result formats, and [Version comparison](launch-2026-11.md) for the differences between distributions.

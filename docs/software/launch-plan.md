@@ -6,7 +6,7 @@ description: Versioned source archives, installation checks, mathematical regres
 
 ## Source archives
 
-Each archive contains package metadata, the required shared runtime modules, installation instructions and a SHA-256 file manifest. The [download manifest](../downloads/manifest.json) identifies the archive bytes. Individual 1.1.0.dev1 distributions include the shared flag/toric execution infrastructure; the combined distribution also provides `gwapp` and its interface assets.
+Flag 1.0.6.dev0 and flag, toric and combined 1.1.0.dev1 are development builds; v1.0.5 is the tagged stable release. Each archive contains package metadata, the required shared runtime modules, installation instructions and a SHA-256 file manifest. The [download manifest](../downloads/manifest.json) identifies the archive bytes. Individual 1.1.0.dev1 distributions include the shared flag/toric execution infrastructure; the combined distribution also provides `gwapp` and its interface assets.
 
 Record the distribution version and archive checksum with a calculation. For a source checkout, record its commit. Install each distribution in a separate environment following [Installation](../installation.md).
 

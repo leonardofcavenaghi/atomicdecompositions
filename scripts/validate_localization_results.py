@@ -19,7 +19,7 @@ from gwflags.cli import parse_k
 from gwflags.cintersection import ci_rank
 from gwflags.quantum import chern_class_ci, chern_class_vector
 from scripts.catalog_results import DATA, generated_pages
-from scripts.generate_catalog_index import render_pages
+from scripts.generate_catalog_index import check_counts, render_pages, RECORDS
 from scripts.validate_catalog import cards, FIELD_RE, MATRIX_RE
 
 FIELDS = {'id', 'title', 'catalog_page', 'catalog_anchor', 'catalog_aliases',
@@ -111,6 +111,7 @@ def validate():
         assert path.read_text(encoding='utf-8') == expected, f'Stale generated page: {path.name}'
     for path, expected in render_pages().items():
         assert path.read_text(encoding='utf-8') == expected, f'Stale catalogue table: {path.name}'
+    check_counts(json.loads(RECORDS.read_text(encoding='utf-8'))['records'])
     print(f'Validated {len(records)} exact results: geometry, automatic curves, ordered bases, grading, specialization, characteristic polynomials and published matrices.')
 
 

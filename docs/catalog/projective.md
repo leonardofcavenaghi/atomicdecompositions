@@ -4,7 +4,7 @@ description: Quantum multiplication matrices and geometric invariants for Fano c
 
 # Complete intersections in projective spaces
 
-**Index convention:** the displayed **Ambient Index** is the software's ambient
+**Index convention:** the displayed **Ambient index** is the software's ambient
 Chern gcd. In particular, `P2 / O(2)` has displayed index 1 but is a smooth
 conic, hence `P1`, with geometric Fano index 2. See the
 [catalogue conventions](index.md).
@@ -28,7 +28,7 @@ checks that the input matches the card.
 
 ## 8-folds
 
-| Geometry | Ambient Index | Basis Rank |
+| Geometry | Ambient index | Basis rank |
 |---|---|---|
 | [P8 (Fano index 9)](#p8fanoindex9) | 9 | 9 |
 
@@ -80,7 +80,7 @@ checks that the input matches the card.
 
 ## 7-folds
 
-| Geometry | Ambient Index | Basis Rank |
+| Geometry | Ambient index | Basis rank |
 |---|---|---|
 | [P7 (Fano index 8)](#p7fanoindex8) | 8 | 8 |
 | [P8 / O(2)](#p8o2) | 7 | 8 |
@@ -528,7 +528,7 @@ checks that the input matches the card.
 
 ## 6-folds
 
-| Geometry | Ambient Index | Basis Rank |
+| Geometry | Ambient index | Basis rank |
 |---|---|---|
 | [P6 (Fano index 7)](#p6fanoindex7) | 7 | 7 |
 | [P7 / O(2)](#p7o2) | 6 | 7 |
@@ -1281,7 +1281,7 @@ checks that the input matches the card.
 
 ## 5-folds
 
-| Geometry | Ambient Index | Basis Rank |
+| Geometry | Ambient index | Basis rank |
 |---|---|---|
 | [P5 (Fano index 6)](#p5fanoindex6) | 6 | 6 |
 | [P6 / O(2)](#p6o2) | 5 | 6 |
@@ -1955,7 +1955,7 @@ checks that the input matches the card.
 
 ## 4-folds
 
-| Geometry | Ambient Index | Basis Rank |
+| Geometry | Ambient index | Basis rank |
 |---|---|---|
 | [P4 (Fano index 5)](#p4fanoindex5) | 5 | 5 |
 | [P5 / O(2)](#p5o2) | 4 | 5 |
@@ -2603,7 +2603,7 @@ checks that the input matches the card.
 
 ## 3-folds
 
-| Geometry | Ambient Index | Basis Rank |
+| Geometry | Ambient index | Basis rank |
 |---|---|---|
 | [P3 (Fano index 4)](#p3fanoindex4) | 4 | 4 |
 | [P4 / O(2)](#p4o2) | 3 | 4 |
@@ -2999,7 +2999,7 @@ checks that the input matches the card.
 
 ## Surfaces (2-folds)
 
-| Geometry | Ambient Index | Basis Rank |
+| Geometry | Ambient index | Basis rank |
 |---|---|---|
 | [P2 (Fano index 3)](#p2fanoindex3) | 3 | 3 |
 | [P3 / O(2)](#p3o2) | 2 | 3 |
@@ -3219,7 +3219,7 @@ checks that the input matches the card.
 
 ## Curves (1-folds)
 
-| Geometry | Ambient Index | Basis Rank |
+| Geometry | Ambient index | Basis rank |
 |---|---|---|
 | [P2 / O(2)](#p2o2) | 1 | 2 |
 

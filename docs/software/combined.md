@@ -97,4 +97,4 @@ A Hodge diamond supplies dimensions, not missing primitive quantum operators. Ex
 - Keep independent installations in separate virtual environments: both flag distributions use the package name `gwflags`.
 - Exact arithmetic does not mean the curve list is complete; check the reported completeness mode.
 
-See [Version differences](changes.md) for behavior changes, [Input/output conventions](input-output.md) for result formats and [Version comparison](launch-2026-11.md) for the differences between distributions.
+See [Version differences](changes.md) for behavior changes, [Input/output conventions](input-output.md) for result formats, and [Version comparison](launch-2026-11.md) for the differences between distributions.

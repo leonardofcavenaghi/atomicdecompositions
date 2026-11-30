@@ -30,7 +30,7 @@ curve_classes = [[0, 0], [0, 1], [0, 2], [0, 3], [0, 4], [0, 5]]
 
 The matrix is computed by virtual localization over the complete automatically supported curve list. The exact result includes the ordered basis, grading and full curve list.
 
-## Exact operator and grading
+## Quantum multiplication by $c_1(X)$
 
 Columns are images of the ordered ambient basis. Write \(A(y_1)=c_1(TX)\star\).
 
@@ -72,7 +72,7 @@ Repeated entries retain their multiplicity.
 
 [Exact matrix, ordered basis and grading](../../data/flag-fourfolds.json) · [Hodge data and atomic invariants](../invariants-fourfolds.md#g2-quadric). The full atomic interpretation uses the Hodge-space and curve hypotheses stated there.
 
-The fourfold rationality criterion permits only the pairs \((1,\{\!\{0\}\!\})\), \((2,\{\!\{\tfrac12,\tfrac12\}\!\})\), and \((3,\{\!\{0,0,0\}\!\})\). The cyclic rank-three factor above has a different exponent multiset. This gives irrationality for a **very general smooth** member, as in Theorem 6.16 of *On the atomic decomposition of complete intersection in flag varieties*. It is not a claim about every special member.
+The fourfold rationality criterion ([Carazolli–Cavenaghi–Katzarkov–Kontsevich–Muniz Martins](https://arxiv.org/abs/2610.06669), Theorem 4.5) permits only the pairs \((1,\{\!\{0\}\!\})\), \((2,\{\!\{\tfrac12,\tfrac12\}\!\})\), and \((3,\{\!\{0,0,0\}\!\})\). The cyclic rank-three factor above has a different exponent multiset. This gives irrationality for a **very general smooth** member, as in Theorem 6.16 of *On the atomic decomposition of complete intersection in flag varieties*. It is not a claim about every special member.
 
 ## Full Hodge and atomic invariants
 

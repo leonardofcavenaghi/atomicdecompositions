@@ -4,11 +4,15 @@ description: Geometric constructions, identification from toric fans and the mea
 
 # Geometric constructions and references
 
-Examples are named by their geometric construction: projective spaces, complete intersections in products, or projectivizations of explicit split bundles. CKP and HLM provide references to published classifications.
+Examples are named by their geometric construction: projective spaces, complete intersections in products, or projectivizations of explicit split bundles. Where an example comes from a published classification, its record page cites the entry it was taken from.
 
-**CKP** means Coates–Kasprzyk–Prince, [*Four-dimensional Fano toric complete intersections*](https://arxiv.org/abs/1409.5030). The CKP numbers denote period buckets in their dataset of presentations. Equality of periods alone does not identify varieties up to isomorphism.
+## CKP and HLM references
 
-**HLM** means Hausen–Laface–Mauz, [*On smooth Fano fourfolds of Picard number two*](https://arxiv.org/abs/1907.08000). HLM numbers denote cases in their classification. For example, HLM-29 is the Verra fourfold (whose small quantum cohomology and atomic birational invariants are also studied in Benedetti–Guéré–Manivel–Perrin, [`arXiv:2605.30450`](https://arxiv.org/abs/2605.30450); see also Benedetti–Manivel–Perrin, [`arXiv:2603.17487`](https://arxiv.org/abs/2603.17487), for Gushel–Mukai fourfolds).
+**CKP** refers to Coates–Kasprzyk–Prince, [*Four-dimensional Fano toric complete intersections*](https://arxiv.org/abs/1409.5030). A record citing *Period ID n* has the regularized quantum period listed under that ID in their Table 2; their Tables 3–7 give one toric complete-intersection construction, and our presentation may be a different but isomorphic model. A period ID labels a regularized quantum period, not a variety: equality of periods alone does not identify varieties up to isomorphism. The record files and search keywords keep the short form `CKP-n`.
+
+**HLM** refers to Hausen–Laface–Mauz, [*On smooth Fano fourfolds of Picard number two*](https://arxiv.org/abs/1907.08000). A record citing *No. n* uses case n of their Theorem 1.1 (short form `HLM-n`). For example, No. 29 is the Verra fourfold (whose small quantum cohomology and atomic birational invariants are also studied in Benedetti–Guéré–Manivel–Perrin, [`arXiv:2605.30450`](https://arxiv.org/abs/2605.30450); see also Benedetti–Manivel–Perrin, [`arXiv:2603.17487`](https://arxiv.org/abs/2603.17487), for Gushel–Mukai fourfolds).
+
+## FanoBase
 
 **FanoBase** ([`fanobase.net`](https://fanobase.net/), [*Fano fourfolds in type A*](https://type-a.fanobase.net/), by Belmans, Benedetti, Denisi, Fatighenti, Fernández Píriz, Frassineti, Manivel, Papa, Tanturri, and Tufo) catalogues smooth Fano fourfolds realized as strongly Fano zero loci of homogeneous vector bundles on products of type-\(A\) partial flag varieties, using family labels such as `5-120-31-a`, case-sensitive `ZL62` presentation encodings, and quantum periods and spectra computed with `gwflags`.
 

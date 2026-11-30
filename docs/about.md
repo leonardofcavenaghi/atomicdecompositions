@@ -1,5 +1,5 @@
 ---
-description: The GEOATOMS group and contributors behind the gwflags software and quantum-cohomology catalog.
+description: The GEOATOMS group and contributors behind the gwflags software and quantum-cohomology catalogue.
 ---
 
 # About GEOATOMS
