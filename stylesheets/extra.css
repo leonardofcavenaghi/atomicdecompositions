@@ -123,3 +123,27 @@ mjx-math {
 /* Long inline formulas in table cells: keep their natural size (the table
    scrolls) instead of shrinking the SVG to the cell width. */
 .md-typeset td span.arithmatex mjx-container > svg { max-width: none !important; }
+
+/* Scroll cue: a soft shadow marks a table edge that hides further columns.
+   The bg-coloured covers scroll with the content and hide each shadow once
+   that edge is reached, so tables that fit show no shadow at all. */
+:root { --geoatoms-scroll-shadow: rgba(0, 0, 0, 0.22); }
+[data-md-color-scheme="slate"] { --geoatoms-scroll-shadow: rgba(0, 0, 0, 0.85); }
+.md-typeset table:not(.dataTable),
+.md-typeset .md-typeset__scrollwrap {
+  background:
+    linear-gradient(to right, var(--md-default-bg-color) 30%, transparent) left center / 2.5rem 100% no-repeat local,
+    linear-gradient(to left, var(--md-default-bg-color) 30%, transparent) right center / 2.5rem 100% no-repeat local,
+    linear-gradient(to right, var(--geoatoms-scroll-shadow), transparent) left center / 0.75rem 100% no-repeat scroll,
+    linear-gradient(to left, var(--geoatoms-scroll-shadow), transparent) right center / 0.75rem 100% no-repeat scroll;
+}
+
+/* MathJax's hidden assistive MathML keeps its natural width; confine it so a
+   long heading formula cannot widen the page on phones. */
+.md-typeset mjx-container mjx-assistive-mml,
+.md-typeset mjx-container[jax] mjx-assistive-mml {
+  width: 1px !important;
+  max-width: 1px !important;
+  height: 1px !important;
+  overflow: hidden !important;
+}
