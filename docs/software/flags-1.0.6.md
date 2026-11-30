@@ -132,7 +132,7 @@ Nested lists such as `[[3]]` belong to the Python API only.
 - Check that kept roots are valid, distinct node numbers in the algebra and in the intended order.
 - β is normally entered in kept-root order; a full ambient vector is accepted only when all removed-root entries are zero.
 - Insertion words must contain integers separated by spaces; separate multiple insertions with `|`.
-- A catalog entry marked **Catalog only** has no supported input or computed matrix provided on this site.
+- A catalogue entry marked **Catalogue only** has no supported input or computed matrix provided on this site.
 - If a computation is slow, lower the worker count or start with a preset of lower degree.
 - To use catalogue matrix TeX in a LaTeX document, load `amsmath` and
   raise the column limit for wider matrices:
@@ -143,7 +143,7 @@ Nested lists such as `[[3]]` belong to the Python API only.
   ```
 
   From the repository root, `python3 scripts/validate_catalog_tex.py` compiles
-  all catalog display blocks in a temporary document.
+  all catalogue display blocks in a temporary document.
 
 ## Python and CLI
 

@@ -2,7 +2,7 @@
 description: Stable gwflags downloads and software release notes.
 ---
 
-# Releases
+# Release notes
 
 [Download stable v1.0.5](https://github.com/leonardofcavenaghi/atomicdecompositions/archive/refs/tags/v1.0.5.zip){ .md-button .md-button--primary }
 [Installation](installation.md){ .md-button }
@@ -21,6 +21,13 @@ The flag updates introduce parameter-name choices, correct empty CLI insertions 
 ## Repository organization
 
 Contributor and maintenance guides describe the source tree, distribution snapshots, mathematical collections, generators and validation procedures. A machine-readable repository catalogue checks that tracked files, software distributions and exact datasets are registered. Historical utilities are indexed separately from maintained tools.
+
+## Catalogue standardization and editorial review — 2026-11-30
+
+- Catalogue tables name each ambient variety explicitly (for example Gr(2,5), P²×P³ or LG(3,6)), sort names naturally, and list common names and Fanography identifiers, so searching for "quartic threefold" or "Fanography 1-2" finds the entry. The dimension pages are generated and checked with the master index.
+- Record pages share one set of section names and labels; characteristic factors on the atomic-invariant pages are typeset in \(z\).
+- Cleaned downloads: search keywords for repeated exponents follow the spectral data, record statuses are current, and grading and polynomial strings no longer carry LaTeX alignment debris.
+- Rationality criteria cite Carazolli–Cavenaghi–Katzarkov–Kontsevich–Muniz Martins (arXiv:2610.06669, Theorem 4.5) and Cavenaghi–Katzarkov–Kontsevich (Theorem 7.7, as restated in arXiv:2611.16068); prose was revised throughout, with "catalogue" spelled consistently.
 
 ## GKMtools.jl companion page and website audit — 2026-11-29
 
@@ -47,7 +54,7 @@ Contributor and maintenance guides describe the source tree, distribution snapsh
 - Full Hodge data and cyclicity tests, with atomic Hodge invariants where the required hypotheses are established.
 - Homogeneous fourfold examples from LG(3,6) and the adjoint G₂ variety, including very-general irrationality criteria.
 - Equations rendered as SVG with accessible MathML, independent of visitor JavaScript or a mathematical-font CDN.
-- Alphabetical contributor credits, including Milena Brockhof.
+- Contributor list updated, now including Milena Brockhof.
 
 [Input/output conventions](software/input-output.md) · [Validation and reproducibility](software/launch-plan.md)
 
@@ -67,7 +74,7 @@ Contributor and maintenance guides describe the source tree, distribution snapsh
   incidence fourfold matrix.
 - Published symbolic matrices, bases, gradings and curve lists for 131
   completed computations.
-- Synchronized the master catalog with the displayed entries and added exact
+- Synchronized the master catalogue with the displayed entries and added exact
   data-to-catalog validation.
 
 ## v1.0.3 — 2026-10-02
@@ -90,4 +97,4 @@ Contributor and maintenance guides describe the source tree, distribution snapsh
 
 - Established the Python, CLI and browser interfaces, including quotient
   bundles and reproducible input/output handling.
-- Added catalog, LaTeX and browser validation.
+- Added catalogue, LaTeX and browser validation.

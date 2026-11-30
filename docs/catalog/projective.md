@@ -2,14 +2,14 @@
 description: Quantum multiplication matrices and geometric invariants for Fano complete intersections in projective spaces, computed by virtual localization.
 ---
 
-# Projective Spaces
+# Complete intersections in projective spaces
 
 **Index convention:** the displayed **Ambient Index** is the software's ambient
 Chern gcd. In particular, `P2 / O(2)` has displayed index 1 but is a smooth
 conic, hence `P1`, with geometric Fano index 2. See the
-[catalog conventions](index.md).
+[catalogue conventions](index.md).
 
-This section contains complete intersections inside this geometric family, systematically organized by dimension and ambient index.
+Entries are complete intersections in projective space, grouped by dimension and ordered by ambient index.
 
 For the kept-root beta convention and copyable browser/CLI syntax, see the [flag software guide](../software/flags-1.0.6.md).
 
@@ -30,16 +30,16 @@ checks that the input matches the card.
 
 | Geometry | Ambient Index | Basis Rank |
 |---|---|---|
-| [P8  Fano index 9](#p8fanoindex9) | 9 | 9 |
+| [P8 (Fano index 9)](#p8fanoindex9) | 9 | 9 |
 
 ---
 
 <span id="p8fanoindex9"></span>
-??? example "P8  Fano index 9"
+??? example "P8 (Fano index 9)"
     - **Lie algebra:** `A8`
     - **Dimension:** $8$
-    - **Ambient Index:** $9$
-    - **Basis Rank:** $9$
+    - **Ambient index:** $9$
+    - **Basis rank:** $9$
     - **Eigenvalues:** $9$ (mult: 1), $- 9 \cos{\left(\frac{\pi}{9} \right)} - 9 i \sin{\left(\frac{\pi}{9} \right)}$ (mult: 1), $- 9 \cos{\left(\frac{\pi}{9} \right)} + 9 i \sin{\left(\frac{\pi}{9} \right)}$ (mult: 1), $- \frac{9}{2} - \frac{9 \sqrt{3} i}{2}$ (mult: 1), $- \frac{9}{2} + \frac{9 \sqrt{3} i}{2}$ (mult: 1), $9 \cos{\left(\frac{4 \pi}{9} \right)} - 9 i \sin{\left(\frac{4 \pi}{9} \right)}$ (mult: 1), $9 \cos{\left(\frac{4 \pi}{9} \right)} + 9 i \sin{\left(\frac{4 \pi}{9} \right)}$ (mult: 1), $9 \cos{\left(\frac{2 \pi}{9} \right)} - 9 i \sin{\left(\frac{2 \pi}{9} \right)}$ (mult: 1), $9 \cos{\left(\frac{2 \pi}{9} \right)} + 9 i \sin{\left(\frac{2 \pi}{9} \right)}$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -82,7 +82,7 @@ checks that the input matches the card.
 
 | Geometry | Ambient Index | Basis Rank |
 |---|---|---|
-| [P7  Fano index 8](#p7fanoindex8) | 8 | 8 |
+| [P7 (Fano index 8)](#p7fanoindex8) | 8 | 8 |
 | [P8 / O(2)](#p8o2) | 7 | 8 |
 | [P8 / O(3)](#p8o3) | 6 | 8 |
 | [P8 / O(4)](#p8o4) | 5 | 8 |
@@ -93,11 +93,11 @@ checks that the input matches the card.
 ---
 
 <span id="p7fanoindex8"></span>
-??? example "P7  Fano index 8"
+??? example "P7 (Fano index 8)"
     - **Lie algebra:** `A7`
     - **Dimension:** $7$
-    - **Ambient Index:** $8$
-    - **Basis Rank:** $8$
+    - **Ambient index:** $8$
+    - **Basis rank:** $8$
     - **Eigenvalues:** $-8$ (mult: 1), $8$ (mult: 1), $- 4 \sqrt{2} - 4 \sqrt{2} i$ (mult: 1), $- 4 \sqrt{2} + 4 \sqrt{2} i$ (mult: 1), $- 8 i$ (mult: 1), $8 i$ (mult: 1), $4 \sqrt{2} - 4 \sqrt{2} i$ (mult: 1), $4 \sqrt{2} + 4 \sqrt{2} i$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -142,8 +142,8 @@ checks that the input matches the card.
 ??? example "P8 / O(2)"
     - **Lie algebra:** `A8`
     - **Dimension:** $7$
-    - **Ambient Index:** $7$
-    - **Basis Rank:** $8$
+    - **Ambient index:** $7$
+    - **Basis rank:** $8$
     - **Eigenvalues:** $7 \cdot 2^{\frac{2}{7}}$ (mult: 1), $- 7 \cdot 2^{\frac{2}{7}} \cos{\left(\frac{\pi}{7} \right)} - 7 \cdot 2^{\frac{2}{7}} i \sin{\left(\frac{\pi}{7} \right)}$ (mult: 1), $- 7 \cdot 2^{\frac{2}{7}} \cos{\left(\frac{\pi}{7} \right)} + 7 \cdot 2^{\frac{2}{7}} i \sin{\left(\frac{\pi}{7} \right)}$ (mult: 1), $- 7 \cdot 2^{\frac{2}{7}} \cos{\left(\frac{3 \pi}{7} \right)} - 7 \cdot 2^{\frac{2}{7}} i \sin{\left(\frac{3 \pi}{7} \right)}$ (mult: 1), $- 7 \cdot 2^{\frac{2}{7}} \cos{\left(\frac{3 \pi}{7} \right)} + 7 \cdot 2^{\frac{2}{7}} i \sin{\left(\frac{3 \pi}{7} \right)}$ (mult: 1), $7 \cdot 2^{\frac{2}{7}} \cos{\left(\frac{2 \pi}{7} \right)} - 7 \cdot 2^{\frac{2}{7}} i \sin{\left(\frac{2 \pi}{7} \right)}$ (mult: 1), $7 \cdot 2^{\frac{2}{7}} \cos{\left(\frac{2 \pi}{7} \right)} + 7 \cdot 2^{\frac{2}{7}} i \sin{\left(\frac{2 \pi}{7} \right)}$ (mult: 1), $0$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -206,8 +206,8 @@ checks that the input matches the card.
 ??? example "P8 / O(3)"
     - **Lie algebra:** `A8`
     - **Dimension:** $7$
-    - **Ambient Index:** $6$
-    - **Basis Rank:** $8$
+    - **Ambient index:** $6$
+    - **Basis rank:** $8$
     - **Eigenvalues:** $- 6 \sqrt{3}$ (mult: 1), $6 \sqrt{3}$ (mult: 1), $- 3 \sqrt{3} - 9 i$ (mult: 1), $- 3 \sqrt{3} + 9 i$ (mult: 1), $3 \sqrt{3} - 9 i$ (mult: 1), $3 \sqrt{3} + 9 i$ (mult: 1), $0$ (mult: 2)
 
     ??? note "Spectrum and connection exponents"
@@ -272,8 +272,8 @@ checks that the input matches the card.
 ??? example "P8 / O(4)"
     - **Lie algebra:** `A8`
     - **Dimension:** $7$
-    - **Ambient Index:** $5$
-    - **Basis Rank:** $8$
+    - **Ambient index:** $5$
+    - **Basis rank:** $8$
     - **Eigenvalues:** $10 \cdot 2^{\frac{3}{5}}$ (mult: 1), $- \frac{5 \cdot 2^{\frac{3}{5}} \sqrt{5}}{2} - \frac{5 \cdot 2^{\frac{3}{5}}}{2} - 10 \cdot 2^{\frac{3}{5}} i \sqrt{\frac{5}{8} - \frac{\sqrt{5}}{8}}$ (mult: 1), $- \frac{5 \cdot 2^{\frac{3}{5}} \sqrt{5}}{2} - \frac{5 \cdot 2^{\frac{3}{5}}}{2} + 10 \cdot 2^{\frac{3}{5}} i \sqrt{\frac{5}{8} - \frac{\sqrt{5}}{8}}$ (mult: 1), $- \frac{5 \cdot 2^{\frac{3}{5}}}{2} + \frac{5 \cdot 2^{\frac{3}{5}} \sqrt{5}}{2} - 10 \cdot 2^{\frac{3}{5}} i \sqrt{\frac{\sqrt{5}}{8} + \frac{5}{8}}$ (mult: 1), $- \frac{5 \cdot 2^{\frac{3}{5}}}{2} + \frac{5 \cdot 2^{\frac{3}{5}} \sqrt{5}}{2} + 10 \cdot 2^{\frac{3}{5}} i \sqrt{\frac{\sqrt{5}}{8} + \frac{5}{8}}$ (mult: 1), $0$ (mult: 3)
 
     ??? note "Spectrum and connection exponents"
@@ -336,8 +336,8 @@ checks that the input matches the card.
 ??? example "P8 / O(5)"
     - **Lie algebra:** `A8`
     - **Dimension:** $7$
-    - **Ambient Index:** $4$
-    - **Basis Rank:** $8$
+    - **Ambient index:** $4$
+    - **Basis rank:** $8$
     - **Eigenvalues:** $- 20 \sqrt[4]{5}$ (mult: 1), $20 \sqrt[4]{5}$ (mult: 1), $- 20 \sqrt[4]{5} i$ (mult: 1), $20 \sqrt[4]{5} i$ (mult: 1), $0$ (mult: 4)
 
     ??? note "Spectrum and connection exponents"
@@ -400,8 +400,8 @@ checks that the input matches the card.
 ??? example "P8 / O(6)"
     - **Lie algebra:** `A8`
     - **Dimension:** $7$
-    - **Ambient Index:** $3$
-    - **Basis Rank:** $8$
+    - **Ambient index:** $3$
+    - **Basis rank:** $8$
     - **Eigenvalues:** $108$ (mult: 1), $-54 - 54 \sqrt{3} i$ (mult: 1), $-54 + 54 \sqrt{3} i$ (mult: 1), $0$ (mult: 5)
 
     ??? note "Spectrum and connection exponents"
@@ -466,8 +466,8 @@ checks that the input matches the card.
 ??? example "P8 / O(7)"
     - **Lie algebra:** `A8`
     - **Dimension:** $7$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $8$
+    - **Ambient index:** $2$
+    - **Basis rank:** $8$
     - **Eigenvalues:** $- 686 \sqrt{7}$ (mult: 1), $686 \sqrt{7}$ (mult: 1), $0$ (mult: 6)
 
     ??? note "Spectrum and connection exponents"
@@ -530,7 +530,7 @@ checks that the input matches the card.
 
 | Geometry | Ambient Index | Basis Rank |
 |---|---|---|
-| [P6  Fano index 7](#p6fanoindex7) | 7 | 7 |
+| [P6 (Fano index 7)](#p6fanoindex7) | 7 | 7 |
 | [P7 / O(2)](#p7o2) | 6 | 7 |
 | [P7 / O(3)](#p7o3) | 5 | 7 |
 | [P8 / O(2)+O(2)](#p8o2o2) | 5 | 7 |
@@ -546,11 +546,11 @@ checks that the input matches the card.
 ---
 
 <span id="p6fanoindex7"></span>
-??? example "P6  Fano index 7"
+??? example "P6 (Fano index 7)"
     - **Lie algebra:** `A6`
     - **Dimension:** $6$
-    - **Ambient Index:** $7$
-    - **Basis Rank:** $7$
+    - **Ambient index:** $7$
+    - **Basis rank:** $7$
     - **Eigenvalues:** $7$ (mult: 1), $- 7 \cos{\left(\frac{\pi}{7} \right)} - 7 i \sin{\left(\frac{\pi}{7} \right)}$ (mult: 1), $- 7 \cos{\left(\frac{\pi}{7} \right)} + 7 i \sin{\left(\frac{\pi}{7} \right)}$ (mult: 1), $- 7 \cos{\left(\frac{3 \pi}{7} \right)} - 7 i \sin{\left(\frac{3 \pi}{7} \right)}$ (mult: 1), $- 7 \cos{\left(\frac{3 \pi}{7} \right)} + 7 i \sin{\left(\frac{3 \pi}{7} \right)}$ (mult: 1), $7 \cos{\left(\frac{2 \pi}{7} \right)} - 7 i \sin{\left(\frac{2 \pi}{7} \right)}$ (mult: 1), $7 \cos{\left(\frac{2 \pi}{7} \right)} + 7 i \sin{\left(\frac{2 \pi}{7} \right)}$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -591,8 +591,8 @@ checks that the input matches the card.
 ??? example "P7 / O(2)"
     - **Lie algebra:** `A7`
     - **Dimension:** $6$
-    - **Ambient Index:** $6$
-    - **Basis Rank:** $7$
+    - **Ambient index:** $6$
+    - **Basis rank:** $7$
     - **Eigenvalues:** $- 6 \sqrt[3]{2}$ (mult: 1), $6 \sqrt[3]{2}$ (mult: 1), $- 3 \sqrt[3]{2} - 3 \sqrt[3]{2} \sqrt{3} i$ (mult: 1), $- 3 \sqrt[3]{2} + 3 \sqrt[3]{2} \sqrt{3} i$ (mult: 1), $3 \sqrt[3]{2} - 3 \sqrt[3]{2} \sqrt{3} i$ (mult: 1), $3 \sqrt[3]{2} + 3 \sqrt[3]{2} \sqrt{3} i$ (mult: 1), $0$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -655,8 +655,8 @@ checks that the input matches the card.
 ??? example "P7 / O(3)"
     - **Lie algebra:** `A7`
     - **Dimension:** $6$
-    - **Ambient Index:** $5$
-    - **Basis Rank:** $7$
+    - **Ambient index:** $5$
+    - **Basis rank:** $7$
     - **Eigenvalues:** $5 \cdot 3^{\frac{3}{5}}$ (mult: 1), $- \frac{5 \cdot 3^{\frac{3}{5}} \sqrt{5}}{4} - \frac{5 \cdot 3^{\frac{3}{5}}}{4} - 5 \cdot 3^{\frac{3}{5}} i \sqrt{\frac{5}{8} - \frac{\sqrt{5}}{8}}$ (mult: 1), $- \frac{5 \cdot 3^{\frac{3}{5}} \sqrt{5}}{4} - \frac{5 \cdot 3^{\frac{3}{5}}}{4} + 5 \cdot 3^{\frac{3}{5}} i \sqrt{\frac{5}{8} - \frac{\sqrt{5}}{8}}$ (mult: 1), $- \frac{5 \cdot 3^{\frac{3}{5}}}{4} + \frac{5 \cdot 3^{\frac{3}{5}} \sqrt{5}}{4} - 5 \cdot 3^{\frac{3}{5}} i \sqrt{\frac{\sqrt{5}}{8} + \frac{5}{8}}$ (mult: 1), $- \frac{5 \cdot 3^{\frac{3}{5}}}{4} + \frac{5 \cdot 3^{\frac{3}{5}} \sqrt{5}}{4} + 5 \cdot 3^{\frac{3}{5}} i \sqrt{\frac{\sqrt{5}}{8} + \frac{5}{8}}$ (mult: 1), $0$ (mult: 2)
 
     ??? note "Spectrum and connection exponents"
@@ -717,8 +717,8 @@ checks that the input matches the card.
 ??? example "P8 / O(2)+O(2)"
     - **Lie algebra:** `A8`
     - **Dimension:** $6$
-    - **Ambient Index:** $5$
-    - **Basis Rank:** $7$
+    - **Ambient index:** $5$
+    - **Basis rank:** $7$
     - **Eigenvalues:** $5 \cdot 2^{\frac{4}{5}}$ (mult: 1), $- \frac{5 \cdot 2^{\frac{4}{5}} \sqrt{5}}{4} - \frac{5 \cdot 2^{\frac{4}{5}}}{4} - 5 \cdot 2^{\frac{4}{5}} i \sqrt{\frac{5}{8} - \frac{\sqrt{5}}{8}}$ (mult: 1), $- \frac{5 \cdot 2^{\frac{4}{5}} \sqrt{5}}{4} - \frac{5 \cdot 2^{\frac{4}{5}}}{4} + 5 \cdot 2^{\frac{4}{5}} i \sqrt{\frac{5}{8} - \frac{\sqrt{5}}{8}}$ (mult: 1), $- \frac{5 \cdot 2^{\frac{4}{5}}}{4} + \frac{5 \cdot 2^{\frac{4}{5}} \sqrt{5}}{4} - 5 \cdot 2^{\frac{4}{5}} i \sqrt{\frac{\sqrt{5}}{8} + \frac{5}{8}}$ (mult: 1), $- \frac{5 \cdot 2^{\frac{4}{5}}}{4} + \frac{5 \cdot 2^{\frac{4}{5}} \sqrt{5}}{4} + 5 \cdot 2^{\frac{4}{5}} i \sqrt{\frac{\sqrt{5}}{8} + \frac{5}{8}}$ (mult: 1), $0$ (mult: 2)
 
     ??? note "Spectrum and connection exponents"
@@ -779,8 +779,8 @@ checks that the input matches the card.
 ??? example "P7 / O(4)"
     - **Lie algebra:** `A7`
     - **Dimension:** $6$
-    - **Ambient Index:** $4$
-    - **Basis Rank:** $7$
+    - **Ambient index:** $4$
+    - **Basis rank:** $7$
     - **Eigenvalues:** $-16$ (mult: 1), $16$ (mult: 1), $- 16 i$ (mult: 1), $16 i$ (mult: 1), $0$ (mult: 3)
 
     ??? note "Spectrum and connection exponents"
@@ -845,8 +845,8 @@ checks that the input matches the card.
 ??? example "P8 / O(2)+O(3)"
     - **Lie algebra:** `A8`
     - **Dimension:** $6$
-    - **Ambient Index:** $4$
-    - **Basis Rank:** $7$
+    - **Ambient index:** $4$
+    - **Basis rank:** $7$
     - **Eigenvalues:** $- 4 \sqrt{2} \cdot 3^{\frac{3}{4}}$ (mult: 1), $4 \sqrt{2} \cdot 3^{\frac{3}{4}}$ (mult: 1), $- 4 \sqrt{2} \cdot 3^{\frac{3}{4}} i$ (mult: 1), $4 \sqrt{2} \cdot 3^{\frac{3}{4}} i$ (mult: 1), $0$ (mult: 3)
 
     ??? note "Spectrum and connection exponents"
@@ -907,8 +907,8 @@ checks that the input matches the card.
 ??? example "P7 / O(5)"
     - **Lie algebra:** `A7`
     - **Dimension:** $6$
-    - **Ambient Index:** $3$
-    - **Basis Rank:** $7$
+    - **Ambient index:** $3$
+    - **Basis rank:** $7$
     - **Eigenvalues:** $15 \cdot 5^{\frac{2}{3}}$ (mult: 1), $- \frac{15 \cdot 5^{\frac{2}{3}}}{2} - \frac{15 \sqrt{3} \cdot 5^{\frac{2}{3}} i}{2}$ (mult: 1), $- \frac{15 \cdot 5^{\frac{2}{3}}}{2} + \frac{15 \sqrt{3} \cdot 5^{\frac{2}{3}} i}{2}$ (mult: 1), $0$ (mult: 4)
 
     ??? note "Spectrum and connection exponents"
@@ -969,8 +969,8 @@ checks that the input matches the card.
 ??? example "P8 / O(2)+O(4)"
     - **Lie algebra:** `A8`
     - **Dimension:** $6$
-    - **Ambient Index:** $3$
-    - **Basis Rank:** $7$
+    - **Ambient index:** $3$
+    - **Basis rank:** $7$
     - **Eigenvalues:** $24 \sqrt[3]{2}$ (mult: 1), $- 12 \sqrt[3]{2} - 12 \sqrt[3]{2} \sqrt{3} i$ (mult: 1), $- 12 \sqrt[3]{2} + 12 \sqrt[3]{2} \sqrt{3} i$ (mult: 1), $0$ (mult: 4)
 
     ??? note "Spectrum and connection exponents"
@@ -1031,8 +1031,8 @@ checks that the input matches the card.
 ??? example "P8 / O(3)+O(3)"
     - **Lie algebra:** `A8`
     - **Dimension:** $6$
-    - **Ambient Index:** $3$
-    - **Basis Rank:** $7$
+    - **Ambient index:** $3$
+    - **Basis rank:** $7$
     - **Eigenvalues:** $27$ (mult: 1), $- \frac{27}{2} - \frac{27 \sqrt{3} i}{2}$ (mult: 1), $- \frac{27}{2} + \frac{27 \sqrt{3} i}{2}$ (mult: 1), $0$ (mult: 4)
 
     ??? note "Spectrum and connection exponents"
@@ -1095,8 +1095,8 @@ checks that the input matches the card.
 ??? example "P7 / O(6)"
     - **Lie algebra:** `A7`
     - **Dimension:** $6$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $7$
+    - **Ambient index:** $2$
+    - **Basis rank:** $7$
     - **Eigenvalues:** $-432$ (mult: 1), $432$ (mult: 1), $0$ (mult: 5)
 
     ??? note "Spectrum and connection exponents"
@@ -1159,8 +1159,8 @@ checks that the input matches the card.
 ??? example "P8 / O(2)+O(5)"
     - **Lie algebra:** `A8`
     - **Dimension:** $6$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $7$
+    - **Ambient index:** $2$
+    - **Basis rank:** $7$
     - **Eigenvalues:** $- 100 \sqrt{5}$ (mult: 1), $100 \sqrt{5}$ (mult: 1), $0$ (mult: 5)
 
     ??? note "Spectrum and connection exponents"
@@ -1221,8 +1221,8 @@ checks that the input matches the card.
 ??? example "P8 / O(3)+O(4)"
     - **Lie algebra:** `A8`
     - **Dimension:** $6$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $7$
+    - **Ambient index:** $2$
+    - **Basis rank:** $7$
     - **Eigenvalues:** $- 96 \sqrt{3}$ (mult: 1), $96 \sqrt{3}$ (mult: 1), $0$ (mult: 5)
 
     ??? note "Spectrum and connection exponents"
@@ -1283,7 +1283,7 @@ checks that the input matches the card.
 
 | Geometry | Ambient Index | Basis Rank |
 |---|---|---|
-| [P5  Fano index 6](#p5fanoindex6) | 6 | 6 |
+| [P5 (Fano index 6)](#p5fanoindex6) | 6 | 6 |
 | [P6 / O(2)](#p6o2) | 5 | 6 |
 | [P6 / O(3)](#p6o3) | 4 | 6 |
 | [P7 / O(2)+O(2)](#p7o2o2) | 4 | 6 |
@@ -1298,11 +1298,11 @@ checks that the input matches the card.
 ---
 
 <span id="p5fanoindex6"></span>
-??? example "P5  Fano index 6"
+??? example "P5 (Fano index 6)"
     - **Lie algebra:** `A5`
     - **Dimension:** $5$
-    - **Ambient Index:** $6$
-    - **Basis Rank:** $6$
+    - **Ambient index:** $6$
+    - **Basis rank:** $6$
     - **Eigenvalues:** $-6$ (mult: 1), $6$ (mult: 1), $-3 - 3 \sqrt{3} i$ (mult: 1), $-3 + 3 \sqrt{3} i$ (mult: 1), $3 - 3 \sqrt{3} i$ (mult: 1), $3 + 3 \sqrt{3} i$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -1347,8 +1347,8 @@ checks that the input matches the card.
 ??? example "P6 / O(2)"
     - **Lie algebra:** `A6`
     - **Dimension:** $5$
-    - **Ambient Index:** $5$
-    - **Basis Rank:** $6$
+    - **Ambient index:** $5$
+    - **Basis rank:** $6$
     - **Eigenvalues:** $5 \cdot 2^{\frac{2}{5}}$ (mult: 1), $- \frac{5 \cdot 2^{\frac{2}{5}} \sqrt{5}}{4} - \frac{5 \cdot 2^{\frac{2}{5}}}{4} - 5 \cdot 2^{\frac{2}{5}} i \sqrt{\frac{5}{8} - \frac{\sqrt{5}}{8}}$ (mult: 1), $- \frac{5 \cdot 2^{\frac{2}{5}} \sqrt{5}}{4} - \frac{5 \cdot 2^{\frac{2}{5}}}{4} + 5 \cdot 2^{\frac{2}{5}} i \sqrt{\frac{5}{8} - \frac{\sqrt{5}}{8}}$ (mult: 1), $- \frac{5 \cdot 2^{\frac{2}{5}}}{4} + \frac{5 \cdot 2^{\frac{2}{5}} \sqrt{5}}{4} - 5 \cdot 2^{\frac{2}{5}} i \sqrt{\frac{\sqrt{5}}{8} + \frac{5}{8}}$ (mult: 1), $- \frac{5 \cdot 2^{\frac{2}{5}}}{4} + \frac{5 \cdot 2^{\frac{2}{5}} \sqrt{5}}{4} + 5 \cdot 2^{\frac{2}{5}} i \sqrt{\frac{\sqrt{5}}{8} + \frac{5}{8}}$ (mult: 1), $0$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -1407,8 +1407,8 @@ checks that the input matches the card.
 ??? example "P6 / O(3)"
     - **Lie algebra:** `A6`
     - **Dimension:** $5$
-    - **Ambient Index:** $4$
-    - **Basis Rank:** $6$
+    - **Ambient index:** $4$
+    - **Basis rank:** $6$
     - **Eigenvalues:** $- 4 \cdot 3^{\frac{3}{4}}$ (mult: 1), $4 \cdot 3^{\frac{3}{4}}$ (mult: 1), $- 4 \cdot 3^{\frac{3}{4}} i$ (mult: 1), $4 \cdot 3^{\frac{3}{4}} i$ (mult: 1), $0$ (mult: 2)
 
     ??? note "Spectrum and connection exponents"
@@ -1467,8 +1467,8 @@ checks that the input matches the card.
 ??? example "P7 / O(2)+O(2)"
     - **Lie algebra:** `A7`
     - **Dimension:** $5$
-    - **Ambient Index:** $4$
-    - **Basis Rank:** $6$
+    - **Ambient index:** $4$
+    - **Basis rank:** $6$
     - **Eigenvalues:** $-8$ (mult: 1), $8$ (mult: 1), $- 8 i$ (mult: 1), $8 i$ (mult: 1), $0$ (mult: 2)
 
     ??? note "Spectrum and connection exponents"
@@ -1531,8 +1531,8 @@ checks that the input matches the card.
 ??? example "P6 / O(4)"
     - **Lie algebra:** `A6`
     - **Dimension:** $5$
-    - **Ambient Index:** $3$
-    - **Basis Rank:** $6$
+    - **Ambient index:** $3$
+    - **Basis rank:** $6$
     - **Eigenvalues:** $12 \cdot 2^{\frac{2}{3}}$ (mult: 1), $- 6 \cdot 2^{\frac{2}{3}} - 6 \cdot 2^{\frac{2}{3}} \sqrt{3} i$ (mult: 1), $- 6 \cdot 2^{\frac{2}{3}} + 6 \cdot 2^{\frac{2}{3}} \sqrt{3} i$ (mult: 1), $0$ (mult: 3)
 
     ??? note "Spectrum and connection exponents"
@@ -1591,8 +1591,8 @@ checks that the input matches the card.
 ??? example "P7 / O(2)+O(3)"
     - **Lie algebra:** `A7`
     - **Dimension:** $5$
-    - **Ambient Index:** $3$
-    - **Basis Rank:** $6$
+    - **Ambient index:** $3$
+    - **Basis rank:** $6$
     - **Eigenvalues:** $9 \cdot 2^{\frac{2}{3}}$ (mult: 1), $- \frac{9 \cdot 2^{\frac{2}{3}}}{2} - \frac{9 \cdot 2^{\frac{2}{3}} \sqrt{3} i}{2}$ (mult: 1), $- \frac{9 \cdot 2^{\frac{2}{3}}}{2} + \frac{9 \cdot 2^{\frac{2}{3}} \sqrt{3} i}{2}$ (mult: 1), $0$ (mult: 3)
 
     ??? note "Spectrum and connection exponents"
@@ -1651,8 +1651,8 @@ checks that the input matches the card.
 ??? example "P8 / O(2)+O(2)+O(2)"
     - **Lie algebra:** `A8`
     - **Dimension:** $5$
-    - **Ambient Index:** $3$
-    - **Basis Rank:** $6$
+    - **Ambient index:** $3$
+    - **Basis rank:** $6$
     - **Eigenvalues:** $12$ (mult: 1), $-6 - 6 \sqrt{3} i$ (mult: 1), $-6 + 6 \sqrt{3} i$ (mult: 1), $0$ (mult: 3)
 
     ??? note "Spectrum and connection exponents"
@@ -1713,8 +1713,8 @@ checks that the input matches the card.
 ??? example "P6 / O(5)"
     - **Lie algebra:** `A6`
     - **Dimension:** $5$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $6$
+    - **Ambient index:** $2$
+    - **Basis rank:** $6$
     - **Eigenvalues:** $- 50 \sqrt{5}$ (mult: 1), $50 \sqrt{5}$ (mult: 1), $0$ (mult: 4)
 
     ??? note "Spectrum and connection exponents"
@@ -1773,8 +1773,8 @@ checks that the input matches the card.
 ??? example "P7 / O(2)+O(4)"
     - **Lie algebra:** `A7`
     - **Dimension:** $5$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $6$
+    - **Ambient index:** $2$
+    - **Basis rank:** $6$
     - **Eigenvalues:** $-64$ (mult: 1), $64$ (mult: 1), $0$ (mult: 4)
 
     ??? note "Spectrum and connection exponents"
@@ -1835,8 +1835,8 @@ checks that the input matches the card.
 ??? example "P7 / O(3)+O(3)"
     - **Lie algebra:** `A7`
     - **Dimension:** $5$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $6$
+    - **Ambient index:** $2$
+    - **Basis rank:** $6$
     - **Eigenvalues:** $-54$ (mult: 1), $54$ (mult: 1), $0$ (mult: 4)
 
     ??? note "Spectrum and connection exponents"
@@ -1897,8 +1897,8 @@ checks that the input matches the card.
 ??? example "P8 / O(2)+O(2)+O(3)"
     - **Lie algebra:** `A8`
     - **Dimension:** $5$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $6$
+    - **Ambient index:** $2$
+    - **Basis rank:** $6$
     - **Eigenvalues:** $- 24 \sqrt{3}$ (mult: 1), $24 \sqrt{3}$ (mult: 1), $0$ (mult: 4)
 
     ??? note "Spectrum and connection exponents"
@@ -1957,7 +1957,7 @@ checks that the input matches the card.
 
 | Geometry | Ambient Index | Basis Rank |
 |---|---|---|
-| [P4  Fano index 5](#p4fanoindex5) | 5 | 5 |
+| [P4 (Fano index 5)](#p4fanoindex5) | 5 | 5 |
 | [P5 / O(2)](#p5o2) | 4 | 5 |
 | [P5 / O(3)](#p5o3) | 3 | 5 |
 | [P6 / O(2)+O(2)](#p6o2o2) | 3 | 5 |
@@ -1972,11 +1972,11 @@ checks that the input matches the card.
 ---
 
 <span id="p4fanoindex5"></span>
-??? example "P4  Fano index 5"
+??? example "P4 (Fano index 5)"
     - **Lie algebra:** `A4`
     - **Dimension:** $4$
-    - **Ambient Index:** $5$
-    - **Basis Rank:** $5$
+    - **Ambient index:** $5$
+    - **Basis rank:** $5$
     - **Eigenvalues:** $5$ (mult: 1), $- \frac{5 \sqrt{5}}{4} - \frac{5}{4} - 5 i \sqrt{\frac{5}{8} - \frac{\sqrt{5}}{8}}$ (mult: 1), $- \frac{5 \sqrt{5}}{4} - \frac{5}{4} + 5 i \sqrt{\frac{5}{8} - \frac{\sqrt{5}}{8}}$ (mult: 1), $- \frac{5}{4} + \frac{5 \sqrt{5}}{4} - 5 i \sqrt{\frac{\sqrt{5}}{8} + \frac{5}{8}}$ (mult: 1), $- \frac{5}{4} + \frac{5 \sqrt{5}}{4} + 5 i \sqrt{\frac{\sqrt{5}}{8} + \frac{5}{8}}$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -2017,8 +2017,8 @@ checks that the input matches the card.
 ??? example "P5 / O(2)"
     - **Lie algebra:** `A5`
     - **Dimension:** $4$
-    - **Ambient Index:** $4$
-    - **Basis Rank:** $5$
+    - **Ambient index:** $4$
+    - **Basis rank:** $5$
     - **Eigenvalues:** $- 4 \sqrt{2}$ (mult: 1), $4 \sqrt{2}$ (mult: 1), $- 4 \sqrt{2} i$ (mult: 1), $4 \sqrt{2} i$ (mult: 1), $0$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -2077,8 +2077,8 @@ checks that the input matches the card.
 ??? example "P5 / O(3)"
     - **Lie algebra:** `A5`
     - **Dimension:** $4$
-    - **Ambient Index:** $3$
-    - **Basis Rank:** $5$
+    - **Ambient index:** $3$
+    - **Basis rank:** $5$
     - **Eigenvalues:** $9$ (mult: 1), $- \frac{9}{2} - \frac{9 \sqrt{3} i}{2}$ (mult: 1), $- \frac{9}{2} + \frac{9 \sqrt{3} i}{2}$ (mult: 1), $0$ (mult: 2)
 
     ??? note "Spectrum and connection exponents"
@@ -2137,8 +2137,8 @@ checks that the input matches the card.
 ??? example "P6 / O(2)+O(2)"
     - **Lie algebra:** `A6`
     - **Dimension:** $4$
-    - **Ambient Index:** $3$
-    - **Basis Rank:** $5$
+    - **Ambient index:** $3$
+    - **Basis rank:** $5$
     - **Eigenvalues:** $6 \sqrt[3]{2}$ (mult: 1), $- 3 \sqrt[3]{2} - 3 \sqrt[3]{2} \sqrt{3} i$ (mult: 1), $- 3 \sqrt[3]{2} + 3 \sqrt[3]{2} \sqrt{3} i$ (mult: 1), $0$ (mult: 2)
 
     ??? note "Spectrum and connection exponents"
@@ -2195,8 +2195,8 @@ checks that the input matches the card.
 ??? example "P5 / O(4)"
     - **Lie algebra:** `A5`
     - **Dimension:** $4$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $5$
+    - **Ambient index:** $2$
+    - **Basis rank:** $5$
     - **Eigenvalues:** $-32$ (mult: 1), $32$ (mult: 1), $0$ (mult: 3)
 
     ??? note "Spectrum and connection exponents"
@@ -2255,8 +2255,8 @@ checks that the input matches the card.
 ??? example "P6 / O(2)+O(3)"
     - **Lie algebra:** `A6`
     - **Dimension:** $4$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $5$
+    - **Ambient index:** $2$
+    - **Basis rank:** $5$
     - **Eigenvalues:** $- 12 \sqrt{3}$ (mult: 1), $12 \sqrt{3}$ (mult: 1), $0$ (mult: 3)
 
     ??? note "Spectrum and connection exponents"
@@ -2313,8 +2313,8 @@ checks that the input matches the card.
 ??? example "P7 / O(2)+O(2)+O(2)"
     - **Lie algebra:** `A7`
     - **Dimension:** $4$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $5$
+    - **Ambient index:** $2$
+    - **Basis rank:** $5$
     - **Eigenvalues:** $-16$ (mult: 1), $16$ (mult: 1), $0$ (mult: 3)
 
     ??? note "Spectrum and connection exponents"
@@ -2373,8 +2373,8 @@ checks that the input matches the card.
 ??? example "P5 / O(5)"
     - **Lie algebra:** `A5`
     - **Dimension:** $4$
-    - **Ambient Index:** $1$
-    - **Basis Rank:** $5$
+    - **Ambient index:** $1$
+    - **Basis rank:** $5$
     - **Eigenvalues:** $3005$ (mult: 1), $-120$ (mult: 4)
 
     ??? note "Spectrum and connection exponents"
@@ -2431,8 +2431,8 @@ checks that the input matches the card.
 ??? example "P6 / O(3)+O(3)"
     - **Lie algebra:** `A6`
     - **Dimension:** $4$
-    - **Ambient Index:** $1$
-    - **Basis Rank:** $5$
+    - **Ambient index:** $1$
+    - **Basis rank:** $5$
     - **Eigenvalues:** $693$ (mult: 1), $-36$ (mult: 4)
 
     ??? note "Spectrum and connection exponents"
@@ -2489,8 +2489,8 @@ checks that the input matches the card.
 ??? example "P6 / O(2)+O(4)"
     - **Lie algebra:** `A6`
     - **Dimension:** $4$
-    - **Ambient Index:** $1$
-    - **Basis Rank:** $5$
+    - **Ambient index:** $1$
+    - **Basis rank:** $5$
     - **Eigenvalues:** $976$ (mult: 1), $-48$ (mult: 4)
 
     ??? note "Spectrum and connection exponents"
@@ -2547,8 +2547,8 @@ checks that the input matches the card.
 ??? example "P7 / O(2)+O(2)+O(3)"
     - **Lie algebra:** `A7`
     - **Dimension:** $4$
-    - **Ambient Index:** $1$
-    - **Basis Rank:** $5$
+    - **Ambient index:** $1$
+    - **Basis rank:** $5$
     - **Eigenvalues:** $408$ (mult: 1), $-24$ (mult: 4)
 
     ??? note "Spectrum and connection exponents"
@@ -2605,7 +2605,7 @@ checks that the input matches the card.
 
 | Geometry | Ambient Index | Basis Rank |
 |---|---|---|
-| [P3  Fano index 4](#p3fanoindex4) | 4 | 4 |
+| [P3 (Fano index 4)](#p3fanoindex4) | 4 | 4 |
 | [P4 / O(2)](#p4o2) | 3 | 4 |
 | [P4 / O(3)](#p4o3) | 2 | 4 |
 | [P5 / O(2)+O(2)](#p5o2o2) | 2 | 4 |
@@ -2616,11 +2616,11 @@ checks that the input matches the card.
 ---
 
 <span id="p3fanoindex4"></span>
-??? example "P3  Fano index 4"
+??? example "P3 (Fano index 4)"
     - **Lie algebra:** `A3`
     - **Dimension:** $3$
-    - **Ambient Index:** $4$
-    - **Basis Rank:** $4$
+    - **Ambient index:** $4$
+    - **Basis rank:** $4$
     - **Eigenvalues:** $-4$ (mult: 1), $4$ (mult: 1), $- 4 i$ (mult: 1), $4 i$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -2663,8 +2663,8 @@ checks that the input matches the card.
 ??? example "P4 / O(2)"
     - **Lie algebra:** `A4`
     - **Dimension:** $3$
-    - **Ambient Index:** $3$
-    - **Basis Rank:** $4$
+    - **Ambient index:** $3$
+    - **Basis rank:** $4$
     - **Eigenvalues:** $3 \cdot 2^{\frac{2}{3}}$ (mult: 1), $- \frac{3 \cdot 2^{\frac{2}{3}}}{2} - \frac{3 \cdot 2^{\frac{2}{3}} \sqrt{3} i}{2}$ (mult: 1), $- \frac{3 \cdot 2^{\frac{2}{3}}}{2} + \frac{3 \cdot 2^{\frac{2}{3}} \sqrt{3} i}{2}$ (mult: 1), $0$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -2719,8 +2719,8 @@ checks that the input matches the card.
 ??? example "P4 / O(3)"
     - **Lie algebra:** `A4`
     - **Dimension:** $3$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $4$
+    - **Ambient index:** $2$
+    - **Basis rank:** $4$
     - **Eigenvalues:** $- 6 \sqrt{3}$ (mult: 1), $6 \sqrt{3}$ (mult: 1), $0$ (mult: 2)
 
     ??? note "Spectrum and connection exponents"
@@ -2775,8 +2775,8 @@ checks that the input matches the card.
 ??? example "P5 / O(2)+O(2)"
     - **Lie algebra:** `A5`
     - **Dimension:** $3$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $4$
+    - **Ambient index:** $2$
+    - **Basis rank:** $4$
     - **Eigenvalues:** $-8$ (mult: 1), $8$ (mult: 1), $0$ (mult: 2)
 
     ??? note "Spectrum and connection exponents"
@@ -2833,8 +2833,8 @@ checks that the input matches the card.
 ??? example "P4 / O(4)"
     - **Lie algebra:** `A4`
     - **Dimension:** $3$
-    - **Ambient Index:** $1$
-    - **Basis Rank:** $4$
+    - **Ambient index:** $1$
+    - **Basis rank:** $4$
     - **Eigenvalues:** $232$ (mult: 1), $-24$ (mult: 3)
 
     ??? note "Spectrum and connection exponents"
@@ -2889,8 +2889,8 @@ checks that the input matches the card.
 ??? example "P5 / O(2)+O(3)"
     - **Lie algebra:** `A5`
     - **Dimension:** $3$
-    - **Ambient Index:** $1$
-    - **Basis Rank:** $4$
+    - **Ambient index:** $1$
+    - **Basis rank:** $4$
     - **Eigenvalues:** $96$ (mult: 1), $-12$ (mult: 3)
 
     ??? note "Spectrum and connection exponents"
@@ -2945,8 +2945,8 @@ checks that the input matches the card.
 ??? example "P6 / O(2)+O(2)+O(2)"
     - **Lie algebra:** `A6`
     - **Dimension:** $3$
-    - **Ambient Index:** $1$
-    - **Basis Rank:** $4$
+    - **Ambient index:** $1$
+    - **Basis rank:** $4$
     - **Eigenvalues:** $56$ (mult: 1), $-8$ (mult: 3)
 
     ??? note "Spectrum and connection exponents"
@@ -3001,7 +3001,7 @@ checks that the input matches the card.
 
 | Geometry | Ambient Index | Basis Rank |
 |---|---|---|
-| [P2 Fano index 3](#p2fanoindex3) | 3 | 3 |
+| [P2 (Fano index 3)](#p2fanoindex3) | 3 | 3 |
 | [P3 / O(2)](#p3o2) | 2 | 3 |
 | [P3 / O(3)](#p3o3) | 1 | 3 |
 | [P4 / O(2)+O(2)](#p4o2o2) | 1 | 3 |
@@ -3009,11 +3009,11 @@ checks that the input matches the card.
 ---
 
 <span id="p2fanoindex3"></span>
-??? example "P2 Fano index 3"
+??? example "P2 (Fano index 3)"
     - **Lie algebra:** `A2`
     - **Dimension:** $2$
-    - **Ambient Index:** $3$
-    - **Basis Rank:** $3$
+    - **Ambient index:** $3$
+    - **Basis rank:** $3$
     - **Eigenvalues:** $3$ (mult: 1), $- \frac{3}{2} - \frac{3 \sqrt{3} i}{2}$ (mult: 1), $- \frac{3}{2} + \frac{3 \sqrt{3} i}{2}$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -3057,8 +3057,8 @@ checks that the input matches the card.
 ??? example "P3 / O(2)"
     - **Lie algebra:** `A3`
     - **Dimension:** $2$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $3$
+    - **Ambient index:** $2$
+    - **Basis rank:** $3$
     - **Eigenvalues:** $-4$ (mult: 1), $4$ (mult: 1), $0$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -3113,8 +3113,8 @@ checks that the input matches the card.
 ??? example "P3 / O(3)"
     - **Lie algebra:** `A3`
     - **Dimension:** $2$
-    - **Ambient Index:** $1$
-    - **Basis Rank:** $3$
+    - **Ambient index:** $1$
+    - **Basis rank:** $3$
     - **Eigenvalues:** $21$ (mult: 1), $-6$ (mult: 2)
 
     ??? note "Spectrum and connection exponents"
@@ -3167,8 +3167,8 @@ checks that the input matches the card.
 ??? example "P4 / O(2)+O(2)"
     - **Lie algebra:** `A4`
     - **Dimension:** $2$
-    - **Ambient Index:** $1$
-    - **Basis Rank:** $3$
+    - **Ambient index:** $1$
+    - **Basis rank:** $3$
     - **Eigenvalues:** $12$ (mult: 1), $-4$ (mult: 2)
 
     ??? note "Spectrum and connection exponents"
@@ -3229,8 +3229,8 @@ checks that the input matches the card.
 ??? example "P2 / O(2)"
     - **Lie algebra:** `A2`
     - **Dimension:** $1$
-    - **Ambient Index:** $1$
-    - **Basis Rank:** $2$
+    - **Ambient index:** $1$
+    - **Basis rank:** $2$
     - **Eigenvalues:** $-2$ (mult: 1), $2$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"

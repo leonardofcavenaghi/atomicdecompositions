@@ -55,7 +55,7 @@ def test_fanography_1_10_input_is_centralized():
 
 def test_fanography_1_10_matrix_matches_published_card():
     text = (ROOT / "docs" / "catalog" / "fanography.md").read_text(encoding="utf-8")
-    card = re.search(r'### Fano Variety 1-10\n\?\?\? example "1-10"(.*?)(?=\n### Fano Variety |\Z)', text, re.S)
+    card = re.search(r'## Fano variety 1-10\n\?\?\? example "1-10"(.*?)(?=\n## Fano variety |\Z)', text, re.S)
     assert card is not None
     block = re.search(r"\\begin\{bmatrix\}(.*?)\\end\{bmatrix\}", card.group(1), re.S)
     assert block is not None

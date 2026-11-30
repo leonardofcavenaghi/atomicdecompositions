@@ -2,31 +2,31 @@
 description: Computed small quantum multiplication matrices for Fano threefolds, with Fanography family identifiers and executable flag and toric localization inputs.
 ---
 
-# Fanography 3-Folds
+# Fano threefolds (Fanography)
 
 This section records all 105 smooth Fano threefold families from [Fanography](https://fanography.info/).
-**81 of the 105 families** carry exact computed ambient quantum multiplication operators and connection-exponent data in GEOATOMS: 20 flag-variety and homogeneous-bundle realizations computed in `gwflags`, and 62 smooth toric and toric complete-intersection presentations computed in `gwtoric` (with family `2-32` realized in both models, and 12 of these 20 flag entries independently cross-verified symbolically in `gwtoric`). The remaining 24 families are listed as **Catalog only** reference entries.
+**81 of the 105 families** carry exact computed ambient quantum multiplication operators and connection-exponent data in GEOATOMS: 20 flag-variety and homogeneous-bundle realizations computed in `gwflags`, and 62 smooth toric and toric complete-intersection presentations computed in `gwtoric` (with family `2-32` realized in both models, and 12 of these 20 flag entries independently cross-verified symbolically in `gwtoric`). The remaining 24 families are listed as **Catalogue only** reference entries.
 
 **Realization types.** Entries realized directly via root systems and homogeneous bundles display their `gwflags` inputs and \(A(\mathbf 1)\) matrices inline below. Entries realized via smooth projective toric fans and nef complete intersections link directly to their dedicated record pages ([`toric-threefolds.json`](../data/toric-threefolds.json)) with exact ray/cone inputs, symbolic operators \(A(\mathbf y)\), and connection exponents. Catalog-only entries provide geometric descriptions without a computed matrix.
 
 The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication on the returned ambient space, with columns as images of the ordered basis. The returned grading is \(G=\operatorname{diag}(\operatorname{codim} e_i-\dim X/2)\). Spectral tables state their own parameter point. See [notation and scope](notation.md) and [Algebraic-geometry databases](databases.md).
 
-### Fano Variety 1-1
+## Fano variety 1-1
 ??? example "1-1"
 
     **Description:** Double cover of $\mathbb{P}^3$ with branch locus a divisor of degree 6. ($\rho(X)=1$, $(-K_X)^3=2$, $h^{1,2}(X)=52$).
-    **Realization type:** Catalog only — outside the current flag and positive-toric complete-intersection models.
+    **Realization type:** Catalogue only — outside the current flag and positive-toric complete-intersection models.
 
 
-### Fano Variety 1-2
+## Fano variety 1-2
 ??? example "1-2"
 
     - **Lie algebra:** `A4`
     - **Kept simple roots:** `1`
     - **Bundle K:** `4`
-    - **Ambient Index:** `1`
+    - **Ambient index:** `1`
     - **Dimension:** `3`
-    - **Basis Rank:** `4`
+    - **Basis rank:** `4`
     - **Description:** Hypersurface of degree 4 in $\mathbb{P}^4$; double cover of 1-16 with branch locus a divisor of degree 8.
     - **Realization type:** Line-bundle complete intersection.
     - **Toric cross-verification:** Independently verified in `gwtoric` on the positive smooth toric model, matching symbolic operator $A_{\mathrm{flag}}(\mathbf q(\mathbf y))\,C = C\,A_{\mathrm{toric}}(\mathbf y)$ ($\det C = 1$).
@@ -63,15 +63,15 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
         $$
 
 
-### Fano Variety 1-3
+## Fano variety 1-3
 ??? example "1-3"
 
     - **Lie algebra:** `A5`
     - **Kept simple roots:** `1`
     - **Bundle K:** `2;3`
-    - **Ambient Index:** `1`
+    - **Ambient index:** `1`
     - **Dimension:** `3`
-    - **Basis Rank:** `4`
+    - **Basis rank:** `4`
     - **Description:** Complete intersection of a quadric and a cubic in $\mathbb{P}^5$.
     - **Realization type:** Line-bundle complete intersection.
     - **Toric cross-verification:** Independently verified in `gwtoric` on the positive smooth toric model, matching symbolic operator $A_{\mathrm{flag}}(\mathbf q(\mathbf y))\,C = C\,A_{\mathrm{toric}}(\mathbf y)$ ($\det C = 1$).
@@ -108,15 +108,15 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
         $$
 
 
-### Fano Variety 1-4
+## Fano variety 1-4
 ??? example "1-4"
 
     - **Lie algebra:** `A6`
     - **Kept simple roots:** `1`
     - **Bundle K:** `2;2;2`
-    - **Ambient Index:** `1`
+    - **Ambient index:** `1`
     - **Dimension:** `3`
-    - **Basis Rank:** `4`
+    - **Basis rank:** `4`
     - **Description:** Complete intersection of three quadrics in $\mathbb{P}^6$.
     - **Realization type:** Line-bundle complete intersection.
     - **Toric cross-verification:** Independently verified in `gwtoric` on the positive smooth toric model, matching symbolic operator $A_{\mathrm{flag}}(\mathbf q(\mathbf y))\,C = C\,A_{\mathrm{toric}}(\mathbf y)$ ($\det C = 1$).
@@ -153,15 +153,15 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
         $$
 
 
-### Fano Variety 1-5
+## Fano variety 1-5
 ??? example "1-5"
 
     - **Lie algebra:** `A4`
     - **Kept simple roots:** `2`
     - **Bundle K:** `1;1;2`
-    - **Ambient Index:** `1`
+    - **Ambient index:** `1`
     - **Dimension:** `3`
-    - **Basis Rank:** `4`
+    - **Basis rank:** `4`
     - **Description:** Gushel–Mukai threefold: section of Gr(2,5) by two hyperplanes and a quadric.
     - **Realization type:** Line-bundle complete intersection.
 
@@ -197,15 +197,15 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
         $$
 
 
-### Fano Variety 1-6
+## Fano variety 1-6
 ??? example "1-6"
 
     - **Lie algebra:** `D5`
     - **Kept simple roots:** `5`
     - **Bundle K:** `1;1;1;1;1;1;1`
-    - **Ambient Index:** `1`
+    - **Ambient index:** `1`
     - **Dimension:** `3`
-    - **Basis Rank:** `4`
+    - **Basis rank:** `4`
     - **Description:** Section of the half-spinor embedding of a connected component of $\mathrm{OGr}_+(5,10)$ by codimension 7 subspace.
     - **Realization type:** Line-bundle complete intersection.
 
@@ -241,15 +241,15 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
         $$
 
 
-### Fano Variety 1-7
+## Fano variety 1-7
 ??? example "1-7"
 
     - **Lie algebra:** `A5`
     - **Kept simple roots:** `2`
     - **Bundle K:** `1;1;1;1;1`
-    - **Ambient Index:** `1`
+    - **Ambient index:** `1`
     - **Dimension:** `3`
-    - **Basis Rank:** `4`
+    - **Basis rank:** `4`
     - **Description:** Section of the Plücker embedding of $\mathrm{Gr}(2,6)$ by codimension 5 subspace.
     - **Realization type:** Line-bundle complete intersection.
 
@@ -287,15 +287,15 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
         $$
 
 
-### Fano Variety 1-8
+## Fano variety 1-8
 ??? example "1-8"
 
     - **Lie algebra:** `C3`
     - **Kept simple roots:** `3`
     - **Bundle K:** `1;1;1`
-    - **Ambient Index:** `1`
+    - **Ambient index:** `1`
     - **Dimension:** `3`
-    - **Basis Rank:** `4`
+    - **Basis rank:** `4`
     - **Description:** Section of the Plücker embedding of $\mathrm{SGr}(3,6)$ by codimension 3 subspace.
     - **Realization type:** Line-bundle complete intersection.
 
@@ -331,15 +331,15 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
         $$
 
 
-### Fano Variety 1-9
+## Fano variety 1-9
 ??? example "1-9"
 
     - **Lie algebra:** `G2`
     - **Kept simple roots:** `2`
     - **Bundle K:** `1;1`
-    - **Ambient Index:** `1`
+    - **Ambient index:** `1`
     - **Dimension:** `3`
-    - **Basis Rank:** `4`
+    - **Basis rank:** `4`
     - **Description:** Section of the adjoint $\mathrm{G}_2$-Grassmannian $\mathrm{G}_2\mathrm{Gr}(2,7)$ by codimension 2 subspace.
     - **Realization type:** Line-bundle complete intersection.
 
@@ -375,15 +375,15 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
         $$
 
 
-### Fano Variety 1-10
+## Fano variety 1-10
 ??? example "1-10"
 
     - **Lie algebra:** `A6`
     - **Kept simple roots:** `3`
     - **Bundle K:** `osum(wedge(2, dual(taut_sub(X, 3))), wedge(2, dual(taut_sub(X, 3))), wedge(2, dual(taut_sub(X, 3))))`
-    - **Ambient Index:** `1`
+    - **Ambient index:** `1`
     - **Dimension:** `3`
-    - **Basis Rank:** `4`
+    - **Basis rank:** `4`
     - **Description:** Zero locus of $(\bigwedge^2\mathcal{U}^\vee)^{\oplus 3}$ on $\mathrm{Gr}(3,7)$.
     - **Realization type:** Homogeneous-bundle zero locus; independently recomputed with `gwflags`.
     - **Regularized period:** Agrees with the smooth-Fano database entry for $V(3,22)$.
@@ -422,29 +422,29 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
 
 
 
-### Fano Variety 1-11
+## Fano variety 1-11
 ??? example "1-11"
 
     **Description:** Hypersurface of degree 6 in $\mathbb{P}(1,1,1,2,3)$. ($\rho(X)=1$, $(-K_X)^3=8$, $h^{1,2}(X)=21$).
-    **Realization type:** Catalog only — outside the current flag and positive-toric complete-intersection models.
+    **Realization type:** Catalogue only — outside the current flag and positive-toric complete-intersection models.
 
 
-### Fano Variety 1-12
+## Fano variety 1-12
 ??? example "1-12"
 
     **Description:** Double cover of $\mathbb{P}^3$ with branch locus a smooth quartic surface. ($\rho(X)=1$, $(-K_X)^3=16$, $h^{1,2}(X)=10$).
-    **Realization type:** Catalog only — outside the current flag and positive-toric complete-intersection models.
+    **Realization type:** Catalogue only — outside the current flag and positive-toric complete-intersection models.
 
 
-### Fano Variety 1-13
+## Fano variety 1-13
 ??? example "1-13"
 
     - **Lie algebra:** `A4`
     - **Kept simple roots:** `1`
     - **Bundle K:** `3`
-    - **Ambient Index:** `2`
+    - **Ambient index:** `2`
     - **Dimension:** `3`
-    - **Basis Rank:** `4`
+    - **Basis rank:** `4`
     - **Description:** Hypersurface of degree 3 in $\mathbb{P}^4$ (smooth cubic threefold).
     - **Realization type:** Line-bundle complete intersection.
     - **Toric cross-verification:** Independently verified in `gwtoric` on the positive smooth toric model, matching symbolic operator $A_{\mathrm{flag}}(\mathbf q(\mathbf y))\,C = C\,A_{\mathrm{toric}}(\mathbf y)$ ($\det C = 1$).
@@ -481,15 +481,15 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
         $$
 
 
-### Fano Variety 1-14
+## Fano variety 1-14
 ??? example "1-14"
 
     - **Lie algebra:** `A5`
     - **Kept simple roots:** `1`
     - **Bundle K:** `2;2`
-    - **Ambient Index:** `2`
+    - **Ambient index:** `2`
     - **Dimension:** `3`
-    - **Basis Rank:** `4`
+    - **Basis rank:** `4`
     - **Description:** Complete intersection of two quadrics in P⁵.
     - **Realization type:** Line-bundle complete intersection.
     - **Toric cross-verification:** Independently verified in `gwtoric` on the positive smooth toric model, matching symbolic operator $A_{\mathrm{flag}}(\mathbf q(\mathbf y))\,C = C\,A_{\mathrm{toric}}(\mathbf y)$ ($\det C = 1$).
@@ -529,15 +529,15 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
         $$
 
 
-### Fano Variety 1-15
+## Fano variety 1-15
 ??? example "1-15"
 
     - **Lie algebra:** `A4`
     - **Kept simple roots:** `2`
     - **Bundle K:** `1;1;1`
-    - **Ambient Index:** `2`
+    - **Ambient index:** `2`
     - **Dimension:** `3`
-    - **Basis Rank:** `4`
+    - **Basis rank:** `4`
     - **Description:** Quintic del Pezzo threefold; section of Plücker embedding of $\mathrm{Gr}(2,5)$ by codimension 3 subspace.
     - **Realization type:** Line-bundle complete intersection.
 
@@ -571,15 +571,15 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
         $$
 
 
-### Fano Variety 1-16
+## Fano variety 1-16
 ??? example "1-16"
 
     - **Lie algebra:** `A4`
     - **Kept simple roots:** `1`
     - **Bundle K:** `2`
-    - **Ambient Index:** `3`
+    - **Ambient index:** `3`
     - **Dimension:** `3`
-    - **Basis Rank:** `4`
+    - **Basis rank:** `4`
     - **Description:** Hypersurface of degree 2 in $\mathbb{P}^4$ (smooth quadric threefold).
     - **Realization type:** Line-bundle complete intersection.
     - **Toric cross-verification:** Independently verified in `gwtoric` on the positive smooth toric model, matching symbolic operator $A_{\mathrm{flag}}(\mathbf q(\mathbf y))\,C = C\,A_{\mathrm{toric}}(\mathbf y)$ ($\det C = 1$).
@@ -616,15 +616,15 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
         $$
 
 
-### Fano Variety 1-17
+## Fano variety 1-17
 ??? example "1-17"
 
     - **Lie algebra:** `A3`
     - **Kept simple roots:** `1`
     - **Bundle K:** *(none — projective space itself)*
-    - **Ambient Index:** `4`
+    - **Ambient index:** `4`
     - **Dimension:** `3`
-    - **Basis Rank:** `4`
+    - **Basis rank:** `4`
     - **Description:** Projective space $\mathbb{P}^3$.
     - **Realization type:** Direct flag variety.
     - **Toric cross-verification:** Independently verified in `gwtoric` on the positive smooth toric model, matching symbolic operator $A_{\mathrm{flag}}(\mathbf q(\mathbf y))\,C = C\,A_{\mathrm{toric}}(\mathbf y)$ ($\det C = 1$).
@@ -663,28 +663,28 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
         $$
 
 
-### Fano Variety 2-1
+## Fano variety 2-1
 ??? example "2-1"
 
     **Description:** Blowup of [1-11](#fano-variety-1-11) in an elliptic curve which is the intersection of two divisors from half the anticanonical linear system. ($\rho(X)=2$, $(-K_X)^3=4$, $h^{1,2}(X)=22$).
-    **Realization type:** Catalog only — outside the current flag and positive-toric complete-intersection models.
+    **Realization type:** Catalogue only — outside the current flag and positive-toric complete-intersection models.
 
 
-### Fano Variety 2-2
+## Fano variety 2-2
 ??? example "2-2"
 
     **Description:** Double cover of [2-34](#fano-variety-2-34) with branch locus a $(2,4)$-divisor. ($\rho(X)=2$, $(-K_X)^3=6$, $h^{1,2}(X)=20$).
-    **Realization type:** Catalog only — outside the current flag and positive-toric complete-intersection models.
+    **Realization type:** Catalogue only — outside the current flag and positive-toric complete-intersection models.
 
 
-### Fano Variety 2-3
+## Fano variety 2-3
 ??? example "2-3"
 
     **Description:** Blowup of [1-12](#fano-variety-1-12) in an elliptic curve which is the intersection of two divisors from half the anticanonical linear system. ($\rho(X)=2$, $(-K_X)^3=8$, $h^{1,2}(X)=11$).
-    **Realization type:** Catalog only — outside the current flag and positive-toric complete-intersection models.
+    **Realization type:** Catalogue only — outside the current flag and positive-toric complete-intersection models.
 
 
-### Fano Variety 2-4
+## Fano variety 2-4
 ??? example "2-4"
 
     - **Description:** Blowup of [1-17](#fano-variety-1-17) in the intersection of two cubics.
@@ -693,7 +693,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-2-4.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-2-4)
 
 
-### Fano Variety 2-5
+## Fano variety 2-5
 ??? example "2-5"
 
     - **Description:** Blowup of [1-13](#fano-variety-1-13) in a plane cubic.
@@ -702,7 +702,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-2-5.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-2-5)
 
 
-### Fano Variety 2-6
+## Fano variety 2-6
 ??? example "2-6"
 
     - **Description:** $(2,2)$-divisor on $\mathbb{P}^2\times\mathbb{P}^2$; double cover of [2-32](#fano-variety-2-32) with branch locus an anticanonical divisor.
@@ -711,7 +711,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-2-6.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-2-6)
 
 
-### Fano Variety 2-7
+## Fano variety 2-7
 ??? example "2-7"
 
     - **Description:** Blowup of [1-16](#fano-variety-1-16) in the intersection of two divisors from $|\mathcal{O}_Q(2)|$.
@@ -720,14 +720,14 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-2-7.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-2-7)
 
 
-### Fano Variety 2-8
+## Fano variety 2-8
 ??? example "2-8"
 
     **Description:** Double cover of [2-35](#fano-variety-2-35) with branch locus an anticanonical divisor such that the intersection with the exceptional divisor is smooth; double cover of [2-35](#fano-variety-2-35) with branch locus an anticanonical divisor such that the intersection with the exceptional divisor is singular but reduced. ($\rho(X)=2$, $(-K_X)^3=14$, $h^{1,2}(X)=9$).
-    **Realization type:** Catalog only — outside the current flag and positive-toric complete-intersection models.
+    **Realization type:** Catalogue only — outside the current flag and positive-toric complete-intersection models.
 
 
-### Fano Variety 2-9
+## Fano variety 2-9
 ??? example "2-9"
 
     - **Description:** Complete intersection of degree $(1,1)$ and $(2,1)$ in $\mathbb{P}^3\times\mathbb{P}^2$.
@@ -736,7 +736,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-2-9.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-2-9)
 
 
-### Fano Variety 2-10
+## Fano variety 2-10
 ??? example "2-10"
 
     - **Description:** Blowup of [1-14](#fano-variety-1-14) in an elliptic curve which is an intersection of 2 hyperplanes.
@@ -745,7 +745,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-2-10.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-2-10)
 
 
-### Fano Variety 2-11
+## Fano variety 2-11
 ??? example "2-11"
 
     - **Description:** Blowup of [1-13](#fano-variety-1-13) in a line.
@@ -754,7 +754,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-2-11.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-2-11)
 
 
-### Fano Variety 2-12
+## Fano variety 2-12
 ??? example "2-12"
 
     - **Description:** Intersection of 3 $(1,1)$-divisors in $\mathbb{P}^3\times\mathbb{P}^3$.
@@ -763,7 +763,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-2-12.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-2-12)
 
 
-### Fano Variety 2-13
+## Fano variety 2-13
 ??? example "2-13"
 
     - **Description:** Blowup of [1-16](#fano-variety-1-16) in a curve of degree 6 and genus 2.
@@ -772,14 +772,14 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-2-13.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-2-13)
 
 
-### Fano Variety 2-14
+## Fano variety 2-14
 ??? example "2-14"
 
     **Description:** Blowup of [1-15](#fano-variety-1-15) in an elliptic curve which is an intersection of 2 hyperplanes. ($\rho(X)=2$, $(-K_X)^3=20$, $h^{1,2}(X)=1$).
-    **Realization type:** Catalog only — outside the current flag and positive-toric complete-intersection models.
+    **Realization type:** Catalogue only — outside the current flag and positive-toric complete-intersection models.
 
 
-### Fano Variety 2-15
+## Fano variety 2-15
 ??? example "2-15"
 
     - **Description:** Blowup of [1-17](#fano-variety-1-17) in the intersection of a quadric and a cubic where the quadric is smooth; blowup of [1-17](#fano-variety-1-17) in the intersection of a quadric and a cubic where the quadric is singular but reduced.
@@ -788,7 +788,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-2-15.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-2-15)
 
 
-### Fano Variety 2-16
+## Fano variety 2-16
 ??? example "2-16"
 
     - **Description:** Blowup of [1-14](#fano-variety-1-14) in a conic.
@@ -797,14 +797,14 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-2-16.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-2-16)
 
 
-### Fano Variety 2-17
+## Fano variety 2-17
 ??? example "2-17"
 
     **Description:** Blowup of [1-16](#fano-variety-1-16) in an elliptic curve of degree 5. ($\rho(X)=2$, $(-K_X)^3=24$, $h^{1,2}(X)=1$).
-    **Realization type:** Catalog only — outside the current flag and positive-toric complete-intersection models.
+    **Realization type:** Catalogue only — outside the current flag and positive-toric complete-intersection models.
 
 
-### Fano Variety 2-18
+## Fano variety 2-18
 ??? example "2-18"
 
     - **Description:** Double cover of [2-34](#fano-variety-2-34) with branch locus a divisor of degree $(2,2)$.
@@ -813,7 +813,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-2-18.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-2-18)
 
 
-### Fano Variety 2-19
+## Fano variety 2-19
 ??? example "2-19"
 
     - **Description:** Blowup of [1-14](#fano-variety-1-14) in a line.
@@ -822,28 +822,28 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-2-19.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-2-19)
 
 
-### Fano Variety 2-20
+## Fano variety 2-20
 ??? example "2-20"
 
     **Description:** Blowup of [1-15](#fano-variety-1-15) in a twisted cubic. ($\rho(X)=2$, $(-K_X)^3=26$, $h^{1,2}(X)=0$).
-    **Realization type:** Catalog only — outside the current flag and positive-toric complete-intersection models.
+    **Realization type:** Catalogue only — outside the current flag and positive-toric complete-intersection models.
 
 
-### Fano Variety 2-21
+## Fano variety 2-21
 ??? example "2-21"
 
     **Description:** Blowup of [1-16](#fano-variety-1-16) in a twisted quartic. ($\rho(X)=2$, $(-K_X)^3=28$, $h^{1,2}(X)=0$).
-    **Realization type:** Catalog only — outside the current flag and positive-toric complete-intersection models.
+    **Realization type:** Catalogue only — outside the current flag and positive-toric complete-intersection models.
 
 
-### Fano Variety 2-22
+## Fano variety 2-22
 ??? example "2-22"
 
     **Description:** Blowup of [1-15](#fano-variety-1-15) in a conic. ($\rho(X)=2$, $(-K_X)^3=30$, $h^{1,2}(X)=0$).
-    **Realization type:** Catalog only — outside the current flag and positive-toric complete-intersection models.
+    **Realization type:** Catalogue only — outside the current flag and positive-toric complete-intersection models.
 
 
-### Fano Variety 2-23
+## Fano variety 2-23
 ??? example "2-23"
 
     - **Description:** Blowup of [1-16](#fano-variety-1-16) in an intersection of $A\in|\mathcal{O}_Q(1)|$ and $B\in|\mathcal{O}_Q(2)|$ such that $A$ is smooth; blowup of [1-16](#fano-variety-1-16) in an intersection of $A\in|\mathcal{O}_Q(1)|$ and $B\in|\mathcal{O}_Q(2)|$ such that $A$ is singular.
@@ -852,14 +852,14 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-2-23.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-2-23)
 
 
-### Fano Variety 2-24
+## Fano variety 2-24
 ??? example "2-24"
     - **Lie algebra:** `A2xA2`
     - **Kept simple roots:** `1,3`
     - **Bundle K:** `1,2`
-    - **Ambient Index:** `1`
+    - **Ambient index:** `1`
     - **Dimension:** `3`
-    - **Basis Rank:** `6`
+    - **Basis rank:** `6`
     - **Description:** Divisor of type (1,2) in P² × P².
     - **Realization type:** Line-bundle complete intersection.
     - **Toric cross-verification:** Independently verified in `gwtoric` on the positive smooth toric model, matching symbolic operator $A_{\mathrm{flag}}(\mathbf q(\mathbf y))\,C = C\,A_{\mathrm{toric}}(\mathbf y)$ ($\det C = -1$).
@@ -896,7 +896,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
         $$
         \begin{bmatrix}0 & 2 & 4 & 12 & 12 & 16\\2 & 0 & 3 & 4 & 0 & 3\\1 & 0 & 0 & 2 & 4 & 6\\0 & 1 & 5/2 & 0 & 0 & 1\\0 & 2 & -1/4 & 3 & 0 & 3/2\\0 & 0 & 0 & 5 & 2 & 0\end{bmatrix}
         $$
-### Fano Variety 2-25
+## Fano variety 2-25
 ??? example "2-25"
 
     - **Description:** Blowup of [1-17](#fano-variety-1-17) in an elliptic curve which is an intersection of 2 quadrics.
@@ -905,14 +905,14 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-2-25.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-2-25)
 
 
-### Fano Variety 2-26
+## Fano variety 2-26
 ??? example "2-26"
 
     **Description:** Blowup of [1-15](#fano-variety-1-15) in a line. ($\rho(X)=2$, $(-K_X)^3=34$, $h^{1,2}(X)=0$).
-    **Realization type:** Catalog only — outside the current flag and positive-toric complete-intersection models.
+    **Realization type:** Catalogue only — outside the current flag and positive-toric complete-intersection models.
 
 
-### Fano Variety 2-27
+## Fano variety 2-27
 ??? example "2-27"
 
     - **Description:** Blowup of [1-17](#fano-variety-1-17) in a twisted cubic.
@@ -921,7 +921,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-2-27.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-2-27)
 
 
-### Fano Variety 2-28
+## Fano variety 2-28
 ??? example "2-28"
 
     - **Description:** Blowup of [1-17](#fano-variety-1-17) in a plane cubic.
@@ -930,7 +930,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-2-28.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-2-28)
 
 
-### Fano Variety 2-29
+## Fano variety 2-29
 ??? example "2-29"
 
     - **Description:** Blowup of [1-16](#fano-variety-1-16) in a conic.
@@ -939,7 +939,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-2-29.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-2-29)
 
 
-### Fano Variety 2-30
+## Fano variety 2-30
 ??? example "2-30"
 
     - **Description:** Blowup of [1-17](#fano-variety-1-17) in a conic.
@@ -948,7 +948,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-2-30.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-2-30)
 
 
-### Fano Variety 2-31
+## Fano variety 2-31
 ??? example "2-31"
 
     - **Description:** Blowup of [1-16](#fano-variety-1-16) in a line.
@@ -957,14 +957,14 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-2-31.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-2-31)
 
 
-### Fano Variety 2-32
+## Fano variety 2-32
 ??? example "2-32"
     - **Lie algebra:** `A2`
     - **Kept simple roots:** `1,2`
     - **Bundle K:** `—`
-    - **Ambient Index:** `2`
+    - **Ambient index:** `2`
     - **Dimension:** `3`
-    - **Basis Rank:** `6`
+    - **Basis rank:** `6`
     - **Description:** Full flag variety $Fl(1,2;\mathbb{C}^3)$; divisor of bidegree $(1,1)$ in $\mathbb{P}^2 \times \mathbb{P}^2$.
     - **Realization type:** Direct flag variety (also a divisor in the product embedding).
     - **Toric complete-intersection presentation:** [Divisor of bidegree $(1,1)$ in $\mathbb{P}^2 \times \mathbb{P}^2$](records/fanography-2-32.md) · [Toric atomic invariants](invariants-threefolds.md#fanography-2-32)
@@ -998,7 +998,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
         \begin{bmatrix}0 & 2*y1 & 2*y2 & 0 & 0 & 4*y1*y2\\2 & 0 & 0 & 2*y2 & 0 & 0\\2 & 0 & 0 & 0 & 2*y1 & 0\\0 & 2 & 4 & 0 & 0 & 2*y1\\0 & 4 & 2 & 0 & 0 & 2*y2\\0 & 0 & 0 & 2 & 2 & 0\end{bmatrix}
         $$
 
-### Fano Variety 2-33
+## Fano variety 2-33
 ??? example "2-33"
 
     - **Description:** Blowup of [1-17](#fano-variety-1-17) in a line.
@@ -1007,14 +1007,14 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-2-33.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-2-33)
 
 
-### Fano Variety 2-34
+## Fano variety 2-34
 ??? example "2-34"
     - **Lie algebra:** `A1xA2`
     - **Kept simple roots:** `1,2`
     - **Bundle K:** `—`
-    - **Ambient Index:** `1`
+    - **Ambient index:** `1`
     - **Dimension:** `3`
-    - **Basis Rank:** `6`
+    - **Basis rank:** `6`
     - **Description:** P¹ × P².
     - **Realization type:** Direct product of flag varieties.
     - **Toric cross-verification:** Independently verified in `gwtoric` on the positive smooth toric model, matching symbolic operator $A_{\mathrm{flag}}(\mathbf q(\mathbf y))\,C = C\,A_{\mathrm{toric}}(\mathbf y)$ ($\det C = 1$).
@@ -1055,7 +1055,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
         $$
         \begin{bmatrix}0 & 2 & 0 & 0 & 3 & 0\\2 & 0 & 0 & 0 & 0 & 3\\3 & 0 & 0 & 2 & 0 & 0\\0 & 3 & 2 & 0 & 0 & 0\\0 & 0 & 3 & 0 & 0 & 2\\0 & 0 & 0 & 3 & 2 & 0\end{bmatrix}
         $$
-### Fano Variety 2-35
+## Fano variety 2-35
 ??? example "2-35"
 
     - **Description:** $\mathrm{Bl}_p\mathbb{P}^3$.
@@ -1064,7 +1064,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-2-35.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-2-35)
 
 
-### Fano Variety 2-36
+## Fano variety 2-36
 ??? example "2-36"
 
     - **Description:** $\mathbb{P}(\mathcal{O}_{\mathbb{P}^2}\oplus\mathcal{O}_{\mathbb{P}^2}(2))$.
@@ -1073,21 +1073,21 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-2-36.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-2-36)
 
 
-### Fano Variety 3-1
+## Fano variety 3-1
 ??? example "3-1"
 
     **Description:** Double cover of [3-27](#fano-variety-3-27) with branch locus a divisor of degree $(2,2,2)$. ($\rho(X)=3$, $(-K_X)^3=12$, $h^{1,2}(X)=8$).
-    **Realization type:** Catalog only — outside the current flag and positive-toric complete-intersection models.
+    **Realization type:** Catalogue only — outside the current flag and positive-toric complete-intersection models.
 
 
-### Fano Variety 3-2
+## Fano variety 3-2
 ??? example "3-2"
 
     **Description:** Divisor from $|\mathcal{L}^{\otimes 2}\otimes\mathcal{O}(2,3)|$ on the $\mathbb{P}^2$-bundle $\mathbb{P}(\mathcal{O}\oplus\mathcal{O}(-1,-1)^{\oplus 2})$ over $\mathbb{P}^1\times\mathbb{P}^1$ such that $X\cap Y$ is irreducible, and $\mathcal{L}$ is the tautological bundle, and $Y\in|\mathcal{L}|$. ($\rho(X)=3$, $(-K_X)^3=14$, $h^{1,2}(X)=3$).
-    **Realization type:** Catalog only — outside the current flag and positive-toric complete-intersection models.
+    **Realization type:** Catalogue only — outside the current flag and positive-toric complete-intersection models.
 
 
-### Fano Variety 3-3
+## Fano variety 3-3
 ??? example "3-3"
 
     - **Description:** Divisor on $\mathbb{P}^1\times\mathbb{P}^1\times\mathbb{P}^2$ of degree $(1,1,2)$.
@@ -1096,21 +1096,21 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-3-3.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-3-3)
 
 
-### Fano Variety 3-4
+## Fano variety 3-4
 ??? example "3-4"
 
     **Description:** Blowup of [2-18](#fano-variety-2-18) in a smooth fiber of the composition of the projection to $\mathbb{P}^1\times\mathbb{P}^2$ with the projection to $\mathbb{P}^2$ of the double cover with the projection. ($\rho(X)=3$, $(-K_X)^3=18$, $h^{1,2}(X)=2$).
-    **Realization type:** Catalog only — outside the current flag and positive-toric complete-intersection models.
+    **Realization type:** Catalogue only — outside the current flag and positive-toric complete-intersection models.
 
 
-### Fano Variety 3-5
+## Fano variety 3-5
 ??? example "3-5"
 
     **Description:** Blowup of [2-34](#fano-variety-2-34) in a curve $C$ of degree $(5,2)$ such that $C\hookrightarrow\mathbb{P}^1\times\mathbb{P}^2\to\mathbb{P}^2$ is an embedding. ($\rho(X)=3$, $(-K_X)^3=20$, $h^{1,2}(X)=0$).
-    **Realization type:** Catalog only — outside the current flag and positive-toric complete-intersection models.
+    **Realization type:** Catalogue only — outside the current flag and positive-toric complete-intersection models.
 
 
-### Fano Variety 3-6
+## Fano variety 3-6
 ??? example "3-6"
 
     - **Description:** Blowup of [1-17](#fano-variety-1-17) in the disjoint union of a line and an elliptic curve of degree 4.
@@ -1119,7 +1119,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-3-6.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-3-6)
 
 
-### Fano Variety 3-7
+## Fano variety 3-7
 ??? example "3-7"
 
     - **Description:** Blowup of [2-32](#fano-variety-2-32) in an elliptic curve which is the intersection of two divisors from $|-\frac{1}{2}\mathrm{K}_W|$.
@@ -1128,7 +1128,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-3-7.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-3-7)
 
 
-### Fano Variety 3-8
+## Fano variety 3-8
 ??? example "3-8"
 
     - **Description:** Divisor from the linear system $|(\alpha\circ\pi_1)^*(\mathcal{O}_{\mathbb{P}^2}(1)\otimes\pi_2^*(\mathcal{O}_{\mathbb{P}^2}(2))|$ where $\pi_i\colon\mathrm{Bl}_1\mathbb{P}^2\times\mathbb{P}^2\to\mathrm{Bl}_1\mathbb{P}^2,\mathbb{P}^2$ are the projections, and $\alpha\colon\mathrm{Bl}_1\mathbb{P}^2\to\mathbb{P}^2$ is the blowup.
@@ -1137,7 +1137,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-3-8.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-3-8)
 
 
-### Fano Variety 3-9
+## Fano variety 3-9
 ??? example "3-9"
 
     - **Description:** Blowup of the cone over the Veronese of $\mathbb{P}^2$ in $\mathbb{P}^5$ with center the disjoint union of the vertex and a quartic curve on $\mathbb{P}^2$.
@@ -1146,7 +1146,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-3-9.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-3-9)
 
 
-### Fano Variety 3-10
+## Fano variety 3-10
 ??? example "3-10"
 
     - **Description:** Blowup of [1-16](#fano-variety-1-16) in the disjoint union of 2 conics.
@@ -1155,7 +1155,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-3-10.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-3-10)
 
 
-### Fano Variety 3-11
+## Fano variety 3-11
 ??? example "3-11"
 
     - **Description:** Blowup of [2-35](#fano-variety-2-35) in an elliptic curve which is the intersection of two divisors from $|-\frac{1}{2}\mathrm{K}_{V_7}|$.
@@ -1164,7 +1164,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-3-11.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-3-11)
 
 
-### Fano Variety 3-12
+## Fano variety 3-12
 ??? example "3-12"
 
     - **Description:** Blowup of [1-17](#fano-variety-1-17) in the disjoint union of a line and a twisted cubic.
@@ -1173,7 +1173,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-3-12.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-3-12)
 
 
-### Fano Variety 3-13
+## Fano variety 3-13
 ??? example "3-13"
 
     - **Description:** Blowup of [2-32](#fano-variety-2-32) in a curve $C$ of bidegree $(2,2)$ such that the composition $C\hookrightarrow W\hookrightarrow\mathbb{P}^2\times\mathbb{P}^2\overset{p_i}{\to}\mathbb{P}^2$ is an embedding for $i=1,2$.
@@ -1182,14 +1182,14 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-3-13.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-3-13)
 
 
-### Fano Variety 3-14
+## Fano variety 3-14
 ??? example "3-14"
 
     **Description:** Blowup of [1-17](#fano-variety-1-17) in the disjoint union of a plane cubic curve and a point outside the plane. ($\rho(X)=3$, $(-K_X)^3=32$, $h^{1,2}(X)=1$).
-    **Realization type:** Catalog only — outside the current flag and positive-toric complete-intersection models.
+    **Realization type:** Catalogue only — outside the current flag and positive-toric complete-intersection models.
 
 
-### Fano Variety 3-15
+## Fano variety 3-15
 ??? example "3-15"
 
     - **Description:** Blowup of [1-16](#fano-variety-1-16) in the disjoint union of a line and a conic.
@@ -1198,21 +1198,21 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-3-15.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-3-15)
 
 
-### Fano Variety 3-16
+## Fano variety 3-16
 ??? example "3-16"
 
     **Description:** Blowup of [2-35](#fano-variety-2-35) in the proper transform of a twisted cubic containing the center of the blowup. ($\rho(X)=3$, $(-K_X)^3=34$, $h^{1,2}(X)=0$).
-    **Realization type:** Catalog only — outside the current flag and positive-toric complete-intersection models.
+    **Realization type:** Catalogue only — outside the current flag and positive-toric complete-intersection models.
 
 
-### Fano Variety 3-17
+## Fano variety 3-17
 ??? example "3-17"
     - **Lie algebra:** `A1xA1xA2`
     - **Kept simple roots:** `1,2,3`
     - **Bundle K:** `1,1,1`
-    - **Ambient Index:** `1`
+    - **Ambient index:** `1`
     - **Dimension:** `3`
-    - **Basis Rank:** `8`
+    - **Basis rank:** `8`
     - **Description:** Divisor of tridegree $(1,1,1)$ in $\mathbb P^1\times\mathbb P^1\times\mathbb P^2$, with anticanonical volume $36$ and $h^{1,2}=0$.
     - **Realization type:** Line-bundle complete intersection.
     - **Toric cross-verification:** Independently verified in `gwtoric` on the positive smooth toric model, matching symbolic operator $A_{\mathrm{flag}}(\mathbf q(\mathbf y))\,C = C\,A_{\mathrm{toric}}(\mathbf y)$ ($\det C = -2$).
@@ -1248,7 +1248,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
 
     **Classification reference:** [Fanography 3-17](https://fanography.info/3-17/).
 
-### Fano Variety 3-18
+## Fano variety 3-18
 ??? example "3-18"
 
     - **Description:** Blowup of [1-17](#fano-variety-1-17) in the disjoint union of a line and a conic.
@@ -1257,7 +1257,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-3-18.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-3-18)
 
 
-### Fano Variety 3-19
+## Fano variety 3-19
 ??? example "3-19"
 
     - **Description:** Blowup of [1-16](#fano-variety-1-16) in two non-collinear points.
@@ -1266,7 +1266,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-3-19.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-3-19)
 
 
-### Fano Variety 3-20
+## Fano variety 3-20
 ??? example "3-20"
 
     - **Description:** Blowup of [1-16](#fano-variety-1-16) in the disjoint union of two lines.
@@ -1275,7 +1275,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-3-20.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-3-20)
 
 
-### Fano Variety 3-21
+## Fano variety 3-21
 ??? example "3-21"
 
     - **Description:** Blowup of [2-34](#fano-variety-2-34) in a curve of degree $(2,1)$.
@@ -1284,7 +1284,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-3-21.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-3-21)
 
 
-### Fano Variety 3-22
+## Fano variety 3-22
 ??? example "3-22"
 
     - **Description:** Blowup of [2-34](#fano-variety-2-34) in a conic on $\{x\}\times\mathbb{P}^2$, $x\in\mathbb{P}^1$.
@@ -1293,7 +1293,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-3-22.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-3-22)
 
 
-### Fano Variety 3-23
+## Fano variety 3-23
 ??? example "3-23"
 
     - **Description:** Blowup of [2-35](#fano-variety-2-35) in the proper transform of a conic containing the center of the blowup.
@@ -1302,7 +1302,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-3-23.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-3-23)
 
 
-### Fano Variety 3-24
+## Fano variety 3-24
 ??? example "3-24"
 
     - **Description:** The fiber product of [2-32](#fano-variety-2-32) with $\mathrm{Bl}_p\mathbb{P}^2$ over $\mathbb{P}^2$.
@@ -1311,7 +1311,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-3-24.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-3-24)
 
 
-### Fano Variety 3-25
+## Fano variety 3-25
 ??? example "3-25"
 
     - **Description:** Blowup of [1-17](#fano-variety-1-17) in the disjoint union of two lines.
@@ -1320,7 +1320,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-3-25.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-3-25)
 
 
-### Fano Variety 3-26
+## Fano variety 3-26
 ??? example "3-26"
 
     - **Description:** Blowup of [1-17](#fano-variety-1-17) in the disjoint union of a point and a line.
@@ -1329,15 +1329,15 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-3-26.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-3-26)
 
 
-### Fano Variety 3-27
+## Fano variety 3-27
 ??? example "3-27"
 
     - **Lie algebra:** `A1xA1xA1`
     - **Kept simple roots:** `1,2,3`
     - **Bundle K:** *(none — product flag variety)*
-    - **Ambient Index:** `2`
+    - **Ambient index:** `2`
     - **Dimension:** `3`
-    - **Basis Rank:** `8`
+    - **Basis rank:** `8`
     - **Description:** Product $(\mathbb{P}^1)^3$.
     - **Realization type:** Direct product of flag varieties.
     - **Toric cross-verification:** Independently verified in `gwtoric` on the positive smooth toric model, matching symbolic operator $A_{\mathrm{flag}}(\mathbf q(\mathbf y))\,C = C\,A_{\mathrm{toric}}(\mathbf y)$ ($\det C = 1$).
@@ -1371,7 +1371,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
         \begin{bmatrix}0 & 2 & 2 & 2 & 0 & 0 & 0 & 0\\2 & 0 & 0 & 0 & 2 & 2 & 0 & 0\\2 & 0 & 0 & 0 & 2 & 0 & 2 & 0\\2 & 0 & 0 & 0 & 0 & 2 & 2 & 0\\0 & 2 & 2 & 0 & 0 & 0 & 0 & 2\\0 & 2 & 0 & 2 & 0 & 0 & 0 & 2\\0 & 0 & 2 & 2 & 0 & 0 & 0 & 2\\0 & 0 & 0 & 0 & 2 & 2 & 2 & 0\end{bmatrix}
         $$
 
-### Fano Variety 3-28
+## Fano variety 3-28
 ??? example "3-28"
 
     - **Description:** $\mathbb{P}^1\times\mathrm{Bl}_p\mathbb{P}^2$.
@@ -1380,7 +1380,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-3-28.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-3-28)
 
 
-### Fano Variety 3-29
+## Fano variety 3-29
 ??? example "3-29"
 
     - **Description:** Blowup of [2-35](#fano-variety-2-35) in a line on the exceptional divisor.
@@ -1389,7 +1389,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-3-29.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-3-29)
 
 
-### Fano Variety 3-30
+## Fano variety 3-30
 ??? example "3-30"
 
     - **Description:** Blowup of [2-35](#fano-variety-2-35) in the proper transform of a line containing the center of the blowup.
@@ -1398,7 +1398,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-3-30.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-3-30)
 
 
-### Fano Variety 3-31
+## Fano variety 3-31
 ??? example "3-31"
 
     - **Description:** Blowup of the cone over a smooth quadric in $\mathbb{P}^3$ in the vertex.
@@ -1407,14 +1407,14 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-3-31.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-3-31)
 
 
-### Fano Variety 4-1
+## Fano variety 4-1
 ??? example "4-1"
     - **Lie algebra:** `A1xA1xA1xA1`
     - **Kept simple roots:** `1,2,3,4`
     - **Bundle K:** `1,1,1,1`
-    - **Ambient Index:** `1`
+    - **Ambient index:** `1`
     - **Dimension:** `3`
-    - **Basis Rank:** `10`
+    - **Basis rank:** `10`
     - **Description:** Smooth (1,1,1,1) hypersurface in (P¹)⁴.
     - **Realization type:** Line-bundle complete intersection on a product of flag varieties.
     - **Toric cross-verification:** Independently verified in `gwtoric` on the positive smooth toric model, matching symbolic operator $A_{\mathrm{flag}}(\mathbf q(\mathbf y))\,C = C\,A_{\mathrm{toric}}(\mathbf y)$ ($\det C = -1$).
@@ -1453,7 +1453,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
         $$
         \begin{bmatrix}0 & 6 & 6 & 6 & 6 & 12 & 12 & 12 & 12 & 24\\1 & -1 & 1 & 1 & 1 & 4 & 4 & 4 & 2 & 6\\1 & 1 & -1 & 1 & 1 & 4 & 2 & 2 & 4 & 6\\1 & 1 & 1 & -1 & 1 & 2 & 4 & 2 & 4 & 6\\1 & 1 & 1 & 1 & -1 & 2 & 2 & 4 & 2 & 6\\0 & 1 & 1 & -1 & -1 & -2 & 0 & 0 & 0 & 0\\0 & 1 & -1 & 1 & -1 & 0 & -2 & 0 & 0 & 0\\0 & 1 & 1 & 1 & 3 & 2 & 2 & 0 & 2 & 6\\0 & 0 & 2 & 2 & 2 & 2 & 2 & 2 & 0 & 6\\0 & 0 & 0 & 0 & 0 & 2 & 2 & 2 & 2 & 0\end{bmatrix}
         $$
-### Fano Variety 4-2
+## Fano variety 4-2
 ??? example "4-2"
 
     - **Description:** Blowup of the cone over a smooth quadric in $\mathbb{P}^3$ in the disjoint union of the vertex and an elliptic curve on the quadric.
@@ -1462,7 +1462,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-4-2.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-4-2)
 
 
-### Fano Variety 4-3
+## Fano variety 4-3
 ??? example "4-3"
 
     - **Description:** Blowup of [3-27](#fano-variety-3-27) in a curve of degree $(1,1,2)$.
@@ -1471,7 +1471,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-4-3.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-4-3)
 
 
-### Fano Variety 4-4
+## Fano variety 4-4
 ??? example "4-4"
 
     - **Description:** Blowup of [3-19](#fano-variety-3-19) in the proper transform of a conic through the points.
@@ -1480,14 +1480,14 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-4-4.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-4-4)
 
 
-### Fano Variety 4-5
+## Fano variety 4-5
 ??? example "4-5"
 
     **Description:** Blowup of [2-34](#fano-variety-2-34) in the disjoint union of a curve of degree $(2,1)$ and a curve of degree $(1,0)$. ($\rho(X)=4$, $(-K_X)^3=32$, $h^{1,2}(X)=0$).
-    **Realization type:** Catalog only — outside the current flag and positive-toric complete-intersection models.
+    **Realization type:** Catalogue only — outside the current flag and positive-toric complete-intersection models.
 
 
-### Fano Variety 4-6
+## Fano variety 4-6
 ??? example "4-6"
 
     - **Description:** Blowup of [1-17](#fano-variety-1-17) in the disjoint union of 3 lines.
@@ -1496,7 +1496,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-4-6.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-4-6)
 
 
-### Fano Variety 4-7
+## Fano variety 4-7
 ??? example "4-7"
 
     - **Description:** Blowup of [2-32](#fano-variety-2-32) in the disjoint union of a curve of degree $(0,1)$ and a curve of degree $(1,0)$.
@@ -1505,7 +1505,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-4-7.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-4-7)
 
 
-### Fano Variety 4-8
+## Fano variety 4-8
 ??? example "4-8"
 
     - **Description:** Blowup of [3-27](#fano-variety-3-27) in a curve of degree $(0,1,1)$.
@@ -1514,7 +1514,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-4-8.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-4-8)
 
 
-### Fano Variety 4-9
+## Fano variety 4-9
 ??? example "4-9"
 
     - **Description:** Blowup of [3-25](#fano-variety-3-25) in an exceptional curve of the blowup.
@@ -1523,7 +1523,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-4-9.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-4-9)
 
 
-### Fano Variety 4-10
+## Fano variety 4-10
 ??? example "4-10"
 
     - **Description:** $\mathbb{P}^1\times\mathrm{Bl}_2\mathbb{P}^2$.
@@ -1532,7 +1532,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-4-10.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-4-10)
 
 
-### Fano Variety 4-11
+## Fano variety 4-11
 ??? example "4-11"
 
     - **Description:** Blowup of [3-28](#fano-variety-3-28) in $\{x\}\times E$, $x\in\mathbb{P}^1$ and $E$ the $(-1)$-curve.
@@ -1541,7 +1541,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-4-11.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-4-11)
 
 
-### Fano Variety 4-12
+## Fano variety 4-12
 ??? example "4-12"
 
     - **Description:** Blowup of [2-33](#fano-variety-2-33) in the disjoint union of two exceptional lines of the blowup.
@@ -1550,21 +1550,21 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-4-12.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-4-12)
 
 
-### Fano Variety 4-13
+## Fano variety 4-13
 ??? example "4-13"
 
     **Description:** Blowup of [3-27](#fano-variety-3-27) in a curve of degree $(1,1,3)$. ($\rho(X)=4$, $(-K_X)^3=26$, $h^{1,2}(X)=0$).
-    **Realization type:** Catalog only — outside the current flag and positive-toric complete-intersection models.
+    **Realization type:** Catalogue only — outside the current flag and positive-toric complete-intersection models.
 
 
-### Fano Variety 5-1
+## Fano variety 5-1
 ??? example "5-1"
 
     **Description:** Blowup of [2-29](#fano-variety-2-29) in the disjoint union of three exceptional lines of the blowup. ($\rho(X)=5$, $(-K_X)^3=28$, $h^{1,2}(X)=0$).
-    **Realization type:** Catalog only — outside the current flag and positive-toric complete-intersection models.
+    **Realization type:** Catalogue only — outside the current flag and positive-toric complete-intersection models.
 
 
-### Fano Variety 5-2
+## Fano variety 5-2
 ??? example "5-2"
 
     - **Description:** Blowup of [3-25](#fano-variety-3-25) in the disjoint union of two exceptional lines on the same irreducible component.
@@ -1573,7 +1573,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-5-2.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-5-2)
 
 
-### Fano Variety 5-3
+## Fano variety 5-3
 ??? example "5-3"
 
     - **Description:** $\mathbb{P}^1\times\mathrm{Bl}_3\mathbb{P}^2$.
@@ -1582,7 +1582,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-5-3.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-5-3)
 
 
-### Fano Variety 6-1
+## Fano variety 6-1
 ??? example "6-1"
 
     - **Description:** $\mathbb{P}^1\times\mathrm{Bl}_4\mathbb{P}^2$.
@@ -1591,7 +1591,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-6-1.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-6-1)
 
 
-### Fano Variety 7-1
+## Fano variety 7-1
 ??? example "7-1"
 
     - **Description:** $\mathbb{P}^1\times\mathrm{Bl}_5\mathbb{P}^2$.
@@ -1600,7 +1600,7 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-7-1.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-7-1)
 
 
-### Fano Variety 8-1
+## Fano variety 8-1
 ??? example "8-1"
 
     - **Description:** $\mathbb{P}^1\times\mathrm{Bl}_6\mathbb{P}^2$.
@@ -1609,17 +1609,17 @@ The inline matrices display \(A(\mathbf 1)\), first-Chern quantum multiplication
     - **Exact data and invariants:** [Exact toric inputs, symbolic operator $A(\mathbf y)$, and connection exponents](records/fanography-8-1.md) · [Hodge data and atomic invariants](invariants-threefolds.md#fanography-8-1)
 
 
-### Fano Variety 9-1
+## Fano variety 9-1
 ??? example "9-1"
 
     **Description:** $\mathbb{P}^1\times\mathrm{Bl}_7\mathbb{P}^2$. ($\rho(X)=9$, $(-K_X)^3=12$, $h^{1,2}(X)=0$).
-    **Realization type:** Catalog only — outside the current flag and positive-toric complete-intersection models.
+    **Realization type:** Catalogue only — outside the current flag and positive-toric complete-intersection models.
 
 
-### Fano Variety 10-1
+## Fano variety 10-1
 ??? example "10-1"
 
     **Description:** $\mathbb{P}^1\times\mathrm{Bl}_8\mathbb{P}^2$. ($\rho(X)=10$, $(-K_X)^3=6$, $h^{1,2}(X)=0$).
-    **Realization type:** Catalog only — outside the current flag and positive-toric complete-intersection models.
+    **Realization type:** Catalogue only — outside the current flag and positive-toric complete-intersection models.
 
 See [Algebraic-geometry databases](databases.md) for Fanography and related algebraic-geometry databases.

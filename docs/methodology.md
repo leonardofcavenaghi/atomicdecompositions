@@ -142,4 +142,4 @@ References: B. Alexeev et al., [*On the atomic decomposition of complete interse
 
 The [exact datasets](catalog/datasets.md) provide coefficients, curve coordinates, ordered bases and grading. See [software input/output formats](software/input-output.md) and [validation scope](software/launch-plan.md).
 
-The verification procedures compare exact matrix contracts, mathematical regression identities and documented inputs. Fresh matrix calculations use the localization routines and retain their complete curve list, basis, grading and parameter map.
+We check each published matrix against its stored input, basis and grading, and against known identities. New matrices are computed by the localization routines and stored with their full curve list, basis, grading and parameter map.

@@ -95,9 +95,6 @@ A Hodge diamond supplies dimensions, not missing primitive quantum operators. Ex
 - If a completed flag matrix is unavailable, compute it before requesting analysis.
 - Use the same geometry, bundle, evaluation count and notation to reuse that flag matrix.
 - Keep independent installations in separate virtual environments: both flag distributions use the package name `gwflags`.
-- Do not identify exact arithmetic with exhaustive curve enumeration.
+- Exact arithmetic does not mean the curve list is complete; check the reported completeness mode.
 
-See [Changes](changes.md) for the explicit behavior changes.
-
-
-See [Input/output conventions](input-output.md) for result formats and [Version comparison](launch-2026-11.md) for the differences between distributions.
+See [Version differences](changes.md) for behavior changes, [Input/output conventions](input-output.md) for result formats and [Version comparison](launch-2026-11.md) for the differences between distributions.

@@ -44,7 +44,7 @@ The result collections supply mathematical data. The analysis collections record
 |---|---|
 | `docs/software/`, `docs/installation.md`, `cli.md` | Version-specific installation, Python, terminal and interface guides |
 | `docs/methodology.md`, `docs/toric/mathematics.md` | Mathematical conventions and localization formulas |
-| `docs/catalog/index.md` and dimension pages | Universal catalogue, organized by geometry |
+| `docs/catalog/index.md` and dimension pages | Catalogue, organized by geometry |
 | `docs/catalog/records/` | Individual examples with exact inputs and results |
 | `docs/catalog/atomic-invariants.md` and `invariants-*.md` | Cyclicity, cohomological scope and atomic Hodge invariants |
 | `docs/catalog/additional.md`, `docs/catalog/computed.md` | Pages generated from the original exact matrix collection |

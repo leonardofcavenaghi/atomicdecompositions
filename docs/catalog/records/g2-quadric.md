@@ -1,12 +1,12 @@
 ---
 title: "Quadric section of the adjoint G₂ variety"
 description: "Exact inputs, ordered basis, quantum multiplication and connection exponents for Quadric section of the adjoint G₂ variety."
-keywords: ["Quadric section of the adjoint G₂ variety", "dimension 4", "fourfold", "Fano", "index one", "irrationality", "very general", "regularized exponent multiset", "Hodge polynomial", "atomic invariants", "quantum cohomology", "adjoint G2", "quadric section"]
+keywords: ["Quadric section of the adjoint G₂ variety", "dimension 4", "fourfold", "Fano", "index one", "irrationality", "very general", "regularized exponent multiset", "Hodge polynomial", "atomic invariants", "quantum cohomology", "adjoint G2", "quadric section", "repeated exponents"]
 ---
 
 # Quadric section of the adjoint G₂ variety
 
-[Universal catalogue](../index.md) · [Fourfolds](../fourfolds.md) · [Exact data](../../data/flag-fourfolds.json)
+[Catalogue](../index.md) · [Fourfolds](../fourfolds.md) · [Exact data](../../data/flag-fourfolds.json)
 
 The smooth complete intersection \(G_2/P_2\cap Q\) has dimension four, Picard rank one and \(-K_X=h\). **A very general smooth member is irrational.** The conclusion uses the generic Hodge factor and connection exponents below.
 
@@ -74,7 +74,7 @@ Repeated entries retain their multiplicity.
 
 The fourfold rationality criterion permits only the pairs \((1,\{\!\{0\}\!\})\), \((2,\{\!\{\tfrac12,\tfrac12\}\!\})\), and \((3,\{\!\{0,0,0\}\!\})\). The cyclic rank-three factor above has a different exponent multiset. This gives irrationality for a **very general smooth** member, as in Theorem 6.16 of *On the atomic decomposition of complete intersection in flag varieties*. It is not a claim about every special member.
 
-## Full atomic Hodge invariants
+## Full Hodge and atomic invariants
 
 Here \(\rho_\alpha\) counts rational Hodge-invariant classes; \(P_\alpha(t)=\sum_{p,q}h^{p,q}(E_\alpha)t^{p-q}\) is the Hodge polynomial. Its constant coefficient need not equal \(\rho_\alpha\).
 

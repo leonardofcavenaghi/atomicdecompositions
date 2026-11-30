@@ -12,7 +12,7 @@ keywords: ["Fanography 2-27", "Fano variety 2-27", "dimension 3", "threefold", "
 
 **Construction:** Complete intersection of codimension 2. **Dimension:** 3. **Index:** 1. **h(1,1):** 2.
 
-[Catalogue](../index.md) · [3-folds](../threefolds.md) · [Fanography reference](../fanography.md)
+[Catalogue](../index.md) · [Threefolds](../threefolds.md) · [Fanography reference](../fanography.md)
 
 ## Spectrum and connection exponents
 
@@ -40,7 +40,7 @@ Repeated entries retain their multiplicity.
 
 ## Geometry and Hodge diamond
 
-**Positivity:** nef (globally generated) defining divisors and positive anticanonical degree on every torus-invariant wall.
+**Positivity:** ample defining divisors and positive anticanonical degree on every torus-invariant wall.
 $\dim X=3$, $\dim Y=5$, codimension $2$, recorded index $1$, $(-K_X)^3=38$, $e(X)=6$.
 
 $$
@@ -71,7 +71,7 @@ eval_y = {'y1': 2, 'y2': 3}
 ['1', 'x1', 'x0', 'x1^2', 'x0^2', 'x0^3']
 ```
 
-Curve enumeration: positive; 7 classes including zero.
+Curve enumeration: positive; 7 curve classes including zero.
 
 ### Quantum multiplication by $c_1(X)$
 

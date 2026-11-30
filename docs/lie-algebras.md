@@ -2,7 +2,7 @@
 description: How to enter a flag variety G/P in gwflags by its Lie algebra and kept simple roots, with the inputs for the classical homogeneous spaces.
 ---
 
-# Flag varieties $G/P$ and parabolic subgroups
+# Root-system inputs for flag varieties G/P
 
 Specify a complex flag variety $G/P$ by its **Lie algebra**, which determines the complex semisimple Lie group $G$, and its **Kept simple roots**, which determine the parabolic subgroup $P$.
 

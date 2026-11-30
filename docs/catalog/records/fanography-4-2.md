@@ -1,7 +1,7 @@
 ---
 title: "Fanography 4-2"
 description: "Exact inputs, ordered basis, quantum multiplication and connection exponents for Fanography 4-2."
-keywords: ["Fanography 4-2", "Fano variety 4-2", "dimension 3", "threefold", "Fano threefold", "Fanography", "Complete intersection of codimension 1", "Fano", "quantum cohomology", "Gromov-Witten", "Hodge diamond", "quantum multiplication", "connection exponents", "split projective bundle over product", "regularized exponent multiset"]
+keywords: ["Fanography 4-2", "Fano variety 4-2", "dimension 3", "threefold", "Fano threefold", "Fanography", "Complete intersection of codimension 1", "Fano", "quantum cohomology", "Gromov-Witten", "Hodge diamond", "quantum multiplication", "connection exponents", "split projective bundle over product", "regularized exponent multiset", "repeated exponents"]
 ---
 
 # Fanography 4-2 — section of \(\mathbb P_{\mathbb P^{1}\times \mathbb P^{1}}(\mathcal O^{\oplus 2}\oplus \mathcal O(1,1))\)
@@ -12,7 +12,7 @@ keywords: ["Fanography 4-2", "Fano variety 4-2", "dimension 3", "threefold", "Fa
 
 **Construction:** Complete intersection of codimension 1. **Dimension:** 3. **Index:** 1. **h(1,1):** 4.
 
-[Catalogue](../index.md) · [3-folds](../threefolds.md) · [Fanography reference](../fanography.md)
+[Catalogue](../index.md) · [Threefolds](../threefolds.md) · [Fanography reference](../fanography.md)
 
 ## Spectrum and connection exponents
 
@@ -75,7 +75,7 @@ eval_y = {'y1': 2, 'y2': 3, 'y3': 5}
 ['1', 'x3', 'x2', 'x0', 'x0^2', 'x2*x3', 'x0*x3', 'x0^2*x3']
 ```
 
-Curve enumeration: positive; 14 classes including zero.
+Curve enumeration: positive; 14 curve classes including zero.
 
 ### Quantum multiplication by $c_1(X)$
 

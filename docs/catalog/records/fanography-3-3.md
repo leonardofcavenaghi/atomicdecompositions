@@ -1,7 +1,7 @@
 ---
 title: "Fanography 3-3"
 description: "Exact inputs, ordered basis, quantum multiplication and connection exponents for Fanography 3-3."
-keywords: ["Fanography 3-3", "Fano variety 3-3", "dimension 3", "threefold", "Fano threefold", "Fanography", "Complete intersection of codimension 1", "Fano", "quantum cohomology", "Gromov-Witten", "Hodge diamond", "quantum multiplication", "connection exponents", "product of projective spaces", "regularized exponent multiset"]
+keywords: ["Fanography 3-3", "Fano variety 3-3", "dimension 3", "threefold", "Fano threefold", "Fanography", "Complete intersection of codimension 1", "Fano", "quantum cohomology", "Gromov-Witten", "Hodge diamond", "quantum multiplication", "connection exponents", "product of projective spaces", "regularized exponent multiset", "repeated exponents"]
 ---
 
 # Fanography 3-3 — complete intersection in \(\mathbb P^{1}\times \mathbb P^{1}\times \mathbb P^{2}\)
@@ -12,7 +12,7 @@ keywords: ["Fanography 3-3", "Fano variety 3-3", "dimension 3", "threefold", "Fa
 
 **Construction:** Complete intersection of codimension 1. **Dimension:** 3. **Index:** 1. **h(1,1):** 3.
 
-[Catalogue](../index.md) · [3-folds](../threefolds.md) · [Fanography reference](../fanography.md)
+[Catalogue](../index.md) · [Threefolds](../threefolds.md) · [Fanography reference](../fanography.md)
 
 ## Spectrum and connection exponents
 
@@ -42,7 +42,7 @@ Repeated entries retain their multiplicity.
 
 ## Geometry and Hodge diamond
 
-**Positivity:** nef (globally generated) defining divisors and positive anticanonical degree on every torus-invariant wall.
+**Positivity:** ample defining divisors and positive anticanonical degree on every torus-invariant wall.
 $\dim X=3$, $\dim Y=4$, codimension $1$, recorded index $1$, $(-K_X)^3=18$, $e(X)=2$.
 
 $$
@@ -73,7 +73,7 @@ eval_y = {'y1': 2, 'y2': 3, 'y3': 5}
 ['1', 'x2', 'x1', 'x0', 'x2^2', 'x1*x2', 'x0*x2', 'x1*x2^2']
 ```
 
-Curve enumeration: positive; 23 classes including zero.
+Curve enumeration: positive; 23 curve classes including zero.
 
 ### Quantum multiplication by $c_1(X)$
 

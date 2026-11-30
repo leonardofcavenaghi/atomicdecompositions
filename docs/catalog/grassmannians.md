@@ -2,14 +2,14 @@
 description: Quantum multiplication matrices for Grassmannians and their Fano complete intersections, with reproducible gwflags inputs.
 ---
 
-# Grassmannians
+# Complete intersections in Grassmannians
 
 **Index convention:** the displayed **Ambient Index** is the software's ambient
 Chern gcd. A smooth conic has geometric index 2 even when this field is 1;
 the zero-dimensional linear section is a point, for which this gcd does not
-define a geometric Fano index. See the [catalog conventions](index.md).
+define a geometric Fano index. See the [catalogue conventions](index.md).
 
-This section contains complete intersections inside this geometric family, systematically organized by dimension and ambient index.
+Entries are complete intersections in Grassmannians, grouped by dimension and ordered by ambient index.
 
 For the kept-root beta convention and copyable browser/CLI syntax, see the [flag software guide](../software/flags-1.0.6.md).
 
@@ -37,8 +37,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(2,6)"
     - **Lie algebra:** `A5`
     - **Dimension:** $8$
-    - **Ambient Index:** $6$
-    - **Basis Rank:** $15$
+    - **Ambient index:** $6$
+    - **Basis rank:** $15$
     - **Eigenvalues:** $- 6 \sqrt{3}$ (mult: 1), $6 \sqrt{3}$ (mult: 1), $- 6 i$ (mult: 1), $6 i$ (mult: 1), $- 3 \sqrt{3} - 3 i$ (mult: 1), $- 3 \sqrt{3} + 3 i$ (mult: 1), $3 \sqrt{3} - 3 i$ (mult: 1), $3 \sqrt{3} + 3 i$ (mult: 1), $- 6 \sqrt{- \frac{3}{2} - \frac{3 \sqrt{3} i}{2}}$ (mult: 1), $- 6 \sqrt{- \frac{3}{2} + \frac{3 \sqrt{3} i}{2}}$ (mult: 1), $6 \sqrt{- \frac{3}{2} - \frac{3 \sqrt{3} i}{2}}$ (mult: 1), $6 \sqrt{- \frac{3}{2} + \frac{3 \sqrt{3} i}{2}}$ (mult: 1), $0$ (mult: 3)
 
     ??? note "Spectrum and connection exponents"
@@ -94,8 +94,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(2,6) / O(1)"
     - **Lie algebra:** `A5`
     - **Dimension:** $7$
-    - **Ambient Index:** $5$
-    - **Basis Rank:** $12$
+    - **Ambient index:** $5$
+    - **Basis rank:** $12$
     - **Eigenvalues:** $-5$ (mult: 1), $- \frac{5 \sqrt{5}}{4} + \frac{5}{4} - 5 i \sqrt{\frac{\sqrt{5}}{8} + \frac{5}{8}}$ (mult: 1), $- \frac{5 \sqrt{5}}{4} + \frac{5}{4} + 5 i \sqrt{\frac{\sqrt{5}}{8} + \frac{5}{8}}$ (mult: 1), $\frac{5}{4} + \frac{5 \sqrt{5}}{4} - 5 i \sqrt{\frac{5}{8} - \frac{\sqrt{5}}{8}}$ (mult: 1), $\frac{5}{4} + \frac{5 \sqrt{5}}{4} + 5 i \sqrt{\frac{5}{8} - \frac{\sqrt{5}}{8}}$ (mult: 1), $5 \cdot 3^{\frac{3}{5}}$ (mult: 1), $- \frac{5 \cdot 3^{\frac{3}{5}} \sqrt{5}}{4} - \frac{5 \cdot 3^{\frac{3}{5}}}{4} - 5 \cdot 3^{\frac{3}{5}} i \sqrt{\frac{5}{8} - \frac{\sqrt{5}}{8}}$ (mult: 1), $- \frac{5 \cdot 3^{\frac{3}{5}} \sqrt{5}}{4} - \frac{5 \cdot 3^{\frac{3}{5}}}{4} + 5 \cdot 3^{\frac{3}{5}} i \sqrt{\frac{5}{8} - \frac{\sqrt{5}}{8}}$ (mult: 1), $- \frac{5 \cdot 3^{\frac{3}{5}}}{4} + \frac{5 \cdot 3^{\frac{3}{5}} \sqrt{5}}{4} - 5 \cdot 3^{\frac{3}{5}} i \sqrt{\frac{\sqrt{5}}{8} + \frac{5}{8}}$ (mult: 1), $- \frac{5 \cdot 3^{\frac{3}{5}}}{4} + \frac{5 \cdot 3^{\frac{3}{5}} \sqrt{5}}{4} + 5 \cdot 3^{\frac{3}{5}} i \sqrt{\frac{\sqrt{5}}{8} + \frac{5}{8}}$ (mult: 1), $0$ (mult: 2)
 
     ??? note "Spectrum and connection exponents"
@@ -152,8 +152,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(2,5)"
     - **Lie algebra:** `A4`
     - **Dimension:** $6$
-    - **Ambient Index:** $5$
-    - **Basis Rank:** $10$
+    - **Ambient index:** $5$
+    - **Basis rank:** $10$
     - **Eigenvalues:** $\frac{5}{2} - \frac{5 \sqrt{5}}{2}$ (mult: 1), $\frac{5}{2} + \frac{5 \sqrt{5}}{2}$ (mult: 1), $\frac{5}{2} - 5 \sqrt{- \frac{5}{4} - \frac{\sqrt{5}}{2}}$ (mult: 1), $\frac{5}{2} - 5 \sqrt{- \frac{5}{4} + \frac{\sqrt{5}}{2}}$ (mult: 1), $\frac{5}{2} + 5 \sqrt{- \frac{5}{4} - \frac{\sqrt{5}}{2}}$ (mult: 1), $\frac{5}{2} + 5 \sqrt{- \frac{5}{4} + \frac{\sqrt{5}}{2}}$ (mult: 1), $- \frac{15}{4} + \frac{5 \sqrt{5}}{4} - 5 \sqrt{- \frac{5}{8} + \frac{\sqrt{5}}{8}}$ (mult: 1), $- \frac{15}{4} - \frac{5 \sqrt{5}}{4} - 5 \sqrt{- \frac{5}{8} - \frac{\sqrt{5}}{8}}$ (mult: 1), $- \frac{15}{4} - \frac{5 \sqrt{5}}{4} + 5 \sqrt{- \frac{5}{8} - \frac{\sqrt{5}}{8}}$ (mult: 1), $- \frac{15}{4} + \frac{5 \sqrt{5}}{4} + 5 \sqrt{- \frac{5}{8} + \frac{\sqrt{5}}{8}}$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -196,8 +196,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(3,5)"
     - **Lie algebra:** `A4`
     - **Dimension:** $6$
-    - **Ambient Index:** $5$
-    - **Basis Rank:** $10$
+    - **Ambient index:** $5$
+    - **Basis rank:** $10$
     - **Eigenvalues:** $\frac{5}{2} - \frac{5 \sqrt{5}}{2}$ (mult: 1), $\frac{5}{2} + \frac{5 \sqrt{5}}{2}$ (mult: 1), $\frac{5}{2} - 5 \sqrt{- \frac{5}{4} - \frac{\sqrt{5}}{2}}$ (mult: 1), $\frac{5}{2} - 5 \sqrt{- \frac{5}{4} + \frac{\sqrt{5}}{2}}$ (mult: 1), $\frac{5}{2} + 5 \sqrt{- \frac{5}{4} - \frac{\sqrt{5}}{2}}$ (mult: 1), $\frac{5}{2} + 5 \sqrt{- \frac{5}{4} + \frac{\sqrt{5}}{2}}$ (mult: 1), $- \frac{15}{4} + \frac{5 \sqrt{5}}{4} - 5 \sqrt{- \frac{5}{8} + \frac{\sqrt{5}}{8}}$ (mult: 1), $- \frac{15}{4} - \frac{5 \sqrt{5}}{4} - 5 \sqrt{- \frac{5}{8} - \frac{\sqrt{5}}{8}}$ (mult: 1), $- \frac{15}{4} - \frac{5 \sqrt{5}}{4} + 5 \sqrt{- \frac{5}{8} - \frac{\sqrt{5}}{8}}$ (mult: 1), $- \frac{15}{4} + \frac{5 \sqrt{5}}{4} + 5 \sqrt{- \frac{5}{8} + \frac{\sqrt{5}}{8}}$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -240,8 +240,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(2,6) / O(1)+O(1)"
     - **Lie algebra:** `A5`
     - **Dimension:** $6$
-    - **Ambient Index:** $4$
-    - **Basis Rank:** $10$
+    - **Ambient index:** $4$
+    - **Basis rank:** $10$
     - **Eigenvalues:** $- 4 \cdot 3^{\frac{3}{4}}$ (mult: 1), $4 \cdot 3^{\frac{3}{4}}$ (mult: 1), $- 4 \cdot 3^{\frac{3}{4}} i$ (mult: 1), $4 \cdot 3^{\frac{3}{4}} i$ (mult: 1), $- 2 \sqrt{2} - 2 \sqrt{2} i$ (mult: 1), $- 2 \sqrt{2} + 2 \sqrt{2} i$ (mult: 1), $2 \sqrt{2} - 2 \sqrt{2} i$ (mult: 1), $2 \sqrt{2} + 2 \sqrt{2} i$ (mult: 1), $0$ (mult: 2)
 
     ??? note "Spectrum and connection exponents"
@@ -285,8 +285,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(2,6) / O(1)+O(2)"
     - **Lie algebra:** `A5`
     - **Dimension:** $6$
-    - **Ambient Index:** $3$
-    - **Basis Rank:** $10$
+    - **Ambient index:** $3$
+    - **Basis rank:** $10$
     - **Eigenvalues:** $9 \cdot 2^{\frac{2}{3}}$ (mult: 1), $- \frac{9 \cdot 2^{\frac{2}{3}}}{2} - \frac{9 \cdot 2^{\frac{2}{3}} \sqrt{3} i}{2}$ (mult: 1), $- \frac{9 \cdot 2^{\frac{2}{3}}}{2} + \frac{9 \cdot 2^{\frac{2}{3}} \sqrt{3} i}{2}$ (mult: 1), $- 3 \cdot 2^{\frac{2}{3}}$ (mult: 1), $\frac{3 \cdot 2^{\frac{2}{3}}}{2} - \frac{3 \cdot 2^{\frac{2}{3}} \sqrt{3} i}{2}$ (mult: 1), $\frac{3 \cdot 2^{\frac{2}{3}}}{2} + \frac{3 \cdot 2^{\frac{2}{3}} \sqrt{3} i}{2}$ (mult: 1), $0$ (mult: 4)
 
     ??? note "Spectrum and connection exponents"
@@ -345,8 +345,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(2,5) / O(1)"
     - **Lie algebra:** `A4`
     - **Dimension:** $5$
-    - **Ambient Index:** $4$
-    - **Basis Rank:** $8$
+    - **Ambient index:** $4$
+    - **Basis rank:** $8$
     - **Eigenvalues:** $- 2 \sqrt[4]{2} \sqrt[4]{-11 + 5 \sqrt{5}} + 2 \sqrt[4]{2} i \sqrt[4]{-11 + 5 \sqrt{5}}$ (mult: 1), $2 \sqrt[4]{2} \sqrt[4]{-11 + 5 \sqrt{5}} - 2 \sqrt[4]{2} i \sqrt[4]{-11 + 5 \sqrt{5}}$ (mult: 1), $- 2 \sqrt[4]{2} \sqrt[4]{-11 + 5 \sqrt{5}} - 2 \sqrt[4]{2} i \sqrt[4]{-11 + 5 \sqrt{5}}$ (mult: 1), $2 \sqrt[4]{2} \sqrt[4]{-11 + 5 \sqrt{5}} + 2 \sqrt[4]{2} i \sqrt[4]{-11 + 5 \sqrt{5}}$ (mult: 1), $- 2 \cdot 2^{\frac{3}{4}} i \sqrt[4]{11 + 5 \sqrt{5}}$ (mult: 1), $2 \cdot 2^{\frac{3}{4}} i \sqrt[4]{11 + 5 \sqrt{5}}$ (mult: 1), $- 2 \cdot 2^{\frac{3}{4}} \sqrt[4]{11 + 5 \sqrt{5}}$ (mult: 1), $2 \cdot 2^{\frac{3}{4}} \sqrt[4]{11 + 5 \sqrt{5}}$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -385,8 +385,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(3,5) / O(1)"
     - **Lie algebra:** `A4`
     - **Dimension:** $5$
-    - **Ambient Index:** $4$
-    - **Basis Rank:** $8$
+    - **Ambient index:** $4$
+    - **Basis rank:** $8$
     - **Eigenvalues:** $- 2 \sqrt[4]{2} \sqrt[4]{-11 + 5 \sqrt{5}} + 2 \sqrt[4]{2} i \sqrt[4]{-11 + 5 \sqrt{5}}$ (mult: 1), $2 \sqrt[4]{2} \sqrt[4]{-11 + 5 \sqrt{5}} - 2 \sqrt[4]{2} i \sqrt[4]{-11 + 5 \sqrt{5}}$ (mult: 1), $- 2 \sqrt[4]{2} \sqrt[4]{-11 + 5 \sqrt{5}} - 2 \sqrt[4]{2} i \sqrt[4]{-11 + 5 \sqrt{5}}$ (mult: 1), $2 \sqrt[4]{2} \sqrt[4]{-11 + 5 \sqrt{5}} + 2 \sqrt[4]{2} i \sqrt[4]{-11 + 5 \sqrt{5}}$ (mult: 1), $- 2 \cdot 2^{\frac{3}{4}} i \sqrt[4]{11 + 5 \sqrt{5}}$ (mult: 1), $2 \cdot 2^{\frac{3}{4}} i \sqrt[4]{11 + 5 \sqrt{5}}$ (mult: 1), $- 2 \cdot 2^{\frac{3}{4}} \sqrt[4]{11 + 5 \sqrt{5}}$ (mult: 1), $2 \cdot 2^{\frac{3}{4}} \sqrt[4]{11 + 5 \sqrt{5}}$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -425,8 +425,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(2,5) / O(2)"
     - **Lie algebra:** `A4`
     - **Dimension:** $5$
-    - **Ambient Index:** $3$
-    - **Basis Rank:** $8$
+    - **Ambient index:** $3$
+    - **Basis rank:** $8$
     - **Eigenvalues:** $- 3 \sqrt[3]{-22 + 10 \sqrt{5}}$ (mult: 1), $\frac{3 \sqrt[3]{-22 + 10 \sqrt{5}}}{2} - \frac{3 \sqrt{3} i \sqrt[3]{-22 + 10 \sqrt{5}}}{2}$ (mult: 1), $\frac{3 \sqrt[3]{-22 + 10 \sqrt{5}}}{2} + \frac{3 \sqrt{3} i \sqrt[3]{-22 + 10 \sqrt{5}}}{2}$ (mult: 1), $3 \sqrt[3]{22 + 10 \sqrt{5}}$ (mult: 1), $- \frac{3 \sqrt[3]{22 + 10 \sqrt{5}}}{2} - \frac{3 \sqrt{3} i \sqrt[3]{22 + 10 \sqrt{5}}}{2}$ (mult: 1), $- \frac{3 \sqrt[3]{22 + 10 \sqrt{5}}}{2} + \frac{3 \sqrt{3} i \sqrt[3]{22 + 10 \sqrt{5}}}{2}$ (mult: 1), $0$ (mult: 2)
 
     ??? note "Spectrum and connection exponents"
@@ -467,8 +467,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(3,5) / O(2)"
     - **Lie algebra:** `A4`
     - **Dimension:** $5$
-    - **Ambient Index:** $3$
-    - **Basis Rank:** $8$
+    - **Ambient index:** $3$
+    - **Basis rank:** $8$
     - **Eigenvalues:** $- 3 \sqrt[3]{-22 + 10 \sqrt{5}}$ (mult: 1), $\frac{3 \sqrt[3]{-22 + 10 \sqrt{5}}}{2} - \frac{3 \sqrt{3} i \sqrt[3]{-22 + 10 \sqrt{5}}}{2}$ (mult: 1), $\frac{3 \sqrt[3]{-22 + 10 \sqrt{5}}}{2} + \frac{3 \sqrt{3} i \sqrt[3]{-22 + 10 \sqrt{5}}}{2}$ (mult: 1), $3 \sqrt[3]{22 + 10 \sqrt{5}}$ (mult: 1), $- \frac{3 \sqrt[3]{22 + 10 \sqrt{5}}}{2} - \frac{3 \sqrt{3} i \sqrt[3]{22 + 10 \sqrt{5}}}{2}$ (mult: 1), $- \frac{3 \sqrt[3]{22 + 10 \sqrt{5}}}{2} + \frac{3 \sqrt{3} i \sqrt[3]{22 + 10 \sqrt{5}}}{2}$ (mult: 1), $0$ (mult: 2)
 
     ??? note "Spectrum and connection exponents"
@@ -509,8 +509,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(2,6) / O(1)+O(1)+O(1)"
     - **Lie algebra:** `A5`
     - **Dimension:** $5$
-    - **Ambient Index:** $3$
-    - **Basis Rank:** $8$
+    - **Ambient index:** $3$
+    - **Basis rank:** $8$
     - **Eigenvalues:** $9$ (mult: 1), $-3$ (mult: 1), $\frac{3}{2} - \frac{3 \sqrt{3} i}{2}$ (mult: 1), $\frac{3}{2} + \frac{3 \sqrt{3} i}{2}$ (mult: 1), $- \frac{9}{2} - \frac{9 \sqrt{3} i}{2}$ (mult: 1), $- \frac{9}{2} + \frac{9 \sqrt{3} i}{2}$ (mult: 1), $0$ (mult: 2)
 
     ??? note "Spectrum and connection exponents"
@@ -558,8 +558,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(2,5) / O(3)"
     - **Lie algebra:** `A4`
     - **Dimension:** $5$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $8$
+    - **Ambient index:** $2$
+    - **Basis rank:** $8$
     - **Eigenvalues:** $- 6 i \sqrt{- \frac{33}{2} + \frac{15 \sqrt{5}}{2}}$ (mult: 1), $6 i \sqrt{- \frac{33}{2} + \frac{15 \sqrt{5}}{2}}$ (mult: 1), $- 6 \sqrt{\frac{33}{2} + \frac{15 \sqrt{5}}{2}}$ (mult: 1), $6 \sqrt{\frac{33}{2} + \frac{15 \sqrt{5}}{2}}$ (mult: 1), $0$ (mult: 4)
 
     ??? note "Spectrum and connection exponents"
@@ -600,8 +600,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(3,5) / O(3)"
     - **Lie algebra:** `A4`
     - **Dimension:** $5$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $8$
+    - **Ambient index:** $2$
+    - **Basis rank:** $8$
     - **Eigenvalues:** $- 6 i \sqrt{- \frac{33}{2} + \frac{15 \sqrt{5}}{2}}$ (mult: 1), $6 i \sqrt{- \frac{33}{2} + \frac{15 \sqrt{5}}{2}}$ (mult: 1), $- 6 \sqrt{\frac{33}{2} + \frac{15 \sqrt{5}}{2}}$ (mult: 1), $6 \sqrt{\frac{33}{2} + \frac{15 \sqrt{5}}{2}}$ (mult: 1), $0$ (mult: 4)
 
     ??? note "Spectrum and connection exponents"
@@ -646,8 +646,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(2,6) / O(1)+O(1)+O(2)"
     - **Lie algebra:** `A5`
     - **Dimension:** $5$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $8$
+    - **Ambient index:** $2$
+    - **Basis rank:** $8$
     - **Eigenvalues:** $- 12 \sqrt{3}$ (mult: 1), $12 \sqrt{3}$ (mult: 1), $- 4 i$ (mult: 1), $4 i$ (mult: 1), $0$ (mult: 4)
 
     ??? note "Spectrum and connection exponents"
@@ -708,8 +708,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(4,5)"
     - **Lie algebra:** `A4`
     - **Dimension:** $4$
-    - **Ambient Index:** $5$
-    - **Basis Rank:** $5$
+    - **Ambient index:** $5$
+    - **Basis rank:** $5$
     - **Eigenvalues:** $5$ (mult: 1), $- \frac{5 \sqrt{5}}{4} - \frac{5}{4} - 5 i \sqrt{\frac{5}{8} - \frac{\sqrt{5}}{8}}$ (mult: 1), $- \frac{5 \sqrt{5}}{4} - \frac{5}{4} + 5 i \sqrt{\frac{5}{8} - \frac{\sqrt{5}}{8}}$ (mult: 1), $- \frac{5}{4} + \frac{5 \sqrt{5}}{4} - 5 i \sqrt{\frac{\sqrt{5}}{8} + \frac{5}{8}}$ (mult: 1), $- \frac{5}{4} + \frac{5 \sqrt{5}}{4} + 5 i \sqrt{\frac{\sqrt{5}}{8} + \frac{5}{8}}$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -751,8 +751,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(2,4)"
     - **Lie algebra:** `A3`
     - **Dimension:** $4$
-    - **Ambient Index:** $4$
-    - **Basis Rank:** $6$
+    - **Ambient index:** $4$
+    - **Basis rank:** $6$
     - **Eigenvalues:** $- 4 \sqrt{2}$ (mult: 1), $4 \sqrt{2}$ (mult: 1), $- 4 \sqrt{2} i$ (mult: 1), $4 \sqrt{2} i$ (mult: 1), $0$ (mult: 2)
 
     ??? note "Spectrum and connection exponents"
@@ -795,8 +795,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(2,5) / O(1)+O(1)"
     - **Lie algebra:** `A4`
     - **Dimension:** $4$
-    - **Ambient Index:** $3$
-    - **Basis Rank:** $6$
+    - **Ambient index:** $3$
+    - **Basis rank:** $6$
     - **Eigenvalues:** $- 3 \sqrt[3]{- \frac{11}{2} + \frac{5 \sqrt{5}}{2}}$ (mult: 1), $\frac{3 \sqrt[3]{- \frac{11}{2} + \frac{5 \sqrt{5}}{2}}}{2} - \frac{3 \sqrt{3} i \sqrt[3]{- \frac{11}{2} + \frac{5 \sqrt{5}}{2}}}{2}$ (mult: 1), $\frac{3 \sqrt[3]{- \frac{11}{2} + \frac{5 \sqrt{5}}{2}}}{2} + \frac{3 \sqrt{3} i \sqrt[3]{- \frac{11}{2} + \frac{5 \sqrt{5}}{2}}}{2}$ (mult: 1), $3 \sqrt[3]{\frac{11}{2} + \frac{5 \sqrt{5}}{2}}$ (mult: 1), $- \frac{3 \sqrt[3]{\frac{11}{2} + \frac{5 \sqrt{5}}{2}}}{2} - \frac{3 \sqrt{3} i \sqrt[3]{\frac{11}{2} + \frac{5 \sqrt{5}}{2}}}{2}$ (mult: 1), $- \frac{3 \sqrt[3]{\frac{11}{2} + \frac{5 \sqrt{5}}{2}}}{2} + \frac{3 \sqrt{3} i \sqrt[3]{\frac{11}{2} + \frac{5 \sqrt{5}}{2}}}{2}$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -835,8 +835,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(3,5) / O(1)+O(1)"
     - **Lie algebra:** `A4`
     - **Dimension:** $4$
-    - **Ambient Index:** $3$
-    - **Basis Rank:** $6$
+    - **Ambient index:** $3$
+    - **Basis rank:** $6$
     - **Eigenvalues:** $- 3 \sqrt[3]{- \frac{11}{2} + \frac{5 \sqrt{5}}{2}}$ (mult: 1), $\frac{3 \sqrt[3]{- \frac{11}{2} + \frac{5 \sqrt{5}}{2}}}{2} - \frac{3 \sqrt{3} i \sqrt[3]{- \frac{11}{2} + \frac{5 \sqrt{5}}{2}}}{2}$ (mult: 1), $\frac{3 \sqrt[3]{- \frac{11}{2} + \frac{5 \sqrt{5}}{2}}}{2} + \frac{3 \sqrt{3} i \sqrt[3]{- \frac{11}{2} + \frac{5 \sqrt{5}}{2}}}{2}$ (mult: 1), $3 \sqrt[3]{\frac{11}{2} + \frac{5 \sqrt{5}}{2}}$ (mult: 1), $- \frac{3 \sqrt[3]{\frac{11}{2} + \frac{5 \sqrt{5}}{2}}}{2} - \frac{3 \sqrt{3} i \sqrt[3]{\frac{11}{2} + \frac{5 \sqrt{5}}{2}}}{2}$ (mult: 1), $- \frac{3 \sqrt[3]{\frac{11}{2} + \frac{5 \sqrt{5}}{2}}}{2} + \frac{3 \sqrt{3} i \sqrt[3]{\frac{11}{2} + \frac{5 \sqrt{5}}{2}}}{2}$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -875,8 +875,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(2,5) / O(1)+O(2)"
     - **Lie algebra:** `A4`
     - **Dimension:** $4$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $6$
+    - **Ambient index:** $2$
+    - **Basis rank:** $6$
     - **Eigenvalues:** $- 4 i \sqrt{- \frac{11}{2} + \frac{5 \sqrt{5}}{2}}$ (mult: 1), $4 i \sqrt{- \frac{11}{2} + \frac{5 \sqrt{5}}{2}}$ (mult: 1), $- 4 \sqrt{\frac{11}{2} + \frac{5 \sqrt{5}}{2}}$ (mult: 1), $4 \sqrt{\frac{11}{2} + \frac{5 \sqrt{5}}{2}}$ (mult: 1), $0$ (mult: 2)
 
     ??? note "Spectrum and connection exponents"
@@ -917,8 +917,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(3,5) / O(1)+O(2)"
     - **Lie algebra:** `A4`
     - **Dimension:** $4$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $6$
+    - **Ambient index:** $2$
+    - **Basis rank:** $6$
     - **Eigenvalues:** $- 4 i \sqrt{- \frac{11}{2} + \frac{5 \sqrt{5}}{2}}$ (mult: 1), $4 i \sqrt{- \frac{11}{2} + \frac{5 \sqrt{5}}{2}}$ (mult: 1), $- 4 \sqrt{\frac{11}{2} + \frac{5 \sqrt{5}}{2}}$ (mult: 1), $4 \sqrt{\frac{11}{2} + \frac{5 \sqrt{5}}{2}}$ (mult: 1), $0$ (mult: 2)
 
     ??? note "Spectrum and connection exponents"
@@ -959,8 +959,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(2,5) / O(1)+O(3)"
     - **Lie algebra:** `A4`
     - **Dimension:** $4$
-    - **Ambient Index:** $1$
-    - **Basis Rank:** $6$
+    - **Ambient index:** $1$
+    - **Basis rank:** $6$
     - **Eigenvalues:** $-18$ (mult: 4), $\frac{261}{2} - \frac{135 \sqrt{5}}{2}$ (mult: 1), $\frac{261}{2} + \frac{135 \sqrt{5}}{2}$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -1001,8 +1001,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(2,5) / O(2)+O(2)"
     - **Lie algebra:** `A4`
     - **Dimension:** $4$
-    - **Ambient Index:** $1$
-    - **Basis Rank:** $6$
+    - **Ambient index:** $1$
+    - **Basis rank:** $6$
     - **Eigenvalues:** $-12$ (mult: 4), $76 - 40 \sqrt{5}$ (mult: 1), $76 + 40 \sqrt{5}$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -1043,8 +1043,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(3,5) / O(1)+O(3)"
     - **Lie algebra:** `A4`
     - **Dimension:** $4$
-    - **Ambient Index:** $1$
-    - **Basis Rank:** $6$
+    - **Ambient index:** $1$
+    - **Basis rank:** $6$
     - **Eigenvalues:** $-18$ (mult: 4), $\frac{261}{2} - \frac{135 \sqrt{5}}{2}$ (mult: 1), $\frac{261}{2} + \frac{135 \sqrt{5}}{2}$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -1085,8 +1085,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(3,5) / O(2)+O(2)"
     - **Lie algebra:** `A4`
     - **Dimension:** $4$
-    - **Ambient Index:** $1$
-    - **Basis Rank:** $6$
+    - **Ambient index:** $1$
+    - **Basis rank:** $6$
     - **Eigenvalues:** $-12$ (mult: 4), $76 - 40 \sqrt{5}$ (mult: 1), $76 + 40 \sqrt{5}$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -1147,8 +1147,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(3,4)"
     - **Lie algebra:** `A3`
     - **Dimension:** $3$
-    - **Ambient Index:** $4$
-    - **Basis Rank:** $4$
+    - **Ambient index:** $4$
+    - **Basis rank:** $4$
     - **Eigenvalues:** $-4$ (mult: 1), $4$ (mult: 1), $- 4 i$ (mult: 1), $4 i$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -1191,8 +1191,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(4,5) / O(1)"
     - **Lie algebra:** `A4`
     - **Dimension:** $3$
-    - **Ambient Index:** $4$
-    - **Basis Rank:** $4$
+    - **Ambient index:** $4$
+    - **Basis rank:** $4$
     - **Eigenvalues:** $-4$ (mult: 1), $4$ (mult: 1), $- 4 i$ (mult: 1), $4 i$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -1236,8 +1236,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(2,4) / O(1)"
     - **Lie algebra:** `A3`
     - **Dimension:** $3$
-    - **Ambient Index:** $3$
-    - **Basis Rank:** $4$
+    - **Ambient index:** $3$
+    - **Basis rank:** $4$
     - **Eigenvalues:** $3 \cdot 2^{\frac{2}{3}}$ (mult: 1), $- \frac{3 \cdot 2^{\frac{2}{3}}}{2} - \frac{3 \cdot 2^{\frac{2}{3}} \sqrt{3} i}{2}$ (mult: 1), $- \frac{3 \cdot 2^{\frac{2}{3}}}{2} + \frac{3 \cdot 2^{\frac{2}{3}} \sqrt{3} i}{2}$ (mult: 1), $0$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -1278,8 +1278,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(4,5) / O(2)"
     - **Lie algebra:** `A4`
     - **Dimension:** $3$
-    - **Ambient Index:** $3$
-    - **Basis Rank:** $4$
+    - **Ambient index:** $3$
+    - **Basis rank:** $4$
     - **Eigenvalues:** $3 \cdot 2^{\frac{2}{3}}$ (mult: 1), $- \frac{3 \cdot 2^{\frac{2}{3}}}{2} - \frac{3 \cdot 2^{\frac{2}{3}} \sqrt{3} i}{2}$ (mult: 1), $- \frac{3 \cdot 2^{\frac{2}{3}}}{2} + \frac{3 \cdot 2^{\frac{2}{3}} \sqrt{3} i}{2}$ (mult: 1), $0$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -1321,8 +1321,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(2,4) / O(2)"
     - **Lie algebra:** `A3`
     - **Dimension:** $3$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $4$
+    - **Ambient index:** $2$
+    - **Basis rank:** $4$
     - **Eigenvalues:** $-8$ (mult: 1), $8$ (mult: 1), $0$ (mult: 2)
 
     ??? note "Spectrum and connection exponents"
@@ -1365,8 +1365,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(2,5) / O(1)+O(1)+O(1)"
     - **Lie algebra:** `A4`
     - **Dimension:** $3$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $4$
+    - **Ambient index:** $2$
+    - **Basis rank:** $4$
     - **Eigenvalues:** $- 2 i \sqrt{- \frac{11}{2} + \frac{5 \sqrt{5}}{2}}$ (mult: 1), $2 i \sqrt{- \frac{11}{2} + \frac{5 \sqrt{5}}{2}}$ (mult: 1), $- 2 \sqrt{\frac{11}{2} + \frac{5 \sqrt{5}}{2}}$ (mult: 1), $2 \sqrt{\frac{11}{2} + \frac{5 \sqrt{5}}{2}}$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -1405,8 +1405,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(3,5) / O(1)+O(1)+O(1)"
     - **Lie algebra:** `A4`
     - **Dimension:** $3$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $4$
+    - **Ambient index:** $2$
+    - **Basis rank:** $4$
     - **Eigenvalues:** $- 2 i \sqrt{- \frac{11}{2} + \frac{5 \sqrt{5}}{2}}$ (mult: 1), $2 i \sqrt{- \frac{11}{2} + \frac{5 \sqrt{5}}{2}}$ (mult: 1), $- 2 \sqrt{\frac{11}{2} + \frac{5 \sqrt{5}}{2}}$ (mult: 1), $2 \sqrt{\frac{11}{2} + \frac{5 \sqrt{5}}{2}}$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -1445,8 +1445,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(4,5) / O(3)"
     - **Lie algebra:** `A4`
     - **Dimension:** $3$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $4$
+    - **Ambient index:** $2$
+    - **Basis rank:** $4$
     - **Eigenvalues:** $- 6 \sqrt{3}$ (mult: 1), $6 \sqrt{3}$ (mult: 1), $0$ (mult: 2)
 
     ??? note "Spectrum and connection exponents"
@@ -1488,8 +1488,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(2,4) / O(3)"
     - **Lie algebra:** `A3`
     - **Dimension:** $3$
-    - **Ambient Index:** $1$
-    - **Basis Rank:** $4$
+    - **Ambient index:** $1$
+    - **Basis rank:** $4$
     - **Eigenvalues:** $96$ (mult: 1), $-12$ (mult: 3)
 
     ??? note "Spectrum and connection exponents"
@@ -1530,8 +1530,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(2,5) / O(1)+O(1)+O(2)"
     - **Lie algebra:** `A4`
     - **Dimension:** $3$
-    - **Ambient Index:** $1$
-    - **Basis Rank:** $4$
+    - **Ambient index:** $1$
+    - **Basis rank:** $4$
     - **Eigenvalues:** $-6$ (mult: 2), $16 - 10 \sqrt{5}$ (mult: 1), $16 + 10 \sqrt{5}$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -1572,8 +1572,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(3,5) / O(1)+O(1)+O(2)"
     - **Lie algebra:** `A4`
     - **Dimension:** $3$
-    - **Ambient Index:** $1$
-    - **Basis Rank:** $4$
+    - **Ambient index:** $1$
+    - **Basis rank:** $4$
     - **Eigenvalues:** $-6$ (mult: 2), $16 - 10 \sqrt{5}$ (mult: 1), $16 + 10 \sqrt{5}$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -1614,8 +1614,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(4,5) / O(4)"
     - **Lie algebra:** `A4`
     - **Dimension:** $3$
-    - **Ambient Index:** $1$
-    - **Basis Rank:** $4$
+    - **Ambient index:** $1$
+    - **Basis rank:** $4$
     - **Eigenvalues:** $232$ (mult: 1), $-24$ (mult: 3)
 
     ??? note "Spectrum and connection exponents"
@@ -1673,8 +1673,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(3,4) / O(1)"
     - **Lie algebra:** `A3`
     - **Dimension:** $2$
-    - **Ambient Index:** $3$
-    - **Basis Rank:** $3$
+    - **Ambient index:** $3$
+    - **Basis rank:** $3$
     - **Eigenvalues:** $3$ (mult: 1), $- \frac{3}{2} - \frac{3 \sqrt{3} i}{2}$ (mult: 1), $- \frac{3}{2} + \frac{3 \sqrt{3} i}{2}$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -1715,8 +1715,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(4,5) / O(1)+O(1)"
     - **Lie algebra:** `A4`
     - **Dimension:** $2$
-    - **Ambient Index:** $3$
-    - **Basis Rank:** $3$
+    - **Ambient index:** $3$
+    - **Basis rank:** $3$
     - **Eigenvalues:** $3$ (mult: 1), $- \frac{3}{2} - \frac{3 \sqrt{3} i}{2}$ (mult: 1), $- \frac{3}{2} + \frac{3 \sqrt{3} i}{2}$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -1758,8 +1758,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(2,4) / O(1)+O(1)"
     - **Lie algebra:** `A3`
     - **Dimension:** $2$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $3$
+    - **Ambient index:** $2$
+    - **Basis rank:** $3$
     - **Eigenvalues:** $-4$ (mult: 1), $4$ (mult: 1), $0$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -1802,8 +1802,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(3,4) / O(2)"
     - **Lie algebra:** `A3`
     - **Dimension:** $2$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $3$
+    - **Ambient index:** $2$
+    - **Basis rank:** $3$
     - **Eigenvalues:** $-4$ (mult: 1), $4$ (mult: 1), $0$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -1846,8 +1846,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(4,5) / O(1)+O(2)"
     - **Lie algebra:** `A4`
     - **Dimension:** $2$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $3$
+    - **Ambient index:** $2$
+    - **Basis rank:** $3$
     - **Eigenvalues:** $-4$ (mult: 1), $4$ (mult: 1), $0$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -1891,8 +1891,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(2,4) / O(1)+O(2)"
     - **Lie algebra:** `A3`
     - **Dimension:** $2$
-    - **Ambient Index:** $1$
-    - **Basis Rank:** $3$
+    - **Ambient index:** $1$
+    - **Basis rank:** $3$
     - **Eigenvalues:** $12$ (mult: 1), $-4$ (mult: 2)
 
     ??? note "Spectrum and connection exponents"
@@ -1933,8 +1933,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(3,4) / O(3)"
     - **Lie algebra:** `A3`
     - **Dimension:** $2$
-    - **Ambient Index:** $1$
-    - **Basis Rank:** $3$
+    - **Ambient index:** $1$
+    - **Basis rank:** $3$
     - **Eigenvalues:** $21$ (mult: 1), $-6$ (mult: 2)
 
     ??? note "Spectrum and connection exponents"
@@ -1975,8 +1975,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(4,5) / O(1)+O(3)"
     - **Lie algebra:** `A4`
     - **Dimension:** $2$
-    - **Ambient Index:** $1$
-    - **Basis Rank:** $3$
+    - **Ambient index:** $1$
+    - **Basis rank:** $3$
     - **Eigenvalues:** $21$ (mult: 1), $-6$ (mult: 2)
 
     ??? note "Spectrum and connection exponents"
@@ -2018,8 +2018,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(4,5) / O(2)+O(2)"
     - **Lie algebra:** `A4`
     - **Dimension:** $2$
-    - **Ambient Index:** $1$
-    - **Basis Rank:** $3$
+    - **Ambient index:** $1$
+    - **Basis rank:** $3$
     - **Eigenvalues:** $12$ (mult: 1), $-4$ (mult: 2)
 
     ??? note "Spectrum and connection exponents"
@@ -2073,8 +2073,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(3,4) / O(1)+O(1)"
     - **Lie algebra:** `A3`
     - **Dimension:** $1$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $2$
+    - **Ambient index:** $2$
+    - **Basis rank:** $2$
     - **Eigenvalues:** $-2$ (mult: 1), $2$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -2115,8 +2115,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(4,5) / O(1)+O(1)+O(1)"
     - **Lie algebra:** `A4`
     - **Dimension:** $1$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $2$
+    - **Ambient index:** $2$
+    - **Basis rank:** $2$
     - **Eigenvalues:** $-2$ (mult: 1), $2$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -2158,8 +2158,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(2,4) / O(1)+O(1)+O(1)"
     - **Lie algebra:** `A3`
     - **Dimension:** $1$
-    - **Ambient Index:** $1$
-    - **Basis Rank:** $2$
+    - **Ambient index:** $1$
+    - **Basis rank:** $2$
     - **Eigenvalues:** $-2$ (mult: 1), $2$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -2200,8 +2200,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(3,4) / O(1)+O(2)"
     - **Lie algebra:** `A3`
     - **Dimension:** $1$
-    - **Ambient Index:** $1$
-    - **Basis Rank:** $2$
+    - **Ambient index:** $1$
+    - **Basis rank:** $2$
     - **Eigenvalues:** $-2$ (mult: 1), $2$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -2242,8 +2242,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(4,5) / O(1)+O(1)+O(2)"
     - **Lie algebra:** `A4`
     - **Dimension:** $1$
-    - **Ambient Index:** $1$
-    - **Basis Rank:** $2$
+    - **Ambient index:** $1$
+    - **Basis rank:** $2$
     - **Eigenvalues:** $-2$ (mult: 1), $2$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"
@@ -2293,8 +2293,8 @@ card's dimension is `k(n-k)` minus the number of rows, and its ambient index is
 ??? example "Gr(3,4) / O(1)+O(1)+O(1)"
     - **Lie algebra:** `A3`
     - **Dimension:** $0$
-    - **Ambient Index:** $1$
-    - **Basis Rank:** $1$
+    - **Ambient index:** $1$
+    - **Basis rank:** $1$
     - **Eigenvalues:** $0$ (mult: 1)
 
     ??? note "Spectrum and connection exponents"

@@ -33,10 +33,10 @@ Full Hodge polynomial: \(P_X(t)=2\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda - 2; multiplicity per root 1
-    factor 2: lambda + 2; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z - 2\) | 1 |
+    | 2 | \(z + 2\) | 1 |
 
 **Hodge data:** Hirzebruch–Riemann–Roch and Koszul calculations, checked at two exact torus points.
 
@@ -65,10 +65,10 @@ Full Hodge polynomial: \(P_X(t)=2\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda - 2; multiplicity per root 1
-    factor 2: lambda + 2; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z - 2\) | 1 |
+    | 2 | \(z + 2\) | 1 |
 
 **Hodge data:** Hirzebruch–Riemann–Roch and Koszul calculations, checked at two exact torus points.
 
@@ -97,10 +97,10 @@ Full Hodge polynomial: \(P_X(t)=2\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda - 2; multiplicity per root 1
-    factor 2: lambda + 2; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z - 2\) | 1 |
+    | 2 | \(z + 2\) | 1 |
 
 **Hodge data:** Hirzebruch–Riemann–Roch and Koszul calculations, checked at two exact torus points.
 
@@ -129,10 +129,10 @@ Full Hodge polynomial: \(P_X(t)=2\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda - 2; multiplicity per root 1
-    factor 2: lambda + 2; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z - 2\) | 1 |
+    | 2 | \(z + 2\) | 1 |
 
 **Hodge data:** Hirzebruch–Riemann–Roch and Koszul calculations, checked at two exact torus points.
 
@@ -161,10 +161,10 @@ Full Hodge polynomial: \(P_X(t)=2\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda - 2; multiplicity per root 1
-    factor 2: lambda + 2; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z - 2\) | 1 |
+    | 2 | \(z + 2\) | 1 |
 
 **Hodge data:** Hirzebruch–Riemann–Roch and Koszul calculations, checked at two exact torus points.
 
@@ -193,10 +193,10 @@ Full Hodge polynomial: \(P_X(t)=2\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda - 2; multiplicity per root 1
-    factor 2: lambda + 2; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z - 2\) | 1 |
+    | 2 | \(z + 2\) | 1 |
 
 
 <span id="c427c3fda1be"></span>
@@ -223,9 +223,9 @@ Full Hodge polynomial: \(P_X(t)=1\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z\) | 1 |
 
 **Hodge data:** Hirzebruch–Riemann–Roch and Koszul calculations, checked at two exact torus points.
 

@@ -13,7 +13,7 @@ Source identifier: **HLM-27**; see [CKP and HLM terminology](../sources.md). [Ge
 **Construction:** Complete intersection of codimension 1. **Dimension:** 4. **Index:** 1. **h(1,1):** 2.
 
 
-[Catalogue](../index.md) · [4-folds](../fourfolds.md)
+[Catalogue](../index.md) · [Fourfolds](../fourfolds.md)
 
 
 

@@ -9,8 +9,8 @@ enumerative geometry, with a focus on quantum cohomology of flag and toric varie
 
 ## Project leaders
 
-- Dr. Ludmil Katzarkov
-- Dr. Maxim Kontsevich
+- Ludmil Katzarkov
+- Maxim Kontsevich
 
 ## Contributors
 

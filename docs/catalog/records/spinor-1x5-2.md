@@ -1,12 +1,12 @@
 ---
 title: "Five hyperplanes and a quadric in the spinor tenfold"
 description: "Exact inputs, quantum multiplication, connection exponents and atomic Hodge invariants for Five hyperplanes and a quadric in the spinor tenfold."
-keywords: ["Five hyperplanes and a quadric in the spinor tenfold", "spinor tenfold", "orthogonal Grassmannian", "five hyperplanes", "quadric section", "D5", "fourfold", "dimension 4", "Fano", "index one", "irrationality", "very general", "regularized exponent multiset", "Hodge polynomial", "atomic invariants", "quantum cohomology"]
+keywords: ["Five hyperplanes and a quadric in the spinor tenfold", "spinor tenfold", "orthogonal Grassmannian", "five hyperplanes", "quadric section", "D5", "fourfold", "dimension 4", "Fano", "index one", "irrationality", "very general", "regularized exponent multiset", "Hodge polynomial", "atomic invariants", "quantum cohomology", "repeated exponents"]
 ---
 
 # Five hyperplanes and a quadric in the spinor tenfold
 
-[Universal catalogue](../index.md) · [Fourfolds](../fourfolds.md) · [Exact data](../../data/flag-fourfolds.json)
+[Catalogue](../index.md) · [Fourfolds](../fourfolds.md) · [Exact data](../../data/flag-fourfolds.json)
 
 Let \(S=\operatorname{OGr}_+(5,10)\subset\mathbb P^{15}\) be a connected component of the maximal orthogonal Grassmannian, in its half-spinor embedding. A smooth zero locus of \(\mathcal O_S(1)^{\oplus5}\oplus\mathcal O_S(2)\) is a fourfold with Picard rank one and \(-K_X=h\). **A very general smooth member is irrational.**
 

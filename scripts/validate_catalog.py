@@ -20,8 +20,8 @@ CARD_RE = re.compile(r'^\?\?\? example "([^"]+)"', re.MULTILINE)
 ANCHOR_RE = re.compile(r'<span\s+id="([^"]+)"\s*>', re.IGNORECASE)
 FIELD_RE = {
     "dimension": re.compile(r'^\s*- \*\*Dimension:\*\*\s*[\$`]?(-?\d+)[\$`]?\s*$', re.MULTILINE),
-    "index": re.compile(r'^\s*- \*\*(?:Ambient Index|Fano Index):\*\*\s*[\$`]?(-?\d+)[\$`]?\s*$', re.MULTILINE),
-    "rank": re.compile(r'^\s*- \*\*Basis Rank:\*\*\s*[\$`]?(\d+)[\$`]?\s*$', re.MULTILINE),
+    "index": re.compile(r'^\s*- \*\*(?:Ambient [Ii]ndex|Fano [Ii]ndex):\*\*\s*[\$`]?(-?\d+)[\$`]?\s*$', re.MULTILINE),
+    "rank": re.compile(r'^\s*- \*\*Basis [Rr]ank:\*\*\s*[\$`]?(\d+)[\$`]?\s*$', re.MULTILINE),
 }
 MATRIX_RE = re.compile(r"\\begin\{bmatrix\}(.*?)\\end\{bmatrix\}", re.DOTALL)
 LINK_RE = re.compile(r'\]\(([^)#]+)?#([^ )]+)\)')
@@ -132,7 +132,7 @@ def validate() -> list[str]:
             type_match = re.search(r'Realization type:\*?\s*([^\n]+)', card.text)
             if type_match and not type_match.group(1).strip(' `*_:.'):
                 errors.append(f'{prefix}: empty realization type')
-            if 'Catalog only' in card.text and 'Lie algebra:' in card.text:
+            if 'Catalogue only' in card.text and 'Lie algebra:' in card.text:
                 errors.append(f'{prefix}: catalog-only entry must not advertise an ambient space')
             if card.title in FANOGRAPHY_INPUTS:
                 expected = FANOGRAPHY_INPUTS[card.title]
@@ -180,14 +180,14 @@ def validate() -> list[str]:
             if values.get('index', 0) <= 0:
                 errors.append(f'{prefix}: Fano Index must be positive')
             if values.get('rank', 0) <= 0:
-                errors.append(f'{prefix}: Basis Rank must be positive')
+                errors.append(f'{prefix}: Basis rank must be positive')
         shape = matrix_shape(card)
         if shape is not None:
             rows, cols = shape
             if rows != cols:
                 errors.append(f'{prefix}: quantum matrix is not square ({rows}x{cols})')
             if 'rank' in values and rows != values['rank']:
-                errors.append(f'{prefix}: Basis Rank {values["rank"]} disagrees with matrix size {rows}')
+                errors.append(f'{prefix}: Basis rank {values["rank"]} disagrees with matrix size {rows}')
 
     # Validate every intra-catalog anchor link points to an existing anchor.
     for path in files:

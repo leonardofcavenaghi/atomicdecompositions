@@ -13,7 +13,7 @@ keywords: ["dimension 5", "fivefold", "Projective complete intersection", "Fano"
 **Construction:** Projective complete intersection. **Dimension:** 5. **Index:** 2. **h(1,1):** 1.
 
 
-[Catalogue](../index.md) · [5-folds](../fivefolds.md)
+[Catalogue](../index.md) · [Fivefolds](../fivefolds.md)
 
 
 
@@ -43,7 +43,7 @@ Repeated entries retain their multiplicity.
 
 [Exact matrix, ordered basis and grading](../../data/toric-fivefolds.json) · [Hodge data and atomic invariants](../invariants-fivefolds.md#pci5-5). The full atomic interpretation uses the Hodge-space and curve hypotheses stated there.
 
-## Construction and Hodge data
+## Geometry and Hodge diamond
 
 A smooth complete intersection of multidegree $(5)$ in $\mathbb P^{6}$.
 Adjunction gives $-K_X=2H$.
@@ -65,7 +65,7 @@ Independent K-theory check: $(\chi(\mathcal O_X),\chi(\Omega_X^1),\chi(\Omega_X^
 chern_numbers = {'c1_5': 160, 'c1_3_c2': 440, 'c1_c2_2': 1210, 'c1_2_c3': -400, 'c2_c3': -1100, 'c1_c4': 1350, 'c5': -3270}
 ```
 
-### Exact software inputs
+### Exact toric inputs
 
 Ray order and zero-based cone indices must be preserved; K consists of full ray-coefficient rows.
 
@@ -87,7 +87,7 @@ novikov_divisors = [[1, 0, 0, 0, 0, 0, 0]]
 h2_basis = [[1, 1, 1, 1, 1, 1, 1]]
 ```
 
-### Computed quantum multiplication
+### Quantum multiplication by $c_1(X)$
 
 Write $A(\mathbf y)=c_1(X)\star$ and use the ordered basis $e_0,\ldots,e_{5}$ below. Columns are images: $A(\mathbf y)e_j=\sum_i A_{ij}(\mathbf y)e_i$.
 
@@ -103,7 +103,7 @@ $$
 
 **Exact matrix:**  every nonzero entry is listed below; all omitted entries are zero. Indices are zero based. No Novikov specialization has been made in this table.
 
-| Row $i$ | Column $j$ | $A_{ij}(\mathbf y)$ |
+| $i$ | $j$ | $A_{ij}(\mathbf y)$ |
 |---|---|---|
 | 0 | 1 | $240 y_{1}$ |
 | 0 | 3 | $422400 y_{1}^{2}$ |

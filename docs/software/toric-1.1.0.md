@@ -2,7 +2,7 @@
 description: Compute toric GW invariants, ambient quantum multiplication and supported Hodge data through Python, CLI and the local interface.
 ---
 
-# How to use version 1.1.0.dev1 toric software
+# How to use toric software 1.1.0.dev1
 
 This guide describes the development version `1.1.0.dev1`. Install the complete bundle as described in [Installation](../installation.md). The toric engine imports shared `gwflags` infrastructure; `gwtoric/` alone is not a complete distribution.
 
@@ -115,7 +115,4 @@ Ambient toric Hodge diamonds come from the fan. Full CI Hodge support is limited
 - Leave insertions empty for an unmarked invariant; `one` means one marked unit insertion.
 - Inspect warnings about truncation or Mori assumptions before treating a matrix as complete.
 
-See [Notation and compatibility](notation.md) and [Changes](changes.md).
-
-
-See [Input/output conventions](input-output.md) for result formats and [Version comparison](launch-2026-11.md) for the differences between distributions.
+See [Notation and compatibility](notation.md), [Version differences](changes.md), [Input/output conventions](input-output.md) for result formats and [Version comparison](launch-2026-11.md) for the differences between distributions.

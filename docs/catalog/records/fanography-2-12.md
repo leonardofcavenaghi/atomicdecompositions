@@ -1,7 +1,7 @@
 ---
 title: "Fanography 2-12"
 description: "Exact inputs, ordered basis, quantum multiplication and connection exponents for Fanography 2-12."
-keywords: ["Fanography 2-12", "Fano variety 2-12", "dimension 3", "threefold", "Fano threefold", "Fanography", "Complete intersection of codimension 3", "Fano", "quantum cohomology", "Gromov-Witten", "Hodge diamond", "quantum multiplication", "connection exponents", "product of projective spaces", "regularized exponent multiset"]
+keywords: ["Fanography 2-12", "Fano variety 2-12", "dimension 3", "threefold", "Fano threefold", "Fanography", "Complete intersection of codimension 3", "Fano", "quantum cohomology", "Gromov-Witten", "Hodge diamond", "quantum multiplication", "connection exponents", "product of projective spaces", "regularized exponent multiset", "repeated exponents"]
 ---
 
 # Fanography 2-12 — complete intersection in \(\mathbb P^{3}\times \mathbb P^{3}\)
@@ -12,7 +12,7 @@ keywords: ["Fanography 2-12", "Fano variety 2-12", "dimension 3", "threefold", "
 
 **Construction:** Complete intersection of codimension 3. **Dimension:** 3. **Index:** 1. **h(1,1):** 2.
 
-[Catalogue](../index.md) · [3-folds](../threefolds.md) · [Fanography reference](../fanography.md)
+[Catalogue](../index.md) · [Threefolds](../threefolds.md) · [Fanography reference](../fanography.md)
 
 ## Spectrum and connection exponents
 
@@ -42,7 +42,7 @@ Repeated entries retain their multiplicity.
 
 ## Geometry and Hodge diamond
 
-**Positivity:** nef (globally generated) defining divisors and positive anticanonical degree on every torus-invariant wall.
+**Positivity:** ample defining divisors and positive anticanonical degree on every torus-invariant wall.
 $\dim X=3$, $\dim Y=6$, codimension $3$, recorded index $1$, $(-K_X)^3=20$, $e(X)=0$.
 
 $$
@@ -73,7 +73,7 @@ eval_y = {'y1': 2, 'y2': 3}
 ['1', 'x1', 'x0', 'x1^2', 'x0^2', 'x1^3']
 ```
 
-Curve enumeration: positive; 13 classes including zero.
+Curve enumeration: positive; 13 curve classes including zero.
 
 ### Quantum multiplication by $c_1(X)$
 

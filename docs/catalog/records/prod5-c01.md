@@ -13,7 +13,7 @@ keywords: ["dimension 5", "fivefold", "Complete intersection in a product of pro
 **Construction:** Complete intersection in a product of projective spaces. **Dimension:** 5. **Index:** 1. **h(1,1):** 3.
 
 
-[Catalogue](../index.md) · [5-folds](../fivefolds.md)
+[Catalogue](../index.md) · [Fivefolds](../fivefolds.md)
 
 
 
@@ -43,7 +43,7 @@ Repeated entries retain their multiplicity.
 
 [Exact matrix, ordered basis and grading](../../data/toric-fivefolds.json) · [Hodge data and atomic invariants](../invariants-fivefolds.md#prod5-c01). The full atomic interpretation uses the Hodge-space and curve hypotheses stated there.
 
-## Construction and Hodge data
+## Geometry and Hodge diamond
 
 A smooth complete intersection in $Y=\mathbb P^{2}\times\mathbb P^{2}\times\mathbb P^{2}$; the rows below are the defining multidegrees in the displayed factor order.
 
@@ -71,7 +71,7 @@ Independent K-theory check: $(\chi(\mathcal O_X),\chi(\Omega_X^1),\chi(\Omega_X^
 chern_numbers = {'c1_5': 180, 'c1_3_c2': 396, 'c1_c2_2': 882, 'c1_2_c3': -144, 'c2_c3': -306, 'c1_c4': 666, 'c5': -1170}
 ```
 
-### Exact software inputs
+### Exact toric inputs
 
 Ray order and zero-based cone indices must be preserved; K consists of full ray-coefficient rows.
 
@@ -101,7 +101,7 @@ novikov_divisors = [[0, 0, 0, 0, 0, 0, 1, 0, 0], [0, 0, 0, 1, 0, 0, 0, 0, 0], [1
 h2_basis = [[1, 1, 1, 0, 0, 0, 0, 0, 0], [0, 0, 0, 1, 1, 1, 0, 0, 0], [0, 0, 0, 0, 0, 0, 1, 1, 1]]
 ```
 
-### Computed quantum multiplication
+### Quantum multiplication by $c_1(X)$
 
 Write $A(\mathbf y)=c_1(X)\star$ and use the ordered basis $e_0,\ldots,e_{19}$ below. Columns are images: $A(\mathbf y)e_j=\sum_i A_{ij}(\mathbf y)e_i$.
 
@@ -117,7 +117,7 @@ $$
 
 **Exact matrix:**  every nonzero entry is listed below; all omitted entries are zero. Indices are zero based. No Novikov specialization has been made in this table.
 
-| Row $i$ | Column $j$ | $A_{ij}(\mathbf y)$ |
+| $i$ | $j$ | $A_{ij}(\mathbf y)$ |
 |---|---|---|
 | 0 | 1 | $4 y_{1}^{2} + 40 y_{1} y_{2} + 40 y_{1} y_{3}$ |
 | 0 | 2 | $40 y_{1} y_{2} + 4 y_{2}^{2} + 40 y_{2} y_{3}$ |

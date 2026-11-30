@@ -1,9 +1,9 @@
 ---
-description: Catalog for the GEOATOMS catalog and gwflags software.
+description: Catalogue for the GEOATOMS catalogue and gwflags software.
 search:
   exclude: true
 ---
 
-# Catalog
+# Catalogue
 
 See the [documentation](../catalog/index.md).

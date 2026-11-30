@@ -1,5 +1,5 @@
 ---
-description: Using gwflags for the GEOATOMS catalog and gwflags software.
+description: Using gwflags for the GEOATOMS catalogue and gwflags software.
 search:
   exclude: true
 ---

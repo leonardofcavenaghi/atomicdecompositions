@@ -1,5 +1,5 @@
 ---
-description: Methods and validation for the GEOATOMS catalog and gwflags software.
+description: Methods and validation for the GEOATOMS catalogue and gwflags software.
 search:
   exclude: true
 ---

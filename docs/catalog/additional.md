@@ -8,7 +8,7 @@ These entries include orthogonal, symplectic, exceptional and partial flag varie
 
 For a worked full-flag example, see [Fl(1,2,3)](flag_varieties.md#afl123).
 
-Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, with every Novikov variable set to $1$. Columns are inputs and rows are outputs. The ordered basis below uses reduced Schubert words; `()` is the unit. Basis indices in the download are zero-based.
+Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, with every Novikov variable set to $1$. Columns are inputs and rows are outputs. The ordered basis below uses reduced Schubert words; `()` is the unit. Basis indices in the download are zero-based. Novikov variables keep the ambient node labels of the original dataset, so a parameter is named after its kept root (for example `y3` for $LG(3,6)$); see the [notation key](notation.md).
 
 [Download all symbolic matrices, bases, gradings and curve classes](../data/localization-results.json) or browse [Download matrices and inputs](computed.md). See the [flag software guide](../software/flags-1.0.6.md) for input conventions.
 
@@ -39,8 +39,8 @@ Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, w
     - **Kept simple roots:** `1,4`
     - **Bundle K:** empty (the flag variety itself)
     - **Dimension:** $7$
-    - **Ambient Index:** $4$
-    - **Basis Rank:** $20$
+    - **Ambient index:** $4$
+    - **Basis rank:** $20$
 
     ??? note "Spectrum and connection exponents"
 
@@ -105,8 +105,8 @@ Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, w
     - **Kept simple roots:** `1,4`
     - **Bundle K:** `1,1;1,1`
     - **Dimension:** $5$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $12$
+    - **Ambient index:** $2$
+    - **Basis rank:** $12$
 
     ??? note "Spectrum and connection exponents"
 
@@ -165,8 +165,8 @@ Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, w
     - **Kept simple roots:** `1`
     - **Bundle K:** empty (the flag variety itself)
     - **Dimension:** $5$
-    - **Ambient Index:** $5$
-    - **Basis Rank:** $6$
+    - **Ambient index:** $5$
+    - **Basis rank:** $6$
 
     ??? note "Spectrum and connection exponents"
 
@@ -219,8 +219,8 @@ Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, w
     - **Kept simple roots:** `2`
     - **Bundle K:** empty (the flag variety itself)
     - **Dimension:** $5$
-    - **Ambient Index:** $3$
-    - **Basis Rank:** $6$
+    - **Ambient index:** $3$
+    - **Basis rank:** $6$
 
     ??? note "Spectrum and connection exponents"
 
@@ -271,8 +271,8 @@ Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, w
     - **Kept simple roots:** `3`
     - **Bundle K:** `1`
     - **Dimension:** $5$
-    - **Ambient Index:** $3$
-    - **Basis Rank:** $6$
+    - **Ambient index:** $3$
+    - **Basis rank:** $6$
 
     ??? note "Spectrum and connection exponents"
 
@@ -323,8 +323,8 @@ Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, w
     - **Kept simple roots:** `3`
     - **Bundle K:** `2`
     - **Dimension:** $5$
-    - **Ambient Index:** $4$
-    - **Basis Rank:** $6$
+    - **Ambient index:** $4$
+    - **Basis rank:** $6$
 
     ??? note "Spectrum and connection exponents"
 
@@ -381,8 +381,8 @@ Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, w
     - **Kept simple roots:** `3`
     - **Bundle K:** `3`
     - **Dimension:** $5$
-    - **Ambient Index:** $3$
-    - **Basis Rank:** $6$
+    - **Ambient index:** $3$
+    - **Basis rank:** $6$
 
     ??? note "Spectrum and connection exponents"
 
@@ -435,8 +435,8 @@ Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, w
     - **Kept simple roots:** `3`
     - **Bundle K:** `4`
     - **Dimension:** $5$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $6$
+    - **Ambient index:** $2$
+    - **Basis rank:** $6$
 
     ??? note "Spectrum and connection exponents"
 
@@ -491,8 +491,8 @@ Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, w
     - **Kept simple roots:** `1,2`
     - **Bundle K:** `0,1;0,2;1,0`
     - **Dimension:** $4$
-    - **Ambient Index:** $1$
-    - **Basis Rank:** $9$
+    - **Ambient index:** $1$
+    - **Basis rank:** $9$
 
     ??? note "Spectrum and connection exponents"
 
@@ -552,8 +552,8 @@ Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, w
     - **Kept simple roots:** `1,3`
     - **Bundle K:** `1,1`
     - **Dimension:** $4$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $9$
+    - **Ambient index:** $2$
+    - **Basis rank:** $9$
 
     ??? note "Spectrum and connection exponents"
 
@@ -609,8 +609,8 @@ Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, w
     - **Kept simple roots:** `2`
     - **Bundle K:** `1`
     - **Dimension:** $4$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $5$
+    - **Ambient index:** $2$
+    - **Basis rank:** $5$
 
     ??? note "Spectrum and connection exponents"
 
@@ -662,8 +662,8 @@ Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, w
     - **Kept simple roots:** `3`
     - **Bundle K:** `1;1`
     - **Dimension:** $4$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $5$
+    - **Ambient index:** $2$
+    - **Basis rank:** $5$
 
     ??? note "Spectrum and connection exponents"
 
@@ -717,8 +717,8 @@ Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, w
     - **Kept simple roots:** `3`
     - **Bundle K:** `2;2`
     - **Dimension:** $4$
-    - **Ambient Index:** $2$
-    - **Basis Rank:** $5$
+    - **Ambient index:** $2$
+    - **Basis rank:** $5$
 
     ??? note "Spectrum and connection exponents"
 
@@ -772,8 +772,8 @@ Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, w
     - **Kept simple roots:** `1,2`
     - **Bundle K:** `1,1`
     - **Dimension:** $3$
-    - **Ambient Index:** $1$
-    - **Basis Rank:** $6$
+    - **Ambient index:** $1$
+    - **Basis rank:** $6$
 
     ??? note "Spectrum and connection exponents"
 
@@ -826,8 +826,8 @@ Matrices represent multiplication by $c_1(TX)$ on the returned ambient sector, w
     - **Kept simple roots:** `1,3`
     - **Bundle K:** `1,1;1,1`
     - **Dimension:** $3$
-    - **Ambient Index:** $1$
-    - **Basis Rank:** $6$
+    - **Ambient index:** $1$
+    - **Basis rank:** $6$
 
     ??? note "Spectrum and connection exponents"
 

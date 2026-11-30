@@ -7,5 +7,5 @@ search:
 # Mathematical notes
 
 See [Localization on flag varieties](methodology.md) for the mathematical scope and
-verification procedures, and the [catalog](catalog/index.md) for the current
+verification procedures, and the [catalogue](catalog/index.md) for the current
 matrices and their inputs.

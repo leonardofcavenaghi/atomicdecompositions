@@ -2,7 +2,7 @@
 description: Use version 1.1.0.dev1 flag engine through Python, the command line, the standalone flag interface and the enhanced combined workspace.
 ---
 
-# How to use version 1.1.0.dev1 flag software
+# How to use flag software 1.1.0.dev1
 
 This guide describes the development version `1.1.0.dev1`. It is distributed as a development source bundle. The individual flag distribution contains the flag engine and its shared execution dependencies. Install that source bundle, or select the combined distribution for the enhanced `/flag/` workspace. Copying only `gwflags/` omits required shared modules.
 
@@ -117,6 +117,10 @@ The standalone CLI does not expose the combined application's Hodge and saved-an
 
 The original convexity and positive curve-bound conditions remain in force. Changing an input format or a Novikov name does not establish smoothness, an effective cone or ambient completeness.
 
+## Checkpoint format compatibility
+
+This version includes the 7f167e1 execution update: faster unmarked shape generation preserves the tested legacy ordering, and large partial-sum fractions are saved as exact tagged hexadecimal integers. Once new tagged values have been written, resume with this updated build; older readers do not understand them.
+
 ## Troubleshooting
 
 - Keep the workspace directory between runs if you want to resume calculations.
@@ -125,11 +129,4 @@ The original convexity and positive curve-bound conditions remain in force. Chan
 - Read the reported Hodge support error rather than inferring that every accepted GW bundle supports Hodge reconstruction.
 - Use a separate environment from the preserved original flag distribution: both install the package name `gwflags`.
 
-See [Notation and compatibility](notation.md) and [Changes](changes.md).
-
-
-## Checkpoint format compatibility
-
-This version includes the 7f167e1 execution update: faster unmarked shape generation preserves the tested legacy ordering, and large partial-sum fractions are saved as exact tagged hexadecimal integers. Once new tagged values have been written, resume with this updated build; older readers do not understand them.
-
-See [Input/output conventions](input-output.md) for result formats and [Version comparison](launch-2026-11.md) for the differences between distributions.
+See [Notation and compatibility](notation.md), [Version differences](changes.md), [Input/output conventions](input-output.md) for result formats and [Version comparison](launch-2026-11.md) for the differences between distributions.

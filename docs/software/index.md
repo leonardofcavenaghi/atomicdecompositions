@@ -4,7 +4,7 @@ description: Choose the combined flag and toric application or an individual dis
 
 # Choose the software
 
-Use the combined application to access flag and toric workspaces from one launcher. Separate launch modes remain available for users who need one geometry, and the original flag snapshot remains preserved.
+The combined application opens the flag and toric workspaces from one launcher. Each engine is also distributed on its own, and we keep the original v1.0.5 release for reproducing older computations.
 
 Flag 1.0.6.dev0 and flag, toric and combined 1.1.0.dev1 are development distributions. The stable flag release remains v1.0.5.
 
@@ -20,8 +20,8 @@ The individual 1.1.0.dev1 distributions include shared flag and toric infrastruc
 
 For a comparison of capabilities, read [Version comparison](launch-2026-11.md), [Input/output conventions](input-output.md), and [Validation and reproducibility](launch-plan.md).
 
-Start with [Installation](../installation.md). Read [Notation](notation.md) for parameter names, [Version differences](changes.md) for the behavior changes, and [Releases](../releases.md) for the preserved stable download.
+Start with [Installation](../installation.md). Read [Notation](notation.md) for parameter names, [Version differences](changes.md) for the behavior changes, and [Release notes](../releases.md) for the preserved stable download.
 
-Existing catalog matrices retain their original ambient-node parameter names. Select the ambient compatibility convention to reproduce them; their coordinate conventions remain unchanged.
+Existing catalogue matrices retain their original ambient-node parameter names. Select the ambient compatibility convention to reproduce them; their coordinate conventions remain unchanged.
 
 See also the companion Julia/OSCAR package [GKMtools.jl](gkmtools.md).

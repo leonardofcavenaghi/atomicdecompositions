@@ -49,10 +49,10 @@ Full Hodge polynomial: \(P_X(t)=4\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda + 4; multiplicity per root 1
-    factor 2: lambda**3 - 8*lambda**2 - 56*lambda - 76; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z + 4\) | 1 |
+    | 2 | \(z^{3} - 8 z^{2} - 56 z - 76\) | 1 |
 
 **Hodge data:** Mukai genus-twelve prime Fano threefold V22; characteristic numbers checked at two torus points.
 
@@ -81,10 +81,10 @@ Full Hodge polynomial: \(P_X(t)=7t + 4 + 7t^{-1}\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda + 5; multiplicity per root 2
-    factor 2: lambda**2 - 24*lambda - 144; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z + 5\) | 2 |
+    | 2 | \(z^{2} - 24 z - 144\) | 1 |
 
 **Hodge data:** Hirzebruch–Riemann–Roch and Koszul calculations, checked at two exact torus points.
 
@@ -114,11 +114,11 @@ Full Hodge polynomial: \(P_X(t)=5t + 4 + 5t^{-1}\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda - 23; multiplicity per root 1
-    factor 2: lambda + 5; multiplicity per root 1
-    factor 3: lambda + 4; multiplicity per root 2
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z - 23\) | 1 |
+    | 2 | \(z + 5\) | 1 |
+    | 3 | \(z + 4\) | 2 |
 
 **Hodge data:** Hirzebruch–Riemann–Roch and Koszul calculations, checked at two exact torus points.
 
@@ -147,10 +147,10 @@ Full Hodge polynomial: \(P_X(t)=3t + 4 + 3t^{-1}\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda + 4; multiplicity per root 2
-    factor 2: lambda**2 - 16*lambda - 64; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z + 4\) | 2 |
+    | 2 | \(z^{2} - 16 z - 64\) | 1 |
 
 **Hodge data:** Hirzebruch–Riemann–Roch and Koszul calculations, checked at two exact torus points.
 
@@ -179,10 +179,10 @@ Full Hodge polynomial: \(P_X(t)=2t + 4 + 2t^{-1}\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda + 3; multiplicity per root 2
-    factor 2: lambda**2 - 12*lambda - 72; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z + 3\) | 2 |
+    | 2 | \(z^{2} - 12 z - 72\) | 1 |
 
 **Hodge data:** Hirzebruch–Riemann–Roch and Koszul calculations, checked at two exact torus points.
 
@@ -211,10 +211,10 @@ Full Hodge polynomial: \(P_X(t)=6\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**2 - 6*lambda - 23; multiplicity per root 1
-    factor 2: lambda**4 + 6*lambda**3 + 35*lambda**2 + 78*lambda + 61; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{2} - 6 z - 23\) | 1 |
+    | 2 | \(z^{4} + 6 z^{3} + 35 z^{2} + 78 z + 61\) | 1 |
 
 **Hodge data:** Hirzebruch–Riemann–Roch and Koszul calculations, checked at two exact torus points.
 
@@ -242,9 +242,9 @@ Full Hodge polynomial: \(P_X(t)=6\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**6 - 60*lambda**4 - 1392*lambda**2 - 8000; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{6} - 60 z^{4} - 1392 z^{2} - 8000\) | 1 |
 
 **Hodge data:** Full rational Schubert basis of the untwisted homogeneous space.
 
@@ -275,12 +275,12 @@ Full Hodge polynomial: \(P_X(t)=6\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda - 5; multiplicity per root 1
-    factor 2: lambda - 1; multiplicity per root 1
-    factor 3: lambda**2 - lambda + 7; multiplicity per root 1
-    factor 4: lambda**2 + 7*lambda + 19; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z - 5\) | 1 |
+    | 2 | \(z - 1\) | 1 |
+    | 3 | \(z^{2} - z + 7\) | 1 |
+    | 4 | \(z^{2} + 7 z + 19\) | 1 |
 
 **Hodge data:** Full rational Schubert basis of the untwisted homogeneous space.
 
@@ -308,9 +308,9 @@ Full Hodge polynomial: \(P_X(t)=8\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**8 + 10*lambda**7 - 127*lambda**6 - 2920*lambda**5 - 33342*lambda**4 - 234470*lambda**3 - 670544*lambda**2 - 309240*lambda + 353425; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{8} + 10 z^{7} - 127 z^{6} - 2920 z^{5} - 33342 z^{4} - 234470 z^{3} - 670544 z^{2} - 309240 z + 353425\) | 1 |
 
 **Hodge data:** Hirzebruch–Riemann–Roch and Koszul calculations, checked at two exact torus points.
 
@@ -338,9 +338,9 @@ Full Hodge polynomial: \(P_X(t)=8\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**8 - 160*lambda**6 + 5632*lambda**4 - 61440*lambda**2 + 147456; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{8} - 160 z^{6} + 5632 z^{4} - 61440 z^{2} + 147456\) | 1 |
 
 **Hodge data:** Full rational Schubert basis of the untwisted homogeneous space.
 
@@ -385,10 +385,10 @@ Full Hodge polynomial: \(P_X(t)=3t + 6 + 3t^{-1}\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda + 5; multiplicity per root 2
-    factor 2: lambda**4 - 816*lambda**2 - 11520*lambda - 37824; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z + 5\) | 2 |
+    | 2 | \(z^{4} - 816 z^{2} - 11520 z - 37824\) | 1 |
 
 **Hodge data:** Hirzebruch–Riemann–Roch and Koszul calculations, checked at two exact torus points.
 
@@ -417,10 +417,10 @@ Full Hodge polynomial: \(P_X(t)=4\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda; multiplicity per root 1
-    factor 2: lambda**3 - 108; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z\) | 1 |
+    | 2 | \(z^{3} - 108\) | 1 |
 
 **Hodge data:** Hirzebruch–Riemann–Roch and Koszul calculations, checked at two exact torus points.
 
@@ -450,11 +450,11 @@ Full Hodge polynomial: \(P_X(t)=2t + 4 + 2t^{-1}\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda - 8; multiplicity per root 1
-    factor 2: lambda + 8; multiplicity per root 1
-    factor 3: lambda; multiplicity per root 2
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z - 8\) | 1 |
+    | 2 | \(z + 8\) | 1 |
+    | 3 | \(z\) | 2 |
 
 **Hodge data:** Hirzebruch–Riemann–Roch and Koszul calculations, checked at two exact torus points.
 
@@ -483,10 +483,10 @@ Full Hodge polynomial: \(P_X(t)=20t + 4 + 20t^{-1}\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda - 96; multiplicity per root 1
-    factor 2: lambda + 12; multiplicity per root 3
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z - 96\) | 1 |
+    | 2 | \(z + 12\) | 3 |
 
 **Hodge data:** Hirzebruch–Riemann–Roch and Koszul calculations, checked at two exact torus points.
 
@@ -514,9 +514,9 @@ Full Hodge polynomial: \(P_X(t)=4\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**4 - 44*lambda**2 - 16; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{4} - 44 z^{2} - 16\) | 1 |
 
 **Hodge data:** Hirzebruch–Riemann–Roch and Koszul calculations, checked at two exact torus points.
 
@@ -545,10 +545,10 @@ Full Hodge polynomial: \(P_X(t)=10t + 4 + 10t^{-1}\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda + 6; multiplicity per root 2
-    factor 2: lambda**2 - 32*lambda - 244; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z + 6\) | 2 |
+    | 2 | \(z^{2} - 32 z - 244\) | 1 |
 
 **Hodge data:** Hirzebruch–Riemann–Roch and Koszul calculations, checked at two exact torus points.
 
@@ -578,11 +578,11 @@ Full Hodge polynomial: \(P_X(t)=4\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda - 4; multiplicity per root 1
-    factor 2: lambda + 4; multiplicity per root 1
-    factor 3: lambda**2 + 16; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z - 4\) | 1 |
+    | 2 | \(z + 4\) | 1 |
+    | 3 | \(z^{2} + 16\) | 1 |
 
 **Hodge data:** Full rational Schubert basis of the untwisted homogeneous space.
 
@@ -610,9 +610,9 @@ Full Hodge polynomial: \(P_X(t)=4\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**4 - 44*lambda**2 - 16; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{4} - 44 z^{2} - 16\) | 1 |
 
 **Hodge data:** Hirzebruch–Riemann–Roch and Koszul calculations, checked at two exact torus points.
 
@@ -641,10 +641,10 @@ Full Hodge polynomial: \(P_X(t)=10t + 4 + 10t^{-1}\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda + 6; multiplicity per root 2
-    factor 2: lambda**2 - 32*lambda - 244; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z + 6\) | 2 |
+    | 2 | \(z^{2} - 32 z - 244\) | 1 |
 
 **Hodge data:** Hirzebruch–Riemann–Roch and Koszul calculations, checked at two exact torus points.
 
@@ -674,11 +674,11 @@ Full Hodge polynomial: \(P_X(t)=4\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda - 4; multiplicity per root 1
-    factor 2: lambda + 4; multiplicity per root 1
-    factor 3: lambda**2 + 16; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z - 4\) | 1 |
+    | 2 | \(z + 4\) | 1 |
+    | 3 | \(z^{2} + 16\) | 1 |
 
 **Hodge data:** Hirzebruch–Riemann–Roch and Koszul calculations, checked at two exact torus points.
 
@@ -707,10 +707,10 @@ Full Hodge polynomial: \(P_X(t)=4\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda; multiplicity per root 1
-    factor 2: lambda**3 - 108; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z\) | 1 |
+    | 2 | \(z^{3} - 108\) | 1 |
 
 **Hodge data:** Hirzebruch–Riemann–Roch and Koszul calculations, checked at two exact torus points.
 
@@ -739,10 +739,10 @@ Full Hodge polynomial: \(P_X(t)=5t + 4 + 5t^{-1}\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda; multiplicity per root 2
-    factor 2: lambda**2 - 108; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z\) | 2 |
+    | 2 | \(z^{2} - 108\) | 1 |
 
 **Hodge data:** Hirzebruch–Riemann–Roch and Koszul calculations, checked at two exact torus points.
 
@@ -771,16 +771,16 @@ Full Hodge polynomial: \(P_X(t)=30t + 4 + 30t^{-1}\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda - 232; multiplicity per root 1
-    factor 2: lambda + 24; multiplicity per root 3
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z - 232\) | 1 |
+    | 2 | \(z + 24\) | 3 |
 
 **Hodge data:** Hirzebruch–Riemann–Roch and Koszul calculations, checked at two exact torus points.
 
 <span id="ebd198ca1849"></span>
 
-## P3  Fano index 4
+## P3 (Fano index 4)
 
 [Construction, inputs and matrix](projective.md#p3fanoindex4)
 
@@ -804,11 +804,11 @@ Full Hodge polynomial: \(P_X(t)=4\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda - 4; multiplicity per root 1
-    factor 2: lambda + 4; multiplicity per root 1
-    factor 3: lambda**2 + 16; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z - 4\) | 1 |
+    | 2 | \(z + 4\) | 1 |
+    | 3 | \(z^{2} + 16\) | 1 |
 
 **Hodge data:** Full rational Schubert basis of the untwisted homogeneous space.
 
@@ -837,10 +837,10 @@ Full Hodge polynomial: \(P_X(t)=4\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda; multiplicity per root 1
-    factor 2: lambda**3 - 108; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z\) | 1 |
+    | 2 | \(z^{3} - 108\) | 1 |
 
 
 <span id="0743d9764a4a"></span>
@@ -868,10 +868,10 @@ Full Hodge polynomial: \(P_X(t)=5t + 4 + 5t^{-1}\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda; multiplicity per root 2
-    factor 2: lambda**2 - 108; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z\) | 2 |
+    | 2 | \(z^{2} - 108\) | 1 |
 
 
 <span id="1c4486700490"></span>
@@ -899,10 +899,10 @@ Full Hodge polynomial: \(P_X(t)=30t + 4 + 30t^{-1}\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda - 232; multiplicity per root 1
-    factor 2: lambda + 24; multiplicity per root 3
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z - 232\) | 1 |
+    | 2 | \(z + 24\) | 3 |
 
 
 <span id="420c622c9cb3"></span>
@@ -931,11 +931,11 @@ Full Hodge polynomial: \(P_X(t)=2t + 4 + 2t^{-1}\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda - 8; multiplicity per root 1
-    factor 2: lambda + 8; multiplicity per root 1
-    factor 3: lambda; multiplicity per root 2
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z - 8\) | 1 |
+    | 2 | \(z + 8\) | 1 |
+    | 3 | \(z\) | 2 |
 
 
 <span id="3834707b4d89"></span>
@@ -963,10 +963,10 @@ Full Hodge polynomial: \(P_X(t)=20t + 4 + 20t^{-1}\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda - 96; multiplicity per root 1
-    factor 2: lambda + 12; multiplicity per root 3
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z - 96\) | 1 |
+    | 2 | \(z + 12\) | 3 |
 
 
 <span id="352c4508e307"></span>
@@ -994,10 +994,10 @@ Full Hodge polynomial: \(P_X(t)=14t + 4 + 14t^{-1}\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda - 56; multiplicity per root 1
-    factor 2: lambda + 8; multiplicity per root 3
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z - 56\) | 1 |
+    | 2 | \(z + 8\) | 3 |
 
 <span id="fanography-2-4"></span>
 
@@ -1024,10 +1024,10 @@ Full Hodge polynomial: \(P_X(t)=10t + 6 + 10t^{-1}\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda + 20; multiplicity per root 2
-    factor 2: lambda**4 - 90*lambda**3 - 2511*lambda**2 + 39744*lambda + 919200; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z + 20\) | 2 |
+    | 2 | \(z^{4} - 90 z^{3} - 2511 z^{2} + 39744 z + 919200\) | 1 |
 
 
 <span id="fanography-2-5"></span>
@@ -1086,11 +1086,11 @@ Full Hodge polynomial: \(P_X(t)=5t + 6 + 5t^{-1}\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda + 14; multiplicity per root 2
-    factor 2: lambda + 12; multiplicity per root 1
-    factor 3: lambda**3 - 60*lambda**2 - 432*lambda + 8496; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z + 14\) | 2 |
+    | 2 | \(z + 12\) | 1 |
+    | 3 | \(z^{3} - 60 z^{2} - 432 z + 8496\) | 1 |
 
 
 <span id="fanography-2-9"></span>
@@ -1118,10 +1118,10 @@ Full Hodge polynomial: \(P_X(t)=5t + 6 + 5t^{-1}\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda + 7; multiplicity per root 2
-    factor 2: lambda**4 - 8*lambda**3 - 1212*lambda**2 - 18112*lambda - 72316; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z + 7\) | 2 |
+    | 2 | \(z^{4} - 8 z^{3} - 1212 z^{2} - 18112 z - 72316\) | 1 |
 
 
 <span id="fanography-2-10"></span>
@@ -1164,10 +1164,10 @@ Full Hodge polynomial: \(P_X(t)=5t + 6 + 5t^{-1}\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda + 6; multiplicity per root 2
-    factor 2: lambda**4 - 8*lambda**3 - 776*lambda**2 - 18024*lambda - 86796; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z + 6\) | 2 |
+    | 2 | \(z^{4} - 8 z^{3} - 776 z^{2} - 18024 z - 86796\) | 1 |
 
 
 <span id="fanography-2-12"></span>
@@ -1195,10 +1195,10 @@ Full Hodge polynomial: \(P_X(t)=3t + 6 + 3t^{-1}\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda + 5; multiplicity per root 2
-    factor 2: lambda**4 - 816*lambda**2 - 11520*lambda - 37824; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z + 5\) | 2 |
+    | 2 | \(z^{4} - 816 z^{2} - 11520 z - 37824\) | 1 |
 
 
 <span id="fanography-2-13"></span>
@@ -1227,11 +1227,11 @@ Full Hodge polynomial: \(P_X(t)=2t + 6 + 2t^{-1}\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda + 8; multiplicity per root 2
-    factor 2: lambda + 6; multiplicity per root 1
-    factor 3: lambda**3 - 18*lambda**2 - 540*lambda - 5400; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z + 8\) | 2 |
+    | 2 | \(z + 6\) | 1 |
+    | 3 | \(z^{3} - 18 z^{2} - 540 z - 5400\) | 1 |
 
 
 <span id="fanography-2-15"></span>
@@ -1259,10 +1259,10 @@ Full Hodge polynomial: \(P_X(t)=4t + 6 + 4t^{-1}\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda + 3; multiplicity per root 2
-    factor 2: lambda**4 + 8*lambda**3 - 720*lambda**2 - 12096*lambda - 29376; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z + 3\) | 2 |
+    | 2 | \(z^{4} + 8 z^{3} - 720 z^{2} - 12096 z - 29376\) | 1 |
 
 
 <span id="fanography-2-16"></span>
@@ -1291,11 +1291,11 @@ Full Hodge polynomial: \(P_X(t)=2t + 6 + 2t^{-1}\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda + 6; multiplicity per root 2
-    factor 2: lambda + 8; multiplicity per root 1
-    factor 3: lambda**3 - 16*lambda**2 - 348*lambda - 6096; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z + 6\) | 2 |
+    | 2 | \(z + 8\) | 1 |
+    | 3 | \(z^{3} - 16 z^{2} - 348 z - 6096\) | 1 |
 
 
 <span id="fanography-2-18"></span>
@@ -1323,10 +1323,10 @@ Full Hodge polynomial: \(P_X(t)=2t + 6 + 2t^{-1}\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda + 6; multiplicity per root 2
-    factor 2: lambda**4 - 12*lambda**3 - 192*lambda**2 - 7632*lambda - 30096; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z + 6\) | 2 |
+    | 2 | \(z^{4} - 12 z^{3} - 192 z^{2} - 7632 z - 30096\) | 1 |
 
 
 <span id="fanography-2-19"></span>
@@ -1354,10 +1354,10 @@ Full Hodge polynomial: \(P_X(t)=2t + 6 + 2t^{-1}\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda + 3; multiplicity per root 2
-    factor 2: lambda**4 + 4*lambda**3 - 440*lambda**2 - 7368*lambda - 18492; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z + 3\) | 2 |
+    | 2 | \(z^{4} + 4 z^{3} - 440 z^{2} - 7368 z - 18492\) | 1 |
 
 
 <span id="fanography-2-23"></span>
@@ -1414,9 +1414,9 @@ Full Hodge polynomial: \(P_X(t)=6\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**6 + 6*lambda**5 - 15*lambda**4 - 1284*lambda**3 - 11508*lambda**2 - 38496*lambda - 45116; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{6} + 6 z^{5} - 15 z^{4} - 1284 z^{3} - 11508 z^{2} - 38496 z - 45116\) | 1 |
 
 
 <span id="fanography-2-28"></span>
@@ -1460,11 +1460,11 @@ Full Hodge polynomial: \(P_X(t)=6\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda; multiplicity per root 1
-    factor 2: lambda + 2; multiplicity per root 1
-    factor 3: lambda**4 + 2*lambda**3 - 96*lambda**2 - 864*lambda + 1008; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z\) | 1 |
+    | 2 | \(z + 2\) | 1 |
+    | 3 | \(z^{4} + 2 z^{3} - 96 z^{2} - 864 z + 1008\) | 1 |
 
 
 <span id="fanography-2-30"></span>
@@ -1492,10 +1492,10 @@ Full Hodge polynomial: \(P_X(t)=6\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda + 3; multiplicity per root 1
-    factor 2: lambda**5 + 3*lambda**4 + 8*lambda**3 - 720*lambda**2 - 6912*lambda - 19008; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z + 3\) | 1 |
+    | 2 | \(z^{5} + 3 z^{4} + 8 z^{3} - 720 z^{2} - 6912 z - 19008\) | 1 |
 
 
 <span id="fanography-2-31"></span>
@@ -1522,14 +1522,14 @@ Full Hodge polynomial: \(P_X(t)=6\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**6 + 4*lambda**5 - 32*lambda**4 - 852*lambda**3 - 2376*lambda**2 - 8496*lambda - 2700; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{6} + 4 z^{5} - 32 z^{4} - 852 z^{3} - 2376 z^{2} - 8496 z - 2700\) | 1 |
 
 
 <span id="fanography-2-32"></span>
 
-## Fanography 2-32 (toric divisor in P² × P²)
+## Fanography 2-32 ((1,1)-divisor in P² × P², toric model)
 
 [Construction, inputs and matrix](records/fanography-2-32.md)
 
@@ -1551,9 +1551,9 @@ Full Hodge polynomial: \(P_X(t)=6\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**6 - 60*lambda**4 - 1392*lambda**2 - 8000; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{6} - 60 z^{4} - 1392 z^{2} - 8000\) | 1 |
 
 
 <span id="fanography-2-33"></span>
@@ -1580,9 +1580,9 @@ Full Hodge polynomial: \(P_X(t)=6\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**6 + 4*lambda**5 + 4*lambda**4 - 162*lambda**3 - 2268*lambda**2 - 6912*lambda + 417; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{6} + 4 z^{5} + 4 z^{4} - 162 z^{3} - 2268 z^{2} - 6912 z + 417\) | 1 |
 
 
 <span id="fanography-2-35"></span>
@@ -1609,9 +1609,9 @@ Full Hodge polynomial: \(P_X(t)=6\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**6 - 28*lambda**4 - 1488*lambda**2 - 23232; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{6} - 28 z^{4} - 1488 z^{2} - 23232\) | 1 |
 
 
 <span id="fanography-2-36"></span>
@@ -1638,9 +1638,9 @@ Full Hodge polynomial: \(P_X(t)=6\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**6 - 8*lambda**5 - 36*lambda**4 + 300*lambda**3 + 432*lambda**2 - 18000*lambda + 110772; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{6} - 8 z^{5} - 36 z^{4} + 300 z^{3} + 432 z^{2} - 18000 z + 110772\) | 1 |
 
 
 <span id="fanography-3-3"></span>
@@ -1668,10 +1668,10 @@ Full Hodge polynomial: \(P_X(t)=3t + 8 + 3t^{-1}\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda + 15; multiplicity per root 2
-    factor 2: lambda**6 - 20*lambda**5 - 1972*lambda**4 - 21550*lambda**3 + 162028*lambda**2 + 2216640*lambda - 2683599; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z + 15\) | 2 |
+    | 2 | \(z^{6} - 20 z^{5} - 1972 z^{4} - 21550 z^{3} + 162028 z^{2} + 2216640 z - 2683599\) | 1 |
 
 
 <span id="fanography-3-6"></span>
@@ -1729,10 +1729,10 @@ Full Hodge polynomial: \(P_X(t)=8\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda + 15; multiplicity per root 1
-    factor 2: lambda**7 - 5*lambda**6 - 1512*lambda**5 - 22230*lambda**4 + 292038*lambda**3 + 10589460*lambda**2 + 103089161*lambda + 352928735; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z + 15\) | 1 |
+    | 2 | \(z^{7} - 5 z^{6} - 1512 z^{5} - 22230 z^{4} + 292038 z^{3} + 10589460 z^{2} + 103089161 z + 352928735\) | 1 |
 
 
 <span id="fanography-3-9"></span>
@@ -1779,12 +1779,12 @@ Full Hodge polynomial: \(P_X(t)=8\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda + 11; multiplicity per root 1
-    factor 2: lambda + 8; multiplicity per root 1
-    factor 3: lambda + 6; multiplicity per root 1
-    factor 4: lambda**5 - 11*lambda**4 - 758*lambda**3 - 2508*lambda**2 + 59400*lambda + 185040; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z + 11\) | 1 |
+    | 2 | \(z + 8\) | 1 |
+    | 3 | \(z + 6\) | 1 |
+    | 4 | \(z^{5} - 11 z^{4} - 758 z^{3} - 2508 z^{2} + 59400 z + 185040\) | 1 |
 
 
 <span id="fanography-3-11"></span>
@@ -1826,9 +1826,9 @@ Full Hodge polynomial: \(P_X(t)=8\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**8 + 20*lambda**7 - 762*lambda**6 - 29860*lambda**5 - 286727*lambda**4 + 1610040*lambda**3 + 50560296*lambda**2 + 356020320*lambda + 858061200; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{8} + 20 z^{7} - 762 z^{6} - 29860 z^{5} - 286727 z^{4} + 1610040 z^{3} + 50560296 z^{2} + 356020320 z + 858061200\) | 1 |
 
 
 <span id="fanography-3-13"></span>
@@ -1856,10 +1856,10 @@ Full Hodge polynomial: \(P_X(t)=8\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda + 10; multiplicity per root 1
-    factor 2: lambda**7 + 10*lambda**6 - 372*lambda**5 - 12240*lambda**4 - 169872*lambda**3 - 1400160*lambda**2 - 6802624*lambda - 17221120; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z + 10\) | 1 |
+    | 2 | \(z^{7} + 10 z^{6} - 372 z^{5} - 12240 z^{4} - 169872 z^{3} - 1400160 z^{2} - 6802624 z - 17221120\) | 1 |
 
 
 <span id="fanography-3-15"></span>
@@ -1887,10 +1887,10 @@ Full Hodge polynomial: \(P_X(t)=8\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda + 7; multiplicity per root 1
-    factor 2: lambda**7 + 13*lambda**6 - 609*lambda**5 - 16047*lambda**4 - 137340*lambda**3 + 53250*lambda**2 + 9545405*lambda + 39712175; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z + 7\) | 1 |
+    | 2 | \(z^{7} + 13 z^{6} - 609 z^{5} - 16047 z^{4} - 137340 z^{3} + 53250 z^{2} + 9545405 z + 39712175\) | 1 |
 
 
 <span id="fanography-3-18"></span>
@@ -1918,10 +1918,10 @@ Full Hodge polynomial: \(P_X(t)=8\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda + 5; multiplicity per root 1
-    factor 2: lambda**7 + 15*lambda**6 - 429*lambda**5 - 15349*lambda**4 - 126708*lambda**3 + 862950*lambda**2 + 16899705*lambda + 60325845; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z + 5\) | 1 |
+    | 2 | \(z^{7} + 15 z^{6} - 429 z^{5} - 15349 z^{4} - 126708 z^{3} + 862950 z^{2} + 16899705 z + 60325845\) | 1 |
 
 
 <span id="fanography-3-19"></span>
@@ -1965,9 +1965,9 @@ Full Hodge polynomial: \(P_X(t)=8\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**8 + 20*lambda**7 - 188*lambda**6 - 9780*lambda**5 - 146664*lambda**4 - 1437960*lambda**3 - 8901700*lambda**2 - 38593640*lambda - 85607500; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{8} + 20 z^{7} - 188 z^{6} - 9780 z^{5} - 146664 z^{4} - 1437960 z^{3} - 8901700 z^{2} - 38593640 z - 85607500\) | 1 |
 
 
 <span id="fanography-3-21"></span>
@@ -1994,9 +1994,9 @@ Full Hodge polynomial: \(P_X(t)=8\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**8 + 20*lambda**7 - 444*lambda**6 - 12980*lambda**5 - 99200*lambda**4 - 418200*lambda**3 + 1181900*lambda**2 + 34135000*lambda + 132980500; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{8} + 20 z^{7} - 444 z^{6} - 12980 z^{5} - 99200 z^{4} - 418200 z^{3} + 1181900 z^{2} + 34135000 z + 132980500\) | 1 |
 
 
 <span id="fanography-3-22"></span>
@@ -2024,10 +2024,10 @@ Full Hodge polynomial: \(P_X(t)=8\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda + 7; multiplicity per root 1
-    factor 2: lambda**7 - 5*lambda**6 - 144*lambda**5 - 3270*lambda**4 - 66450*lambda**3 - 227400*lambda**2 + 7864625*lambda - 14486125; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z + 7\) | 1 |
+    | 2 | \(z^{7} - 5 z^{6} - 144 z^{5} - 3270 z^{4} - 66450 z^{3} - 227400 z^{2} + 7864625 z - 14486125\) | 1 |
 
 
 <span id="fanography-3-23"></span>
@@ -2054,9 +2054,9 @@ Full Hodge polynomial: \(P_X(t)=8\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**8 + 20*lambda**7 + 16*lambda**6 - 6264*lambda**5 - 136588*lambda**4 - 1683600*lambda**3 - 14321280*lambda**2 - 86782080*lambda - 235260300; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{8} + 20 z^{7} + 16 z^{6} - 6264 z^{5} - 136588 z^{4} - 1683600 z^{3} - 14321280 z^{2} - 86782080 z - 235260300\) | 1 |
 
 
 <span id="fanography-3-24"></span>
@@ -2083,9 +2083,9 @@ Full Hodge polynomial: \(P_X(t)=8\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**8 + 10*lambda**7 - 127*lambda**6 - 2280*lambda**5 - 17142*lambda**4 - 110430*lambda**3 - 214664*lambda**2 + 305320*lambda + 2718665; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{8} + 10 z^{7} - 127 z^{6} - 2280 z^{5} - 17142 z^{4} - 110430 z^{3} - 214664 z^{2} + 305320 z + 2718665\) | 1 |
 
 
 <span id="fanography-3-25"></span>
@@ -2112,9 +2112,9 @@ Full Hodge polynomial: \(P_X(t)=8\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**8 + 10*lambda**7 - 43*lambda**6 - 2140*lambda**5 - 22914*lambda**4 - 62150*lambda**3 + 268180*lambda**2 + 948600*lambda - 1030655; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{8} + 10 z^{7} - 43 z^{6} - 2140 z^{5} - 22914 z^{4} - 62150 z^{3} + 268180 z^{2} + 948600 z - 1030655\) | 1 |
 
 
 <span id="fanography-3-26"></span>
@@ -2141,9 +2141,9 @@ Full Hodge polynomial: \(P_X(t)=8\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**8 + 16*lambda**7 - 108*lambda**6 - 3372*lambda**5 - 19548*lambda**4 - 117000*lambda**3 - 1886220*lambda**2 - 13336920*lambda - 26238060; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{8} + 16 z^{7} - 108 z^{6} - 3372 z^{5} - 19548 z^{4} - 117000 z^{3} - 1886220 z^{2} - 13336920 z - 26238060\) | 1 |
 
 
 <span id="fanography-3-28"></span>
@@ -2170,9 +2170,9 @@ Full Hodge polynomial: \(P_X(t)=8\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**8 + 6*lambda**7 - 103*lambda**6 - 1464*lambda**5 - 2462*lambda**4 + 26022*lambda**3 + 257760*lambda**2 + 606168*lambda - 983007; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{8} + 6 z^{7} - 103 z^{6} - 1464 z^{5} - 2462 z^{4} + 26022 z^{3} + 257760 z^{2} + 606168 z - 983007\) | 1 |
 
 
 <span id="fanography-3-29"></span>
@@ -2199,9 +2199,9 @@ Full Hodge polynomial: \(P_X(t)=8\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**8 + 2*lambda**7 - 209*lambda**6 + 102*lambda**5 - 30735*lambda**4 - 354000*lambda**3 + 2196200*lambda**2 + 7828000*lambda + 264914000; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{8} + 2 z^{7} - 209 z^{6} + 102 z^{5} - 30735 z^{4} - 354000 z^{3} + 2196200 z^{2} + 7828000 z + 264914000\) | 1 |
 
 
 <span id="fanography-3-30"></span>
@@ -2228,9 +2228,9 @@ Full Hodge polynomial: \(P_X(t)=8\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**8 + 10*lambda**7 - 19*lambda**6 - 1404*lambda**5 - 18618*lambda**4 - 90750*lambda**3 - 54860*lambda**2 + 1159000*lambda + 10901465; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{8} + 10 z^{7} - 19 z^{6} - 1404 z^{5} - 18618 z^{4} - 90750 z^{3} - 54860 z^{2} + 1159000 z + 10901465\) | 1 |
 
 
 <span id="fanography-3-31"></span>
@@ -2257,9 +2257,9 @@ Full Hodge polynomial: \(P_X(t)=8\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**8 + 10*lambda**7 - 79*lambda**6 - 2200*lambda**5 - 11190*lambda**4 + 74650*lambda**3 + 529600*lambda**2 - 477000*lambda - 5113775; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{8} + 10 z^{7} - 79 z^{6} - 2200 z^{5} - 11190 z^{4} + 74650 z^{3} + 529600 z^{2} - 477000 z - 5113775\) | 1 |
 
 
 <span id="fanography-4-2"></span>
@@ -2301,9 +2301,9 @@ Full Hodge polynomial: \(P_X(t)=10\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**10 + 34*lambda**9 - 877*lambda**8 - 56130*lambda**7 - 786139*lambda**6 + 1338770*lambda**5 + 106124802*lambda**4 + 435867878*lambda**3 - 3569454844*lambda**2 - 13644220960*lambda + 55181579065; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{10} + 34 z^{9} - 877 z^{8} - 56130 z^{7} - 786139 z^{6} + 1338770 z^{5} + 106124802 z^{4} + 435867878 z^{3} - 3569454844 z^{2} - 13644220960 z + 55181579065\) | 1 |
 
 
 <span id="fanography-4-4"></span>
@@ -2347,9 +2347,9 @@ Full Hodge polynomial: \(P_X(t)=10\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**10 + 34*lambda**9 - 769*lambda**8 - 49986*lambda**7 - 619927*lambda**6 + 4070582*lambda**5 + 132248358*lambda**4 + 517247738*lambda**3 - 4885419784*lambda**2 - 30601667152*lambda + 3996723241; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{10} + 34 z^{9} - 769 z^{8} - 49986 z^{7} - 619927 z^{6} + 4070582 z^{5} + 132248358 z^{4} + 517247738 z^{3} - 4885419784 z^{2} - 30601667152 z + 3996723241\) | 1 |
 
 
 <span id="fanography-4-7"></span>
@@ -2376,9 +2376,9 @@ Full Hodge polynomial: \(P_X(t)=10\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**10 + 34*lambda**9 - 661*lambda**8 - 43482*lambda**7 - 546655*lambda**6 + 3063482*lambda**5 + 125596986*lambda**4 + 804859346*lambda**3 - 3757434088*lambda**2 - 65732679940*lambda - 224178705023; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{10} + 34 z^{9} - 661 z^{8} - 43482 z^{7} - 546655 z^{6} + 3063482 z^{5} + 125596986 z^{4} + 804859346 z^{3} - 3757434088 z^{2} - 65732679940 z - 224178705023\) | 1 |
 
 
 <span id="fanography-4-8"></span>
@@ -2405,9 +2405,9 @@ Full Hodge polynomial: \(P_X(t)=10\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**10 + 34*lambda**9 - 859*lambda**8 - 44496*lambda**7 - 240112*lambda**6 + 8073632*lambda**5 + 74510688*lambda**4 - 417636352*lambda**3 - 4884457984*lambda**2 + 3342875648*lambda + 70462771456; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{10} + 34 z^{9} - 859 z^{8} - 44496 z^{7} - 240112 z^{6} + 8073632 z^{5} + 74510688 z^{4} - 417636352 z^{3} - 4884457984 z^{2} + 3342875648 z + 70462771456\) | 1 |
 
 
 <span id="fanography-4-9"></span>
@@ -2434,9 +2434,9 @@ Full Hodge polynomial: \(P_X(t)=10\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**10 + 34*lambda**9 - 477*lambda**8 - 38358*lambda**7 - 564547*lambda**6 + 1766202*lambda**5 + 137771146*lambda**4 + 1514246734*lambda**3 + 4988155340*lambda**2 - 26102362020*lambda - 175678959575; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{10} + 34 z^{9} - 477 z^{8} - 38358 z^{7} - 564547 z^{6} + 1766202 z^{5} + 137771146 z^{4} + 1514246734 z^{3} + 4988155340 z^{2} - 26102362020 z - 175678959575\) | 1 |
 
 
 <span id="fanography-4-10"></span>
@@ -2463,9 +2463,9 @@ Full Hodge polynomial: \(P_X(t)=10\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**10 + 24*lambda**9 - 504*lambda**8 - 17736*lambda**7 - 53772*lambda**6 + 2392392*lambda**5 + 24735328*lambda**4 + 43909008*lambda**3 - 347018784*lambda**2 - 1116525312*lambda + 318569616; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{10} + 24 z^{9} - 504 z^{8} - 17736 z^{7} - 53772 z^{6} + 2392392 z^{5} + 24735328 z^{4} + 43909008 z^{3} - 347018784 z^{2} - 1116525312 z + 318569616\) | 1 |
 
 
 <span id="fanography-4-11"></span>
@@ -2492,9 +2492,9 @@ Full Hodge polynomial: \(P_X(t)=10\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**10 + 34*lambda**9 - 343*lambda**8 - 34740*lambda**7 - 511990*lambda**6 + 2259866*lambda**5 + 130807908*lambda**4 + 1030885352*lambda**3 - 3619082719*lambda**2 - 93993791752*lambda - 400521295412; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{10} + 34 z^{9} - 343 z^{8} - 34740 z^{7} - 511990 z^{6} + 2259866 z^{5} + 130807908 z^{4} + 1030885352 z^{3} - 3619082719 z^{2} - 93993791752 z - 400521295412\) | 1 |
 
 
 <span id="fanography-4-12"></span>
@@ -2521,9 +2521,9 @@ Full Hodge polynomial: \(P_X(t)=10\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**10 + 34*lambda**9 - 537*lambda**8 - 34466*lambda**7 - 374135*lambda**6 + 3668358*lambda**5 + 134240062*lambda**4 + 1516208890*lambda**3 + 9881149656*lambda**2 + 39769549792*lambda + 107639990857; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{10} + 34 z^{9} - 537 z^{8} - 34466 z^{7} - 374135 z^{6} + 3668358 z^{5} + 134240062 z^{4} + 1516208890 z^{3} + 9881149656 z^{2} + 39769549792 z + 107639990857\) | 1 |
 
 
 <span id="fanography-5-2"></span>
@@ -2550,9 +2550,9 @@ Full Hodge polynomial: \(P_X(t)=12\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**12 + 364*lambda**11 + 41118*lambda**10 - 1384196*lambda**9 - 797972815*lambda**8 - 78352910992*lambda**7 - 1862448777768*lambda**6 + 290528571988160*lambda**5 + 33921468139947696*lambda**4 + 1796179021770290432*lambda**3 + 54769766287342513792*lambda**2 + 935588553375882250240*lambda + 7039149454721760400640; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{12} + 364 z^{11} + 41118 z^{10} - 1384196 z^{9} - 797972815 z^{8} - 78352910992 z^{7} - 1862448777768 z^{6} + 290528571988160 z^{5} + 33921468139947696 z^{4} + 1796179021770290432 z^{3} + 54769766287342513792 z^{2} + 935588553375882250240 z + 7039149454721760400640\) | 1 |
 
 
 <span id="fanography-5-3"></span>
@@ -2579,9 +2579,9 @@ Full Hodge polynomial: \(P_X(t)=12\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda**12 + 360*lambda**11 + 39006*lambda**10 - 1701000*lambda**9 - 786824655*lambda**8 - 69699382560*lambda**7 - 805798497888*lambda**6 + 341073610686720*lambda**5 + 33291344951089536*lambda**4 + 1592361633032202240*lambda**3 + 44019729610800924672*lambda**2 + 673042469795634954240*lambda + 4418873783420338376704; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z^{12} + 360 z^{11} + 39006 z^{10} - 1701000 z^{9} - 786824655 z^{8} - 69699382560 z^{7} - 805798497888 z^{6} + 341073610686720 z^{5} + 33291344951089536 z^{4} + 1592361633032202240 z^{3} + 44019729610800924672 z^{2} + 673042469795634954240 z + 4418873783420338376704\) | 1 |
 
 
 <span id="fanography-6-1"></span>

@@ -4,8 +4,6 @@ description: Versioned source archives, installation checks, mathematical regres
 
 # Validation and reproducibility
 
-The distributed flag 1.0.6.dev0 and flag, toric and combined 1.1.0.dev1 packages are development versions. Stable v1.0.5 remains available with its original behavior.
-
 ## Source archives
 
 Each archive contains package metadata, the required shared runtime modules, installation instructions and a SHA-256 file manifest. The [download manifest](../downloads/manifest.json) identifies the archive bytes. Individual 1.1.0.dev1 distributions include the shared flag/toric execution infrastructure; the combined distribution also provides `gwapp` and its interface assets.

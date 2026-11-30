@@ -61,13 +61,15 @@ These rules give the full polynomial by adding the assigned vanishing-cohomology
 
 ## Catalogue
 
+Of the 364 presentations, 194 have a complete coarse Hodge-atom decomposition (**Atomic decomposition**). For 118, unit cyclicity is not established at the tested points (**Hodge and spectral data**). For 52, the ambient sector misses Hodge-invariant classes (**Hodge and ambient spectral data**).
+
 <div class="atomic-index" markdown>
 
-| Geometric presentation | Dimension | Ambient dimension | Full Hodge-invariant dimension | Data |
+| Geometric presentation | Dimension | Matrix size | Full Hodge-invariant dimension | Data |
 |---|---:|---:|---:|---|
-| [P8  Fano index 9](projective.md#p8fanoindex9) | 8 | 9 | 9 | [Atomic decomposition](invariants-higher-dimensional.md#38cfb4dd44e9) |
+| [P8 (Fano index 9)](projective.md#p8fanoindex9) | 8 | 9 | 9 | [Atomic decomposition](invariants-higher-dimensional.md#38cfb4dd44e9) |
 | [Gr(2,6)](grassmannians.md#gr26) | 8 | 15 | 15 | [Hodge and spectral data](invariants-higher-dimensional.md#1251e5bfa1a6) |
-| [P7  Fano index 8](projective.md#p7fanoindex8) | 7 | 8 | 8 | [Atomic decomposition](invariants-higher-dimensional.md#2b39fd310de2) |
+| [P7 (Fano index 8)](projective.md#p7fanoindex8) | 7 | 8 | 8 | [Atomic decomposition](invariants-higher-dimensional.md#2b39fd310de2) |
 | [P8 / O(2)](projective.md#p8o2) | 7 | 8 | 8 | [Atomic decomposition](invariants-higher-dimensional.md#4ffe1ade62f4) |
 | [P8 / O(3)](projective.md#p8o3) | 7 | 8 | 8 | [Atomic decomposition](invariants-higher-dimensional.md#765c6cbd0f13) |
 | [Gr(2,6) / O(1)](grassmannians.md#gr26o1) | 7 | 12 | 12 | [Hodge and spectral data](invariants-higher-dimensional.md#a1cae496a552) |
@@ -76,7 +78,7 @@ These rules give the full polynomial by adding the assigned vanishing-cohomology
 | [P8 / O(5)](projective.md#p8o5) | 7 | 8 | 8 | [Atomic decomposition](invariants-higher-dimensional.md#15b578599b32) |
 | [P8 / O(6)](projective.md#p8o6) | 7 | 8 | 8 | [Atomic decomposition](invariants-higher-dimensional.md#b7e34220e954) |
 | [P8 / O(7)](projective.md#p8o7) | 7 | 8 | 8 | [Atomic decomposition](invariants-higher-dimensional.md#bcd0369eeffc) |
-| [P6  Fano index 7](projective.md#p6fanoindex7) | 6 | 7 | 7 | [Atomic decomposition](invariants-higher-dimensional.md#7dbd349ec9ab) |
+| [P6 (Fano index 7)](projective.md#p6fanoindex7) | 6 | 7 | 7 | [Atomic decomposition](invariants-higher-dimensional.md#7dbd349ec9ab) |
 | [P7 / O(2)](projective.md#p7o2) | 6 | 7 | 8 | [Hodge and ambient spectral data](invariants-higher-dimensional.md#12203c19a2ac) |
 | [Gr(2,5)](grassmannians.md#gr25) | 6 | 10 | 10 | [Atomic decomposition](invariants-higher-dimensional.md#add4e2cdc0c7) |
 | [Gr(3,5)](grassmannians.md#gr35) | 6 | 10 | 10 | [Atomic decomposition](invariants-higher-dimensional.md#9d177386f50d) |
@@ -92,7 +94,7 @@ These rules give the full polynomial by adding the assigned vanishing-cohomology
 | [P7 / O(6)](projective.md#p7o6) | 6 | 7 | 7 | [Atomic decomposition](invariants-higher-dimensional.md#8c15f95b6325) |
 | [P8 / O(2)+O(5)](projective.md#p8o2o5) | 6 | 7 | 7 | [Atomic decomposition](invariants-higher-dimensional.md#11d7c5142e09) |
 | [P8 / O(3)+O(4)](projective.md#p8o3o4) | 6 | 7 | 7 | [Atomic decomposition](invariants-higher-dimensional.md#d8d261b9c52c) |
-| [P5  Fano index 6](projective.md#p5fanoindex6) | 5 | 6 | 6 | [Atomic decomposition](invariants-fivefolds.md#75f4cdb8997b) |
+| [P5 (Fano index 6)](projective.md#p5fanoindex6) | 5 | 6 | 6 | [Atomic decomposition](invariants-fivefolds.md#75f4cdb8997b) |
 | [G2/P1](additional.md#g2p1) | 5 | 6 | 6 | [Atomic decomposition](invariants-fivefolds.md#fd2bd6eae26b) |
 | [P6 / O(2)](projective.md#p6o2) | 5 | 6 | 6 | [Atomic decomposition](invariants-fivefolds.md#7ccb7c3e0b6b) |
 | [Gr(2,5) / O(1)](grassmannians.md#gr25o1) | 5 | 8 | 8 | [Atomic decomposition](invariants-fivefolds.md#1584955327b7) |
@@ -191,7 +193,7 @@ These rules give the full polynomial by adding the assigned vanishing-cohomology
 | [Section of P_{P⁵}(O^3 ⊕ O(2)) by ξ+H, ξ+H, ξ+H](records/pb5-154.md) | 5 | 12 | 12 | [Hodge and spectral data](invariants-fivefolds.md#pb5-154) |
 | [Section of P_{P⁵}(O^4 ⊕ O(1)) by ξ+H, ξ+H, ξ+H, ξ+H](records/pb5-158.md) | 5 | 12 | 12 | [Hodge and spectral data](invariants-fivefolds.md#pb5-158) |
 | [Gr(4,5)](grassmannians.md#gr45) | 4 | 5 | 5 | [Atomic decomposition](invariants-fourfolds.md#139781d9fb14) |
-| [P4  Fano index 5](projective.md#p4fanoindex5) | 4 | 5 | 5 | [Atomic decomposition](invariants-fourfolds.md#53078b491137) |
+| [P4 (Fano index 5)](projective.md#p4fanoindex5) | 4 | 5 | 5 | [Atomic decomposition](invariants-fourfolds.md#53078b491137) |
 | [P⁴ (CKP-001)](records/ckp-001.md) | 4 | 5 | 5 | [Atomic decomposition](invariants-fourfolds.md#ckp-001) |
 | [Gr(2,4)](grassmannians.md#gr24) | 4 | 6 | 6 | [Hodge and spectral data](invariants-fourfolds.md#51615a7643a1) |
 | [P5 / O(2)](projective.md#p5o2) | 4 | 5 | 6 | [Hodge and ambient spectral data](invariants-fourfolds.md#8884770b89b8) |
@@ -317,12 +319,12 @@ These rules give the full polynomial by adding the assigned vanishing-cohomology
 | [Section of P_{P⁴}(O^3 ⊕ O(1)) by ξ+H, ξ+H, ξ+H (CKP-611)](records/ckp-611.md) | 4 | 9 | 9 | [Hodge and spectral data](invariants-fourfolds.md#ckp-611) |
 | [Gr(3,4)](grassmannians.md#gr34) | 3 | 4 | 4 | [Atomic decomposition](invariants-threefolds.md#92f8f69bd1f8) |
 | [Gr(4,5) / O(1)](grassmannians.md#gr45o1) | 3 | 4 | 4 | [Atomic decomposition](invariants-threefolds.md#005416420233) |
-| [P3  Fano index 4](projective.md#p3fanoindex4) | 3 | 4 | 4 | [Atomic decomposition](invariants-threefolds.md#ebd198ca1849) |
+| [P3 (Fano index 4)](projective.md#p3fanoindex4) | 3 | 4 | 4 | [Atomic decomposition](invariants-threefolds.md#ebd198ca1849) |
 | [Gr(2,4) / O(1)](grassmannians.md#gr24o1) | 3 | 4 | 4 | [Atomic decomposition](invariants-threefolds.md#1841f3a70f74) |
 | [Gr(4,5) / O(2)](grassmannians.md#gr45o2) | 3 | 4 | 4 | [Atomic decomposition](invariants-threefolds.md#6ce465296672) |
 | [P4 / O(2)](projective.md#p4o2) | 3 | 4 | 4 | [Atomic decomposition](invariants-threefolds.md#6ceccace2e40) |
 | [Fanography 2-32](fanography.md#fano-variety-2-32) | 3 | 6 | 6 | [Atomic decomposition](invariants-threefolds.md#a6cb2e5a95bb) |
-| [Fanography 2-32 (toric divisor in P² × P²)](records/fanography-2-32.md) | 3 | 6 | 6 | [Atomic decomposition](invariants-threefolds.md#fanography-2-32) |
+| [Fanography 2-32 ((1,1)-divisor in P² × P², toric model)](records/fanography-2-32.md) | 3 | 6 | 6 | [Atomic decomposition](invariants-threefolds.md#fanography-2-32) |
 | [Fanography 2-35](records/fanography-2-35.md) | 3 | 6 | 6 | [Atomic decomposition](invariants-threefolds.md#fanography-2-35) |
 | [Fanography 3-27](fanography.md#fano-variety-3-27) | 3 | 8 | 8 | [Atomic decomposition](invariants-threefolds.md#292efbd7ade0) |
 | [Gr(2,4) / O(2)](grassmannians.md#gr24o2) | 3 | 4 | 4 | [Atomic decomposition](invariants-threefolds.md#0156965bbcb0) |
@@ -411,7 +413,7 @@ These rules give the full polynomial by adding the assigned vanishing-cohomology
 | [P6 / O(2)+O(2)+O(2)](projective.md#p6o2o2o2) | 3 | 4 | 4 | [Atomic decomposition](invariants-threefolds.md#352c4508e307) |
 | [Gr(3,4) / O(1)](grassmannians.md#gr34o1) | 2 | 3 | 3 | [Atomic decomposition](invariants-surfaces.md#892655959f06) |
 | [Gr(4,5) / O(1)+O(1)](grassmannians.md#gr45o1o1) | 2 | 3 | 3 | [Atomic decomposition](invariants-surfaces.md#5bdf83aa585a) |
-| [P2 Fano index 3](projective.md#p2fanoindex3) | 2 | 3 | 3 | [Atomic decomposition](invariants-surfaces.md#7bea0424f8dd) |
+| [P2 (Fano index 3)](projective.md#p2fanoindex3) | 2 | 3 | 3 | [Atomic decomposition](invariants-surfaces.md#7bea0424f8dd) |
 | [Gr(2,4) / O(1)+O(1)](grassmannians.md#gr24o1o1) | 2 | 3 | 4 | [Hodge and ambient spectral data](invariants-surfaces.md#1d67c54eac18) |
 | [Gr(3,4) / O(2)](grassmannians.md#gr34o2) | 2 | 3 | 4 | [Hodge and ambient spectral data](invariants-surfaces.md#53ee7c8af21e) |
 | [Gr(4,5) / O(1)+O(2)](grassmannians.md#gr45o1o2) | 2 | 3 | 4 | [Hodge and ambient spectral data](invariants-surfaces.md#04f8ea67b0d4) |

@@ -69,10 +69,10 @@ Full Hodge polynomial: \(P_X(t)=3\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda - 3; multiplicity per root 1
-    factor 2: lambda**2 + 3*lambda + 9; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z - 3\) | 1 |
+    | 2 | \(z^{2} + 3 z + 9\) | 1 |
 
 **Hodge data:** Hirzebruch–Riemann–Roch and Koszul calculations, checked at two exact torus points.
 
@@ -137,10 +137,10 @@ Full Hodge polynomial: \(P_X(t)=3\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda - 3; multiplicity per root 1
-    factor 2: lambda**2 + 3*lambda + 9; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z - 3\) | 1 |
+    | 2 | \(z^{2} + 3 z + 9\) | 1 |
 
 **Hodge data:** Hirzebruch–Riemann–Roch and Koszul calculations, checked at two exact torus points.
 
@@ -200,7 +200,7 @@ No full atomic Hodge polynomial is assigned by this test.
 
 <span id="7bea0424f8dd"></span>
 
-## P2 Fano index 3
+## P2 (Fano index 3)
 
 [Construction, inputs and matrix](projective.md#p2fanoindex3)
 
@@ -223,10 +223,10 @@ Full Hodge polynomial: \(P_X(t)=3\).
 
 ??? note "Exact characteristic factors of A at this point"
 
-    ```text
-    factor 1: lambda - 3; multiplicity per root 1
-    factor 2: lambda**2 + 3*lambda + 9; multiplicity per root 1
-    ```
+    | Factor | \(p_i(z)\) | Multiplicity per root |
+    |---:|---|---:|
+    | 1 | \(z - 3\) | 1 |
+    | 2 | \(z^{2} + 3 z + 9\) | 1 |
 
 **Hodge data:** Full rational Schubert basis of the untwisted homogeneous space.
 

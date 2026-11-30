@@ -4,7 +4,7 @@ description: Small quantum multiplication for flag varieties, with exact matrice
 
 # Full flag example
 
-The full flag variety `Fl(1,2;3)` illustrates the untwisted calculation.
+The full flag variety `Fl(1,2,3)` illustrates the untwisted calculation.
 See [Flag varieties and sections](additional.md) for the other computed flag examples.
 
 For the kept-root beta convention and copyable browser/CLI syntax, see the [flag software guide](../software/flags-1.0.6.md).
@@ -21,16 +21,16 @@ can be copied into a GW-invariant request.
 
 | Geometry | Ambient Index | Basis Rank |
 |---|---|---|
-| [(a)  Fl(1,2,3)](#afl123) | 2 | 6 |
+| [(a) Fl(1,2,3)](#afl123) | 2 | 6 |
 
 ---
 
 <span id="afl123"></span>
-### (a)  Fl(1,2,3)
+### (a) Fl(1,2,3)
 - **Lie algebra:** `A2`
 - **Dimension:** $3$
-- **Ambient Index:** $2$
-- **Basis Rank:** $6$
+- **Ambient index:** $2$
+- **Basis rank:** $6$
 - **Eigenvalues:** $- 4 \sqrt{2}$ (mult: 1), $4 \sqrt{2}$ (mult: 1), $- 2 i$ (mult: 2), $2 i$ (mult: 2)
 
 ??? note "Spectrum and connection exponents"

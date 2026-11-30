@@ -17,7 +17,7 @@ An example specifies a smooth projective variety \(X\), its geometric constructi
 | \(F=\mathcal G/P\) | Flag variety for a complex semisimple algebraic group \(\mathcal G\) and a parabolic subgroup \(P\) |
 | \(\mathcal O_Y(d_1,\ldots,d_r)\) | Line bundle with first Chern class \(\sum_i d_iH_i\) in the stated ordered divisor basis |
 | \(Z(Y,E)\) | Zero locus in \(Y\) of a regular section of a vector bundle \(E\) |
-| \(\mathbb P_B(E)\) | Projective bundle of one-dimensional quotients of the fibres of \(E\) |
+| \(\mathbb P_B(E)\) | Projective bundle of one-dimensional quotients of the fibers of \(E\) |
 | \(\xi\) | First Chern class of the tautological quotient line bundle \(\mathcal O_{\mathbb P_B(E)}(1)\) |
 | \(K_X\) | Canonical divisor of \(X\); \(-K_X=c_1(TX)\) as a divisor class |
 
@@ -114,7 +114,7 @@ A multiset is attached to a particular eigenvalue at a particular point. A row w
 
 ## Full cohomology and atomic invariants
 
-The ambient dimension \(N\), the full Hodge-invariant dimension and the total cohomology dimension are different quantities. The rational Hodge-invariant subspace is
+The ambient cohomology dimension \(N\) (the matrix size), the full Hodge-invariant dimension and the total cohomology dimension are different quantities. The rational Hodge-invariant subspace is
 
 $$
 H^*_{\mathrm{Hod}}(X)

@@ -12,7 +12,7 @@ keywords: ["Fanography 3-25", "Fano variety 3-25", "dimension 3", "threefold", "
 
 **Construction:** Smooth projective toric threefold. **Dimension:** 3. **Index:** 1. **h(1,1):** 3.
 
-[Catalogue](../index.md) · [3-folds](../threefolds.md) · [Fanography reference](../fanography.md)
+[Catalogue](../index.md) · [Threefolds](../threefolds.md) · [Fanography reference](../fanography.md)
 
 ## Spectrum and connection exponents
 
@@ -71,7 +71,7 @@ eval_y = {'y1': 2, 'y2': 3, 'y3': 5}
 ['1', 'x3', 'x1', 'x0', 'x1*x3', 'x0*x3', 'x0*x1', 'x0*x1*x3']
 ```
 
-Curve enumeration: positive; 22 classes including zero.
+Curve enumeration: positive; 22 curve classes including zero.
 
 ### Quantum multiplication by $c_1(X)$
 

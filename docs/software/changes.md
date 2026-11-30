@@ -4,8 +4,6 @@ description: Behavior changes in the versioned standalone and combined developme
 
 # Version differences
 
-Flag 1.0.6.dev0 and flag, toric and combined 1.1.0.dev1 are development versions. Stable flag v1.0.5 retains its original input conventions.
-
 ## Flag versions 1.0.6.dev0 and 1.1.0.dev1
 
 - Default parameter names retain ambient nodes in type A and use consecutive kept-root labels for other families. C3/keep 3, G2/keep 2 and D5/keep 4 therefore use `y1`.

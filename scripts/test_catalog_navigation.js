@@ -365,7 +365,7 @@ async function main() {
     await checkFirstOpen(browser, base, 'failed-primary', runtimeBytes);
     await checkFirstOpen(browser, base, 'delayed-startup', runtimeBytes);
     console.log('MathJax render timings: ' + JSON.stringify(renderingTimings));
-    console.log('Universal catalogue and search passed: ' + catalogue.records.length + ' records, exact matrix tables and rendered mathematics; mobile home layout.');
+    console.log('Catalogue and search passed: ' + catalogue.records.length + ' records, exact matrix tables and rendered mathematics; mobile home layout.');
 
   } finally {
     await browser.close();

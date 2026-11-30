@@ -13,7 +13,7 @@ Source identifier: **HLM-29**; see [CKP and HLM terminology](../sources.md). [Ge
 **Construction:** Verra fourfold. **Dimension:** 4. **Index:** 2. **h(1,1):** 2.
 
 
-[Catalogue](../index.md) · [4-folds](../fourfolds.md)
+[Catalogue](../index.md) · [Fourfolds](../fourfolds.md)
 
 
 
