@@ -218,7 +218,7 @@ mjx-container[jax="SVG"] path[data-c], mjx-container[jax="SVG"] use[data-c] {
     <div data-md-component="skip">
       
         
-        <a href="#how-to-use-version-110dev1-flag-software" class="md-skip">
+        <a href="#how-to-use-flag-software-110dev1" class="md-skip">
           Skip to content
         </a>
       
@@ -870,7 +870,7 @@ mjx-container[jax="SVG"] path[data-c], mjx-container[jax="SVG"] use[data-c] {
   <span class="md-ellipsis">
     
   
-    Projective constructions
+    Projective spaces
   
 
     
@@ -898,7 +898,7 @@ mjx-container[jax="SVG"] path[data-c], mjx-container[jax="SVG"] use[data-c] {
   <span class="md-ellipsis">
     
   
-    Grassmannian constructions
+    Grassmannians
   
 
     
@@ -926,7 +926,7 @@ mjx-container[jax="SVG"] path[data-c], mjx-container[jax="SVG"] use[data-c] {
   <span class="md-ellipsis">
     
   
-    Homogeneous constructions
+    Flag varieties and sections
   
 
     
@@ -954,7 +954,7 @@ mjx-container[jax="SVG"] path[data-c], mjx-container[jax="SVG"] use[data-c] {
   <span class="md-ellipsis">
     
   
-    Fano threefold reference
+    Fano threefolds (Fanography)
   
 
     
@@ -1010,7 +1010,7 @@ mjx-container[jax="SVG"] path[data-c], mjx-container[jax="SVG"] use[data-c] {
   <span class="md-ellipsis">
     
   
-    Sources and terminology
+    Constructions and references
   
 
     
@@ -1094,7 +1094,7 @@ mjx-container[jax="SVG"] path[data-c], mjx-container[jax="SVG"] use[data-c] {
   <span class="md-ellipsis">
     
   
-    Original dataset usage
+    Download matrices and inputs
   
 
     
@@ -1555,10 +1555,10 @@ mjx-container[jax="SVG"] path[data-c], mjx-container[jax="SVG"] use[data-c] {
 </li>
       
         <li class="md-nav__item">
-  <a href="#troubleshooting" class="md-nav__link">
+  <a href="#checkpoint-format-compatibility" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Troubleshooting
+        Checkpoint format compatibility
       
     </span>
   </a>
@@ -1566,10 +1566,10 @@ mjx-container[jax="SVG"] path[data-c], mjx-container[jax="SVG"] use[data-c] {
 </li>
       
         <li class="md-nav__item">
-  <a href="#checkpoint-format-compatibility" class="md-nav__link">
+  <a href="#troubleshooting" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Checkpoint format compatibility
+        Troubleshooting
       
     </span>
   </a>
@@ -2129,7 +2129,7 @@ mjx-container[jax="SVG"] path[data-c], mjx-container[jax="SVG"] use[data-c] {
   
 
 
-<h1 id="how-to-use-version-110dev1-flag-software">How to use version 1.1.0.dev1 flag software<a class="headerlink" href="#how-to-use-version-110dev1-flag-software" title="Permanent link">¶</a></h1>
+<h1 id="how-to-use-flag-software-110dev1">How to use flag software 1.1.0.dev1<a class="headerlink" href="#how-to-use-flag-software-110dev1" title="Permanent link">¶</a></h1>
 <p>This guide describes the development version <code>1.1.0.dev1</code>. It is distributed as a development source bundle. The individual flag distribution contains the flag engine and its shared execution dependencies. Install that source bundle, or select the combined distribution for the enhanced <code>/flag/</code> workspace. Copying only <code>gwflags/</code> omits required shared modules.</p>
 <h2 id="launch-the-interface">Launch the interface<a class="headerlink" href="#launch-the-interface" title="Permanent link">¶</a></h2>
 <p>After following <a href="../../installation/">Installation</a>, run:</p>
@@ -2230,6 +2230,8 @@ mjx-container[jax="SVG"] path[data-c], mjx-container[jax="SVG"] use[data-c] {
 <h2 id="reading-results-and-mathematical-scope">Reading results and mathematical scope<a class="headerlink" href="#reading-results-and-mathematical-scope" title="Permanent link">¶</a></h2>
 <p><code>small_quantum_multiplication</code> returns <code>(matrix, grading, basis_indices)</code>. The indices refer to the returned flag's Schubert ordering. For complete intersections this is an ambient sector; Hodge dimensions do not supply missing primitive quantum multiplication.</p>
 <p>The original convexity and positive curve-bound conditions remain in force. Changing an input format or a Novikov name does not establish smoothness, an effective cone or ambient completeness.</p>
+<h2 id="checkpoint-format-compatibility">Checkpoint format compatibility<a class="headerlink" href="#checkpoint-format-compatibility" title="Permanent link">¶</a></h2>
+<p>This version includes the 7f167e1 execution update: faster unmarked shape generation preserves the tested legacy ordering, and large partial-sum fractions are saved as exact tagged hexadecimal integers. Once new tagged values have been written, resume with this updated build; older readers do not understand them.</p>
 <h2 id="troubleshooting">Troubleshooting<a class="headerlink" href="#troubleshooting" title="Permanent link">¶</a></h2>
 <ul>
 <li>Keep the workspace directory between runs if you want to resume calculations.</li>
@@ -2238,10 +2240,7 @@ mjx-container[jax="SVG"] path[data-c], mjx-container[jax="SVG"] use[data-c] {
 <li>Read the reported Hodge support error rather than inferring that every accepted GW bundle supports Hodge reconstruction.</li>
 <li>Use a separate environment from the preserved original flag distribution: both install the package name <code>gwflags</code>.</li>
 </ul>
-<p>See <a href="../notation/">Notation and compatibility</a> and <a href="../changes/">Changes</a>.</p>
-<h2 id="checkpoint-format-compatibility">Checkpoint format compatibility<a class="headerlink" href="#checkpoint-format-compatibility" title="Permanent link">¶</a></h2>
-<p>This version includes the 7f167e1 execution update: faster unmarked shape generation preserves the tested legacy ordering, and large partial-sum fractions are saved as exact tagged hexadecimal integers. Once new tagged values have been written, resume with this updated build; older readers do not understand them.</p>
-<p>See <a href="../input-output/">Input/output conventions</a> for result formats and <a href="../launch-2026-11/">Version comparison</a> for the differences between distributions.</p>
+<p>See <a href="../notation/">Notation and compatibility</a>, <a href="../changes/">Version differences</a>, <a href="../input-output/">Input/output conventions</a> for result formats and <a href="../launch-2026-11/">Version comparison</a> for the differences between distributions.</p>
 
 
 

@@ -138,7 +138,7 @@
     },
     {
       "id": "38cfb4dd44e9",
-      "title": "P8  Fano index 9",
+      "title": "P8 (Fano index 9)",
       "record_link": "projective.md#p8fanoindex9",
       "dimension": 8,
       "ambient_rank": 9,
@@ -465,7 +465,7 @@
     },
     {
       "id": "2b39fd310de2",
-      "title": "P7  Fano index 8",
+      "title": "P7 (Fano index 8)",
       "record_link": "projective.md#p7fanoindex8",
       "dimension": 7,
       "ambient_rank": 8,
@@ -1817,7 +1817,7 @@
     },
     {
       "id": "7dbd349ec9ab",
-      "title": "P6  Fano index 7",
+      "title": "P6 (Fano index 7)",
       "record_link": "projective.md#p6fanoindex7",
       "dimension": 6,
       "ambient_rank": 7,
@@ -4778,7 +4778,7 @@
     },
     {
       "id": "75f4cdb8997b",
-      "title": "P5  Fano index 6",
+      "title": "P5 (Fano index 6)",
       "record_link": "projective.md#p5fanoindex6",
       "dimension": 5,
       "ambient_rank": 6,
@@ -7408,7 +7408,7 @@
     },
     {
       "id": "53078b491137",
-      "title": "P4  Fano index 5",
+      "title": "P4 (Fano index 5)",
       "record_link": "projective.md#p4fanoindex5",
       "dimension": 4,
       "ambient_rank": 5,
@@ -10722,7 +10722,7 @@
     },
     {
       "id": "ebd198ca1849",
-      "title": "P3  Fano index 4",
+      "title": "P3 (Fano index 4)",
       "record_link": "projective.md#p3fanoindex4",
       "dimension": 3,
       "ambient_rank": 4,
@@ -11979,7 +11979,7 @@
     },
     {
       "id": "7bea0424f8dd",
-      "title": "P2 Fano index 3",
+      "title": "P2 (Fano index 3)",
       "record_link": "projective.md#p2fanoindex3",
       "dimension": 2,
       "ambient_rank": 3,
@@ -31822,7 +31822,7 @@
     },
     {
       "id": "FANOGRAPHY-2-32",
-      "title": "Fanography 2-32 (toric divisor in P² × P²)",
+      "title": "Fanography 2-32 ((1,1)-divisor in P² × P², toric model)",
       "record_link": "records/fanography-2-32.md",
       "dimension": 3,
       "ambient_rank": 6,
