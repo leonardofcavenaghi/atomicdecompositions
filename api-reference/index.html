@@ -4,7 +4,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Exact genus-zero localization software and a universal catalogue of varieties and complete intersections.">
+        <meta name="description" content="Python API for gwflags: flag varieties, homogeneous bundles, Gromov–Witten invariants, and small quantum multiplication.">
       
       
       
@@ -53,7 +53,7 @@
     
       <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.css">
     
-      <link rel="stylesheet" href="../stylesheets/extra.css?v=3ce8e77a0ab7c5f8">
+      <link rel="stylesheet" href="../stylesheets/extra.css?v=44efc1083d498955">
     
     <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -218,7 +218,7 @@ mjx-container[jax="SVG"] path[data-c], mjx-container[jax="SVG"] use[data-c] {
     <div data-md-component="skip">
       
         
-        <a href="#description-python-api-for-gwflags-flag-varieties-homogeneous-bundles-gromov-witten-invariants-and-small-quantum-multiplication" class="md-skip">
+        <a href="#gwflags-python-api-reference-106dev0" class="md-skip">
           Skip to content
         </a>
       
@@ -1687,6 +1687,8 @@ mjx-container[jax="SVG"] path[data-c], mjx-container[jax="SVG"] use[data-c] {
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
       
         <label class="md-nav__link md-nav__link--active" for="__toc">
           
@@ -1729,6 +1731,8 @@ mjx-container[jax="SVG"] path[data-c], mjx-container[jax="SVG"] use[data-c] {
   
   
   
+    
+  
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
@@ -1737,29 +1741,6 @@ mjx-container[jax="SVG"] path[data-c], mjx-container[jax="SVG"] use[data-c] {
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
-  <a href="#description-python-api-for-gwflags-flag-varieties-homogeneous-bundles-gromov-witten-invariants-and-small-quantum-multiplication" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        description: Python API for gwflags: flag varieties, homogeneous bundles, Gromov-Witten invariants, and small quantum multiplication.
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#gwflags-python-api-reference-106dev0" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        GWFlags Python API Reference (1.0.6.dev0)
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="GWFlags Python API Reference (1.0.6.dev0)">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
   <a href="#1-root-systems-gwflagsrootsystempy" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1769,8 +1750,8 @@ mjx-container[jax="SVG"] path[data-c], mjx-container[jax="SVG"] use[data-c] {
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
+      
+        <li class="md-nav__item">
   <a href="#2-virtual-localization-gwflagslocalizationpy" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1780,8 +1761,8 @@ mjx-container[jax="SVG"] path[data-c], mjx-container[jax="SVG"] use[data-c] {
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
+      
+        <li class="md-nav__item">
   <a href="#3-complete-intersection-twists-gwflagscintersectionpy" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1791,8 +1772,8 @@ mjx-container[jax="SVG"] path[data-c], mjx-container[jax="SVG"] use[data-c] {
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
+      
+        <li class="md-nav__item">
   <a href="#4-main-interface-gwflags__init__py" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1885,8 +1866,8 @@ mjx-container[jax="SVG"] path[data-c], mjx-container[jax="SVG"] use[data-c] {
     </nav>
   
 </li>
-        
-          <li class="md-nav__item">
+      
+        <li class="md-nav__item">
   <a href="#5-schubert-words-and-interface-syntax" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1896,8 +1877,8 @@ mjx-container[jax="SVG"] path[data-c], mjx-container[jax="SVG"] use[data-c] {
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
+      
+        <li class="md-nav__item">
   <a href="#6-minimal-reproducible-examples" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1905,11 +1886,6 @@ mjx-container[jax="SVG"] path[data-c], mjx-container[jax="SVG"] use[data-c] {
       
     </span>
   </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
@@ -2214,8 +2190,6 @@ mjx-container[jax="SVG"] path[data-c], mjx-container[jax="SVG"] use[data-c] {
   
 
 
-<hr>
-<h2 id="description-python-api-for-gwflags-flag-varieties-homogeneous-bundles-gromov-witten-invariants-and-small-quantum-multiplication">description: Python API for gwflags: flag varieties, homogeneous bundles, Gromov-Witten invariants, and small quantum multiplication.<a class="headerlink" href="#description-python-api-for-gwflags-flag-varieties-homogeneous-bundles-gromov-witten-invariants-and-small-quantum-multiplication" title="Permanent link">¶</a></h2>
 <h1 id="gwflags-python-api-reference-106dev0">GWFlags Python API Reference (<code>1.0.6.dev0</code>)<a class="headerlink" href="#gwflags-python-api-reference-106dev0" title="Permanent link">¶</a></h1>
 <p>This reference documents the repository-root <code>gwflags</code> <code>1.0.6.dev0</code> Python API. For the staged execution, Hodge, and connection-analysis wrappers in <code>1.1.0.dev1</code>, see the <a href="../software/flags-1.1.0/">Flag 1.1.0.dev1 guide</a>; for toric varieties and the combined application, see the <a href="../software/toric-1.1.0/">Toric 1.1.0.dev1 guide</a> and <a href="../software/combined/">Combined 1.1.0.dev1 guide</a>.</p>
 <p><code>gwflags</code> evaluates decorated-tree formulas with exact Python/Sage
@@ -2228,7 +2202,7 @@ reflection matrices, coroots, and fundamental weights. All root and weight
 arithmetic is exact (<code>fractions.Fraction</code>) and semisimple products such as
 <code>A2xA2</code> are supported.</p>
 <h2 id="2-virtual-localization-gwflagslocalizationpy">2. Virtual localization (<code>gwflags/localization.py</code>)<a class="headerlink" href="#2-virtual-localization-gwflagslocalizationpy" title="Permanent link">¶</a></h2>
-<p><code>GWCalculator</code> implements Graber--Pandharipande genus-zero virtual
+<p><code>GWCalculator</code> implements Graber–Pandharipande genus-zero virtual
 localization on decorated trees:</p>
 <ul>
 <li><code>rfactor(w)</code> evaluates the fixed-point Euler factor;</li>
@@ -2420,8 +2394,8 @@ per-beta blocks over forked processes.</p>
 <li><code>classes</code>, <code>class_words()</code>, <code>schubert(word)</code>, and <code>pt</code> expose the minimal
   Schubert representatives;</li>
 <li><code>gw_raw(...)</code> returns the unspecialized symbolic localization sum;</li>
-<li><code>eigenvalues(M, at_one=True)</code> computes the spectrum after setting all
-  Novikov variables to one.</li>
+<li><code>eigenvalues(M, at_one=False)</code> returns the eigenvalues of <code>M</code>; with
+  <code>at_one=True</code> all Novikov variables are first set to one.</li>
 </ul>
 <h2 id="5-schubert-words-and-interface-syntax">5. Schubert words and interface syntax<a class="headerlink" href="#5-schubert-words-and-interface-syntax" title="Permanent link">¶</a></h2>
 <p><code>FlagVariety.schubert(word)</code> projects an arbitrary Weyl word to its minimal
@@ -2458,6 +2432,9 @@ rows; Python list notation such as <code>[[3]]</code> belongs to the Python API.
 
 
 
+
+  
+  
 
 
 
